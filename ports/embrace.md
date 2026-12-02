@@ -17,12 +17,12 @@ Then follow the [install guide](https://github.com/Ywach404/embrace/blob/cc28207
 | Status | Developer-verified: Plays in full-view 6DoF stereo with a Metal renderer, head look, hand-aimed weapons and tracked PS VR2 Sense controllers. |
 | Plays as | 2D, 3D immersive, 6DoF immersive |
 | Health | OK |
-| Scan | Scanned 2026-11-26 · 0 commits since |
+| Scan | Scanned 2026-11-26 · 1 commit since |
 | Source (scanned) | [Ywach404/embrace at cc28207f2122](https://github.com/Ywach404/embrace/tree/cc28207f2122ccc0547b171b2b5c87d84b141f1d) |
 | Install guide | [AVP-INSTALL.md at cc28207f2122](https://github.com/Ywach404/embrace/blob/cc28207f2122ccc0547b171b2b5c87d84b141f1d/AVP-INSTALL.md) |
 | Repo | [Ywach404/embrace](https://github.com/Ywach404/embrace) |
 | License | MIT |
-| Last commit | 2026-11-25 |
+| Last commit | 2026-12-02 |
 | visionOS | 27.0 or later |
 | Input | game controller |
 | Tags | rpg, first-person, metal |

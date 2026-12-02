@@ -1372,8 +1372,8 @@ wind-waker-vr:
   source: readme
 xbawks:
   choice: 2ec176e92f794a03
-  collected_at: '2026-12-01T06:47:11Z'
-  commit: fadfa58660395e7aef3cb73334e501d16b61e8d8
+  collected_at: '2026-12-02T06:46:06Z'
+  commit: 5e55575a84d1d62db804b4582341b2ef6e6965ad
   icon:
     kind: layered
     layers:
@@ -1382,21 +1382,21 @@ xbawks:
       height: 1024
       layer: back
       sha256: 7656c65111af62db03d5d1013862351dc2b0f18bb30f4b317b8400e10d67e62a
-      url: https://raw.githubusercontent.com/Ywach404/xbawks-avp/fadfa58660395e7aef3cb73334e501d16b61e8d8/tools/xros/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png
+      url: https://raw.githubusercontent.com/Ywach404/xbawks-avp/5e55575a84d1d62db804b4582341b2ef6e6965ad/tools/xros/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png
       width: 1024
     - bytes: 17757
       format: png
       height: 1024
       layer: middle
       sha256: 24bb31e51369ec2515e74bbd4de60e32c3a27ce90b5a9331c30954004e396144
-      url: https://raw.githubusercontent.com/Ywach404/xbawks-avp/fadfa58660395e7aef3cb73334e501d16b61e8d8/tools/xros/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/Middle.png
+      url: https://raw.githubusercontent.com/Ywach404/xbawks-avp/5e55575a84d1d62db804b4582341b2ef6e6965ad/tools/xros/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/Middle.png
       width: 1024
     - bytes: 72391
       format: png
       height: 1024
       layer: front
       sha256: c18db22bf2b6a83882e8b3d742ec2fb4a00360d0c1a05884681bb6dcf274bede
-      url: https://raw.githubusercontent.com/Ywach404/xbawks-avp/fadfa58660395e7aef3cb73334e501d16b61e8d8/tools/xros/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png
+      url: https://raw.githubusercontent.com/Ywach404/xbawks-avp/5e55575a84d1d62db804b4582341b2ef6e6965ad/tools/xros/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png
       width: 1024
   screenshots:
   - alt: null
@@ -1404,21 +1404,21 @@ xbawks:
     format: gif
     height: 506
     sha256: 01dca4c151bfdd793a48bf35aa1142ad0429df8b7317759734cbbd49c0fff683
-    url: https://raw.githubusercontent.com/Ywach404/xbawks-avp/fadfa58660395e7aef3cb73334e501d16b61e8d8/docs/media/promo.gif
+    url: https://raw.githubusercontent.com/Ywach404/xbawks-avp/5e55575a84d1d62db804b4582341b2ef6e6965ad/docs/media/promo.gif
     width: 900
   - alt: null
     bytes: 5686916
     format: gif
     height: 315
     sha256: 84c501f4d737562c00f572686c68888f123e02b2e453884553ee976589eca924
-    url: https://raw.githubusercontent.com/Ywach404/xbawks-avp/fadfa58660395e7aef3cb73334e501d16b61e8d8/docs/media/colorways.gif
+    url: https://raw.githubusercontent.com/Ywach404/xbawks-avp/5e55575a84d1d62db804b4582341b2ef6e6965ad/docs/media/colorways.gif
     width: 560
   - alt: null
     bytes: 7299688
     format: gif
     height: 315
     sha256: 4d6772f41fc48fb85c270a315ab0733a3fcb6d3cde74fd97dfbca89b3b79b7ed
-    url: https://raw.githubusercontent.com/Ywach404/xbawks-avp/fadfa58660395e7aef3cb73334e501d16b61e8d8/docs/media/dpad.gif
+    url: https://raw.githubusercontent.com/Ywach404/xbawks-avp/5e55575a84d1d62db804b4582341b2ef6e6965ad/docs/media/dpad.gif
     width: 560
   skipped: []
   source: entry
