@@ -607,6 +607,42 @@ mountain-64:
   screenshots: []
   skipped: []
   source: readme
+parasite-avp:
+  choice: b76c7a7e502e2e7c
+  collected_at: '2026-12-02T06:46:57Z'
+  commit: 61c43ec7db0111f099824813b6e578abaa5ee61b
+  icon:
+    bytes: 873117
+    format: png
+    height: 1024
+    kind: flat
+    sha256: 7861e589be6b75171ec8095be23f5c31aec64b7a4f071318bcb3adb2015f1ffa
+    url: https://raw.githubusercontent.com/Ywach404/parasite-avp/61c43ec7db0111f099824813b6e578abaa5ee61b/media/icon.png
+    width: 1024
+  screenshots:
+  - alt: null
+    bytes: 4647333
+    format: gif
+    height: 270
+    sha256: fc3f47f96931647660ed57be3f3f8a4d44d1edf55c37ec97ab3753060f72599d
+    url: https://raw.githubusercontent.com/Ywach404/parasite-avp/61c43ec7db0111f099824813b6e578abaa5ee61b/media/museum.gif
+    width: 480
+  - alt: null
+    bytes: 5386995
+    format: gif
+    height: 270
+    sha256: 78254baa6d0d24bd1c9269cffa43aef8d1a010803b21311c02b13584829981b4
+    url: https://raw.githubusercontent.com/Ywach404/parasite-avp/61c43ec7db0111f099824813b6e578abaa5ee61b/media/battle-and-results.gif
+    width: 480
+  - alt: null
+    bytes: 4579946
+    format: gif
+    height: 270
+    sha256: 2d0d423c9f0ff042e7410380081154078fba9a6bff5866260b50adc97ca8fbd1
+    url: https://raw.githubusercontent.com/Ywach404/parasite-avp/61c43ec7db0111f099824813b6e578abaa5ee61b/media/soho-street.gif
+    width: 480
+  skipped: []
+  source: entry
 perfect-dark:
   choice: null
   collected_at: '2026-11-30T06:45:51Z'

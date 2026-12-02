@@ -403,6 +403,14 @@ events:
   kind: port
   logged: '2026-11-28T05:00:28Z'
   name: PrimedGun 2.0
+- at: '2026-12-02T06:46:53Z'
+  developer: A. Cervantez
+  event: added
+  game: Parasite Eve
+  id: parasite-avp
+  kind: port
+  logged: '2026-12-02T06:46:57Z'
+  name: Parasite AVP
 schema_version: 1
 seen:
   listed:
@@ -595,6 +603,16 @@ seen:
       repo: https://github.com/LowRiderXR/mountain64-visionos-app
       status: working
       testflight: true
+      verified: false
+    parasite-avp:
+      developer: A. Cervantez
+      game: Parasite Eve
+      kind: port
+      name: Parasite AVP
+      prebuilt: false
+      repo: https://github.com/Ywach404/parasite-avp
+      status: developer-verified
+      testflight: false
       verified: false
     perfect-dark:
       developer: '@rebelancap'

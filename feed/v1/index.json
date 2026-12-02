@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/edgytoast/avp-ports-index/main/schema/feed-v1.schema.json",
   "schema_version": "1.8.0",
   "identifier": "com.trevorbilt.avp-ports-index",
-  "generated_at": "2026-12-02T06:46:06Z",
+  "generated_at": "2026-12-02T06:46:57Z",
   "publisher": {
     "name": "trevorbilt",
     "curator": "Trevor \"Toast\"",
@@ -12,6 +12,140 @@
   },
   "license": "CC0-1.0",
   "entries": [
+    {
+      "id": "parasite-avp",
+      "name": "Parasite AVP",
+      "kind": "port",
+      "game": {
+        "title": "Parasite Eve",
+        "original_platform": "ps1",
+        "original_release_year": 1998
+      },
+      "repo_url": "https://github.com/Ywach404/parasite-avp",
+      "source_ref": null,
+      "source_url": "https://github.com/Ywach404/parasite-avp/tree/61c43ec7db0111f099824813b6e578abaa5ee61b",
+      "install_doc_url": "https://github.com/Ywach404/parasite-avp/blob/61c43ec7db0111f099824813b6e578abaa5ee61b/AVP-INSTALL.md",
+      "install_guide": "AVP-INSTALL.md",
+      "developer": {
+        "name": "A. Cervantez",
+        "github": "Ywach404",
+        "url": null,
+        "github_verified": true
+      },
+      "credits": [
+        {
+          "name": "A. Cervantez",
+          "role": "The Apple Vision Pro port, the diorama and the capture behind it",
+          "url": "https://github.com/Ywach404/parasite-avp"
+        },
+        {
+          "name": "parasite-eve-pc",
+          "role": "The native port of the game that this app wraps",
+          "url": "https://github.com/khasinski/parasite-eve-pc"
+        },
+        {
+          "name": "PsyZ",
+          "role": "PlayStation runtime library",
+          "url": "https://github.com/khasinski/parasite-eve-psyz"
+        },
+        {
+          "name": "SDL",
+          "role": "Platform layer (Zlib)",
+          "url": "https://github.com/libsdl-org/SDL"
+        }
+      ],
+      "upstream": [
+        "https://github.com/khasinski/parasite-eve-pc"
+      ],
+      "self_reported_status": "developer-verified",
+      "status_notes": "Each room stands on your table as a 3D model built live from the running game, with the game's screen mounted beside it. Played with PS VR2 Sense controllers in rooms across the game, battles included; Disc 2 not yet reached. US discs only.",
+      "owner_verified": {
+        "verified": false,
+        "verified_on": null,
+        "verified_commit": null
+      },
+      "trust_tier": "developer-verified",
+      "curator_own": false,
+      "health": {
+        "status": "ok",
+        "failing_since": null
+      },
+      "scanned_commit": "61c43ec7db0111f099824813b6e578abaa5ee61b",
+      "scanned_at": "2026-12-02T06:46:53Z",
+      "scan_kind": "automated",
+      "commits_since_scan": 0,
+      "scan_state": "current",
+      "archived": false,
+      "last_commit_date": "2026-12-02T05:19:17Z",
+      "license": {
+        "kind": "open-source",
+        "spdx": "MIT"
+      },
+      "visionos_min": "26.0",
+      "input": [
+        "game-controller"
+      ],
+      "experiences": [
+        "2d",
+        "3d-tabletop"
+      ],
+      "install": [
+        "build"
+      ],
+      "tags": [
+        "rpg",
+        "tabletop",
+        "diorama",
+        "pre-rendered",
+        "realitykit",
+        "psyz",
+        "ps-vr2-sense"
+      ],
+      "description": "Parasite Eve as a diorama on your table, by A. Cervantez: a native visionOS port that stands each pre-rendered room up as a 3D model, with the characters, the battle's range dome and the menus in the room, and the game's own screen beside it. Bring your own discs.",
+      "page_url": "https://github.com/edgytoast/avp-ports-index/blob/main/ports/parasite-avp.md",
+      "media": {
+        "commit": "61c43ec7db0111f099824813b6e578abaa5ee61b",
+        "source": "entry",
+        "icon": {
+          "bytes": 873117,
+          "format": "png",
+          "height": 1024,
+          "kind": "flat",
+          "sha256": "7861e589be6b75171ec8095be23f5c31aec64b7a4f071318bcb3adb2015f1ffa",
+          "url": "https://raw.githubusercontent.com/Ywach404/parasite-avp/61c43ec7db0111f099824813b6e578abaa5ee61b/media/icon.png",
+          "width": 1024
+        },
+        "screenshots": [
+          {
+            "alt": null,
+            "bytes": 4647333,
+            "format": "gif",
+            "height": 270,
+            "sha256": "fc3f47f96931647660ed57be3f3f8a4d44d1edf55c37ec97ab3753060f72599d",
+            "url": "https://raw.githubusercontent.com/Ywach404/parasite-avp/61c43ec7db0111f099824813b6e578abaa5ee61b/media/museum.gif",
+            "width": 480
+          },
+          {
+            "alt": null,
+            "bytes": 5386995,
+            "format": "gif",
+            "height": 270,
+            "sha256": "78254baa6d0d24bd1c9269cffa43aef8d1a010803b21311c02b13584829981b4",
+            "url": "https://raw.githubusercontent.com/Ywach404/parasite-avp/61c43ec7db0111f099824813b6e578abaa5ee61b/media/battle-and-results.gif",
+            "width": 480
+          },
+          {
+            "alt": null,
+            "bytes": 4579946,
+            "format": "gif",
+            "height": 270,
+            "sha256": "2d0d423c9f0ff042e7410380081154078fba9a6bff5866260b50adc97ca8fbd1",
+            "url": "https://raw.githubusercontent.com/Ywach404/parasite-avp/61c43ec7db0111f099824813b6e578abaa5ee61b/media/soho-street.gif",
+            "width": 480
+          }
+        ]
+      }
+    },
     {
       "id": "visr",
       "name": "VISR",

@@ -7,6 +7,10 @@ Behind-the-scenes work (safety checks, tooling and the like) stays out of this l
 
 Want a heads-up instead of checking? Each week with news also goes out as a [release](https://github.com/edgytoast/avp-ports-index/releases). **Watch** this repo, pick **Custom**, then **Releases**, and GitHub will tell you.
 
+## December 2026
+
+- **Dec 2.** *Parasite Eve* joined the index: [Parasite AVP](ports/parasite-avp.md) by A. Cervantez.
+
 ## November 2026
 
 - **Nov 28.** *Metroid Prime* joined the index: [PrimedGun 2.0](ports/primedgun.md) by @iChris4.
