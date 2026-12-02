@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/edgytoast/avp-ports-index/main/schema/feed-v1.schema.json",
   "schema_version": "1.8.0",
   "identifier": "com.trevorbilt.avp-ports-index",
-  "generated_at": "2026-12-02T07:06:59Z",
+  "generated_at": "2026-12-02T09:05:21Z",
   "publisher": {
     "name": "trevorbilt",
     "curator": "Trevor \"Toast\"",
@@ -299,8 +299,8 @@
       },
       "repo_url": "https://github.com/Ywach404/embrace",
       "source_ref": null,
-      "source_url": "https://github.com/Ywach404/embrace/tree/cc28207f2122ccc0547b171b2b5c87d84b141f1d",
-      "install_doc_url": "https://github.com/Ywach404/embrace/blob/cc28207f2122ccc0547b171b2b5c87d84b141f1d/AVP-INSTALL.md",
+      "source_url": "https://github.com/Ywach404/embrace/tree/bddf9dde0deffae58e01ca29b9395db636b867eb",
+      "install_doc_url": "https://github.com/Ywach404/embrace/blob/bddf9dde0deffae58e01ca29b9395db636b867eb/AVP-INSTALL.md",
       "install_guide": "AVP-INSTALL.md",
       "developer": {
         "name": "A. Cervantez",
@@ -356,11 +356,11 @@
         "status": "ok",
         "failing_since": null
       },
-      "scanned_commit": "cc28207f2122ccc0547b171b2b5c87d84b141f1d",
-      "scanned_at": "2026-11-26T06:51:19Z",
+      "scanned_commit": "bddf9dde0deffae58e01ca29b9395db636b867eb",
+      "scanned_at": "2026-12-02T09:05:20Z",
       "scan_kind": "automated",
-      "commits_since_scan": 1,
-      "scan_state": "behind",
+      "commits_since_scan": 0,
+      "scan_state": "current",
       "archived": false,
       "last_commit_date": "2026-12-02T01:20:05Z",
       "license": {
