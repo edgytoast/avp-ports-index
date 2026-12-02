@@ -276,14 +276,14 @@ embrace:
     spdx: MIT
   outreach_issue_url: null
   outreach_opened_at: null
-  rescan_after: null
+  rescan_after: '2026-12-02T08:53:37Z'
   rescan_hold: false
   routes: []
   scan_confidence: 98
   scan_declines: 0
   scan_errors: 0
   scan_kind: automated
-  scan_provider_errors: 0
+  scan_provider_errors: 1
   scan_refused: false
   scan_state: behind
   scanned_at: '2026-11-26T06:51:19Z'
