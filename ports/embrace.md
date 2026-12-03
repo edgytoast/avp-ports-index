@@ -31,11 +31,11 @@ A native visionOS port of Vampire: The Masquerade, Bloodlines by A. Cervantez, i
 
 ## Screenshots
 
-From the port's repo at cc28207f2122.
+From the port's repo at bddf9dde0def.
 
-<img src="https://raw.githubusercontent.com/Ywach404/embrace/cc28207f2122ccc0547b171b2b5c87d84b141f1d/docs/media/embrace-downtown.gif" alt="Screenshot of Embrace" width="400">
-<img src="https://raw.githubusercontent.com/Ywach404/embrace/cc28207f2122ccc0547b171b2b5c87d84b141f1d/docs/media/hand-aimed-rifle.jpg" alt="Screenshot of Embrace" width="400">
-<img src="https://raw.githubusercontent.com/Ywach404/embrace/cc28207f2122ccc0547b171b2b5c87d84b141f1d/docs/media/third-person-street.jpg" alt="Screenshot of Embrace" width="400">
+<img src="https://raw.githubusercontent.com/Ywach404/embrace/bddf9dde0deffae58e01ca29b9395db636b867eb/docs/media/embrace-downtown.gif" alt="Screenshot of Embrace" width="400">
+<img src="https://raw.githubusercontent.com/Ywach404/embrace/bddf9dde0deffae58e01ca29b9395db636b867eb/docs/media/hand-aimed-rifle.jpg" alt="Screenshot of Embrace" width="400">
+<img src="https://raw.githubusercontent.com/Ywach404/embrace/bddf9dde0deffae58e01ca29b9395db636b867eb/docs/media/third-person-street.jpg" alt="Screenshot of Embrace" width="400">
 
 ## Credits
 

@@ -17,7 +17,7 @@ Then follow the [install guide](https://github.com/Ywach404/parasite-avp/blob/61
 | Status | Developer-verified: Each room stands on your table as a 3D model built live from the running game, with the game's screen mounted beside it. Played with PS VR2 Sense controllers in rooms across the game, battles included; Disc 2 not yet reached. US discs only. |
 | Plays as | 2D, 3D tabletop |
 | Health | OK |
-| Scan | Scanned 2026-12-02 · 0 commits since |
+| Scan | Scanned 2026-12-02 · 1 commit since |
 | Source (scanned) | [Ywach404/parasite-avp at 61c43ec7db01](https://github.com/Ywach404/parasite-avp/tree/61c43ec7db0111f099824813b6e578abaa5ee61b) |
 | Install guide | [AVP-INSTALL.md at 61c43ec7db01](https://github.com/Ywach404/parasite-avp/blob/61c43ec7db0111f099824813b6e578abaa5ee61b/AVP-INSTALL.md) |
 | Repo | [Ywach404/parasite-avp](https://github.com/Ywach404/parasite-avp) |

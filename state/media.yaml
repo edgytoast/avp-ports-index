@@ -321,15 +321,15 @@ dark-eco:
   source: readme
 embrace:
   choice: da6757638878cd29
-  collected_at: '2026-11-27T06:35:36Z'
-  commit: cc28207f2122ccc0547b171b2b5c87d84b141f1d
+  collected_at: '2026-12-03T06:47:40Z'
+  commit: bddf9dde0deffae58e01ca29b9395db636b867eb
   icon:
-    bytes: 218953
+    bytes: 258462
     format: png
     height: 1024
     kind: flat
-    sha256: 0c724608e5db2b6ee200538453538a177742f365d6b4f38ea26af886c69de813
-    url: https://raw.githubusercontent.com/Ywach404/embrace/cc28207f2122ccc0547b171b2b5c87d84b141f1d/docs/media/icon.png
+    sha256: a5c99e1321adfa91c6d87a2cbb9da7dd660cee3642c5d4158e79c457c25592b4
+    url: https://raw.githubusercontent.com/Ywach404/embrace/bddf9dde0deffae58e01ca29b9395db636b867eb/docs/media/icon.png
     width: 1024
   screenshots:
   - alt: null
@@ -337,21 +337,21 @@ embrace:
     format: gif
     height: 270
     sha256: bc509183290a8f4284ab732a785ceaca7170384fc00b94f39d8ce1b9c94fac87
-    url: https://raw.githubusercontent.com/Ywach404/embrace/cc28207f2122ccc0547b171b2b5c87d84b141f1d/docs/media/embrace-downtown.gif
+    url: https://raw.githubusercontent.com/Ywach404/embrace/bddf9dde0deffae58e01ca29b9395db636b867eb/docs/media/embrace-downtown.gif
     width: 480
   - alt: null
     bytes: 386734
     format: jpeg
     height: 1080
     sha256: 6c2afee1fdaf404dc660590f90e3de2affba83d1a903260e96a12376b4ca189b
-    url: https://raw.githubusercontent.com/Ywach404/embrace/cc28207f2122ccc0547b171b2b5c87d84b141f1d/docs/media/hand-aimed-rifle.jpg
+    url: https://raw.githubusercontent.com/Ywach404/embrace/bddf9dde0deffae58e01ca29b9395db636b867eb/docs/media/hand-aimed-rifle.jpg
     width: 1920
   - alt: null
     bytes: 366810
     format: jpeg
     height: 1080
     sha256: fbd42762b5d6c36487cc10628ef857fab191e71c75e89660eb4ab52749273475
-    url: https://raw.githubusercontent.com/Ywach404/embrace/cc28207f2122ccc0547b171b2b5c87d84b141f1d/docs/media/third-person-street.jpg
+    url: https://raw.githubusercontent.com/Ywach404/embrace/bddf9dde0deffae58e01ca29b9395db636b867eb/docs/media/third-person-street.jpg
     width: 1920
   skipped: []
   source: entry
@@ -1243,8 +1243,8 @@ visr:
   source: readme
 voxelnative:
   choice: null
-  collected_at: '2026-12-01T06:47:09Z'
-  commit: fabb3ac26d5b2c04fca2fe5ecd37e2035b05c574
+  collected_at: '2026-12-03T06:47:41Z'
+  commit: ecd81f55a0f1e87fa3f4da9d9eadb1cab744fa16
   icon:
     kind: layered
     layers:
@@ -1253,21 +1253,21 @@ voxelnative:
       height: 1024
       layer: back
       sha256: 943263a819496a9eb0887d4524d5b91f7577c563a19cabf952108f07f28289a7
-      url: https://raw.githubusercontent.com/edgytoast/voxelnative/fabb3ac26d5b2c04fca2fe5ecd37e2035b05c574/native/Sources/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/icon_back.png
+      url: https://raw.githubusercontent.com/edgytoast/voxelnative/ecd81f55a0f1e87fa3f4da9d9eadb1cab744fa16/native/Sources/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/icon_back.png
       width: 1024
     - bytes: 6556
       format: png
       height: 1024
       layer: middle
       sha256: 86a4380e78c0d24d66bf590bfd51a3d81e4824aa566028419db4b96745cf1f8d
-      url: https://raw.githubusercontent.com/edgytoast/voxelnative/fabb3ac26d5b2c04fca2fe5ecd37e2035b05c574/native/Sources/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/icon_middle.png
+      url: https://raw.githubusercontent.com/edgytoast/voxelnative/ecd81f55a0f1e87fa3f4da9d9eadb1cab744fa16/native/Sources/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/icon_middle.png
       width: 1024
     - bytes: 39994
       format: png
       height: 1024
       layer: front
       sha256: a2356b0fb96058dac64c723e4476fc34aac3803a73e991b4e3d922f9dde868f0
-      url: https://raw.githubusercontent.com/edgytoast/voxelnative/fabb3ac26d5b2c04fca2fe5ecd37e2035b05c574/native/Sources/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/icon_front.png
+      url: https://raw.githubusercontent.com/edgytoast/voxelnative/ecd81f55a0f1e87fa3f4da9d9eadb1cab744fa16/native/Sources/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/icon_front.png
       width: 1024
   screenshots: []
   skipped:
