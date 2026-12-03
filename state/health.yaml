@@ -620,7 +620,7 @@ mountain-64:
   warnings: []
 parasite-avp:
   archived: false
-  commits_since_scan: 1
+  commits_since_scan: 0
   consecutive_failures: 0
   curator_own: false
   decay_reset_at: '2026-12-02T06:46:53Z'
@@ -641,14 +641,15 @@ parasite-avp:
   rescan_after: null
   rescan_hold: false
   routes: []
-  scan_confidence: 96
+  scan_confidence: 98
   scan_declines: 0
   scan_errors: 0
   scan_kind: automated
+  scan_provider_errors: 0
   scan_refused: false
-  scan_state: behind
-  scanned_at: '2026-12-02T06:46:53Z'
-  scanned_commit: 61c43ec7db0111f099824813b6e578abaa5ee61b
+  scan_state: current
+  scanned_at: '2026-12-03T06:53:04Z'
+  scanned_commit: 5866a4f7a03caf7af0891ca14ecb6386d70a19d3
   testflight: null
   warnings: []
 perfect-dark:
