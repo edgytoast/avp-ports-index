@@ -5,19 +5,18 @@ game:
   title: "Mario Kart Wii"
   original_platform: wii
   original_release_year: 2008
-repo: https://github.com/edgytoast/wiicompiled_vr-avp-index
-source_ref: vision-pro
+repo: https://github.com/iChris4/Wiicompiled_VR
 developer:
   github: iChris4
 status: working
-status_notes: "Runs on Apple Vision Pro (tested on visionOS 26.6.1): menus on a virtual screen, races in stereo. The docs call the port experimental; comfort, frame timing and bare-hand driving are still being tuned."
+status_notes: "Runs on Apple Vision Pro (tested on visionOS 26.6.1): the game opens in its own window and immersive races enter and leave on their own. The docs call the port experimental; comfort, frame timing and hand driving are still being tuned. Needs Xcode 26."
 visionos_min: "2.0"
 input: [game-controller, hand-tracking]
 experiences: [2d, 3d-immersive, 6dof-immersive]
 description: >-
   Mario Kart Wii on Apple Vision Pro through WiiCompiled, a static recompilation with no emulator:
-  6DoF stereo races, from the chase camera or a life-size cockpit, with menus on a virtual screen,
-  or a window. Bring your own PAL disc image. Listed from a copy with an install guide.
+  6DoF stereo races, from the chase camera or a life-size cockpit, with the game in its own window
+  beside your other apps. Bring your own PAL disc image.
 tags: [racing, kart, mario-kart, wii, recompilation, vr, first-person, hand-tracking]
 credits:
   - name: iChris4
