@@ -31,11 +31,11 @@ Parasite Eve as a diorama on your table, by A. Cervantez: a native visionOS port
 
 ## Screenshots
 
-From the port's repo at 61c43ec7db01.
+From the port's repo at 5866a4f7a03c.
 
-<img src="https://raw.githubusercontent.com/Ywach404/parasite-avp/61c43ec7db0111f099824813b6e578abaa5ee61b/media/museum.gif" alt="Screenshot of Parasite AVP" width="400">
-<img src="https://raw.githubusercontent.com/Ywach404/parasite-avp/61c43ec7db0111f099824813b6e578abaa5ee61b/media/battle-and-results.gif" alt="Screenshot of Parasite AVP" width="400">
-<img src="https://raw.githubusercontent.com/Ywach404/parasite-avp/61c43ec7db0111f099824813b6e578abaa5ee61b/media/soho-street.gif" alt="Screenshot of Parasite AVP" width="400">
+<img src="https://raw.githubusercontent.com/Ywach404/parasite-avp/5866a4f7a03caf7af0891ca14ecb6386d70a19d3/media/museum.gif" alt="Screenshot of Parasite AVP" width="400">
+<img src="https://raw.githubusercontent.com/Ywach404/parasite-avp/5866a4f7a03caf7af0891ca14ecb6386d70a19d3/media/battle-and-results.gif" alt="Screenshot of Parasite AVP" width="400">
+<img src="https://raw.githubusercontent.com/Ywach404/parasite-avp/5866a4f7a03caf7af0891ca14ecb6386d70a19d3/media/soho-street.gif" alt="Screenshot of Parasite AVP" width="400">
 
 ## Credits
 
