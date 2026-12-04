@@ -1,0 +1,39 @@
+schema_version: 1
+id: bluestorm-recomp
+name: "Wave Race: Blue Storm Recomp"
+kind: port
+game:
+  title: "Wave Race: Blue Storm"
+  original_platform: gamecube
+  original_release_year: 2001
+repo: https://github.com/ethannicholas/bluestorm-recomp
+developer:
+  github: ethannicholas
+status: working
+status_notes: "A whole championship played on a headset at 60 fps, per the developer. Needs your own bundle ID and an Apple developer account (paid recommended: it uses Extended Virtual Addressing). Not tested by the curator."
+visionos_min: "26.0"
+input: [game-controller]
+experiences: [6dof-immersive]
+install: [build]
+description: >-
+  Wave Race: Blue Storm as a static recompilation to native code, no emulator: the water all
+  around you in stereo at 60 fps, with a first-person view a stick click away. Plays standalone in
+  a full immersive space with a gamepad or PS VR2 Sense controllers. Bring your own disc image.
+tags: [wave-race, gamecube, recompilation, racing, jet-ski, vr]
+credits:
+  - name: Ethan Nicholas
+    role: bluestorm-recomp and gcn-recomp, including the Apple Vision Pro build
+    url: https://github.com/ethannicholas/bluestorm-recomp
+  - name: gcn-recomp
+    role: The GameCube recompiler, runtime and visionOS frontend
+    url: https://github.com/ethannicholas/gcn-recomp
+  - name: decomp-toolkit and nod
+    role: The function layout in analysis/ and disc image reading
+    url: https://github.com/encounter/decomp-toolkit
+  - name: ANGLE
+    role: OpenGL ES on Metal
+    url: https://chromium.googlesource.com/angle/angle
+  - name: Nintendo
+    role: Original game
+upstream:
+  - https://github.com/ethannicholas/gcn-recomp
