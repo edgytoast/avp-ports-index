@@ -6,35 +6,34 @@ Port by [@iChris4](https://github.com/iChris4)
 Start with this command, which gets exactly the code that was scanned:
 
 ```
-git clone https://github.com/edgytoast/wiicompiled_vr-avp-index && cd wiicompiled_vr-avp-index && git checkout f260a632741b0028ba57e66c7d728ae431502ba4 && git submodule update --init --recursive
+git clone https://github.com/iChris4/Wiicompiled_VR && cd Wiicompiled_VR && git checkout df362e054fc73c6647e9251f0d8bb39b5038ff20 && git submodule update --init --recursive
 ```
 
-Then follow the [install guide](https://github.com/edgytoast/wiicompiled_vr-avp-index/blob/f260a632741b0028ba57e66c7d728ae431502ba4/AVP-INSTALL.md) from its build steps. Skip only its step that clones or downloads this repo, which would fetch newer code that may not have been scanned; keep every other step, including dependency downloads.
+Then follow the [install guide](https://github.com/iChris4/Wiicompiled_VR/blob/df362e054fc73c6647e9251f0d8bb39b5038ff20/AVP-INSTALL.md) from its build steps. Skip only its step that clones or downloads this repo, which would fetch newer code that may not have been scanned; keep every other step, including dependency downloads.
 
 | | |
 | --- | --- |
 | Trust | Working |
-| Status | Working: Runs on Apple Vision Pro \(tested on visionOS 26.6.1\): menus on a virtual screen, races in stereo. The docs call the port experimental; comfort, frame timing and bare-hand driving are still being tuned. |
+| Status | Working: Runs on Apple Vision Pro \(tested on visionOS 26.6.1\): the game opens in its own window and immersive races enter and leave on their own. The docs call the port experimental; comfort, frame timing and hand driving are still being tuned. Needs Xcode 26. |
 | Plays as | 2D, 3D immersive, 6DoF immersive |
 | Health | OK |
-| Scan | Scanned 2026-11-25 · 0 commits since |
-| Source (scanned) | [edgytoast/wiicompiled_vr-avp-index at f260a632741b](https://github.com/edgytoast/wiicompiled_vr-avp-index/tree/f260a632741b0028ba57e66c7d728ae431502ba4) |
-| Install guide | [AVP-INSTALL.md at f260a632741b](https://github.com/edgytoast/wiicompiled_vr-avp-index/blob/f260a632741b0028ba57e66c7d728ae431502ba4/AVP-INSTALL.md) |
-| Repo | [edgytoast/wiicompiled_vr-avp-index](https://github.com/edgytoast/wiicompiled_vr-avp-index) |
-| Branch | `vision-pro` |
+| Scan | Scanned 2026-12-04 · 0 commits since |
+| Source (scanned) | [iChris4/Wiicompiled_VR at df362e054fc7](https://github.com/iChris4/Wiicompiled_VR/tree/df362e054fc73c6647e9251f0d8bb39b5038ff20) |
+| Install guide | [AVP-INSTALL.md at df362e054fc7](https://github.com/iChris4/Wiicompiled_VR/blob/df362e054fc73c6647e9251f0d8bb39b5038ff20/AVP-INSTALL.md) |
+| Repo | [iChris4/Wiicompiled_VR](https://github.com/iChris4/Wiicompiled_VR) |
 | License | GPL-3.0 |
-| Last commit | 2026-11-24 |
+| Last commit | 2026-12-02 |
 | visionOS | 2.0 or later |
 | Input | game controller, hand tracking |
 | Tags | racing, kart, mario-kart, wii, recompilation, vr, first-person, hand-tracking |
 
-Mario Kart Wii on Apple Vision Pro through WiiCompiled, a static recompilation with no emulator: 6DoF stereo races, from the chase camera or a life-size cockpit, with menus on a virtual screen, or a window. Bring your own PAL disc image. Listed from a copy with an install guide.
+Mario Kart Wii on Apple Vision Pro through WiiCompiled, a static recompilation with no emulator: 6DoF stereo races, from the chase camera or a life-size cockpit, with the game in its own window beside your other apps. Bring your own PAL disc image.
 
 ## Screenshots
 
-From the port's README at f260a632741b.
+From the port's README at df362e054fc7.
 
-<img src="https://raw.githubusercontent.com/edgytoast/wiicompiled_vr-avp-index/f260a632741b0028ba57e66c7d728ae431502ba4/docs/images/wiicompiled-vr-logo.png" alt="Mario Kart WiiCompiled VR logo (logo by Inkwreck)" width="400">
+<img src="https://raw.githubusercontent.com/iChris4/Wiicompiled_VR/df362e054fc73c6647e9251f0d8bb39b5038ff20/docs/images/wiicompiled-vr-logo.png" alt="Mario Kart WiiCompiled VR logo (logo by Inkwreck)" width="400">
 
 ## Credits
 

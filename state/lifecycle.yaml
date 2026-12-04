@@ -391,11 +391,11 @@ vxpro:
   submitted_by_id: 146565462
 wiicompiled-vr:
   by: merge
-  changed_at: '2026-11-14T21:32:22Z'
+  changed_at: '2026-12-04T19:46:11Z'
   listed_at: '2026-11-14T21:32:22Z'
-  owner_approved: true
-  repo: https://github.com/edgytoast/wiicompiled_vr-avp-index
-  repo_id: 1406544398
+  owner_approved: false
+  repo: https://github.com/iChris4/Wiicompiled_VR
+  repo_id: 1351406206
   status: listed
   submitted_by: edgytoast
   submitted_by_id: 146565462

@@ -411,6 +411,17 @@ events:
   kind: port
   logged: '2026-12-02T06:46:57Z'
   name: Parasite AVP
+- at: '2026-12-04T19:46:14Z'
+  changes:
+  - field: repo
+    from: https://github.com/edgytoast/wiicompiled_vr-avp-index
+    to: https://github.com/iChris4/Wiicompiled_VR
+  event: updated
+  game: Mario Kart Wii
+  id: wiicompiled-vr
+  kind: port
+  logged: '2026-12-04T19:46:14Z'
+  name: WiiCompiled Vision
 schema_version: 1
 seen:
   listed:
@@ -800,7 +811,7 @@ seen:
       kind: port
       name: WiiCompiled Vision
       prebuilt: false
-      repo: https://github.com/edgytoast/wiicompiled_vr-avp-index
+      repo: https://github.com/iChris4/Wiicompiled_VR
       status: working
       testflight: false
       verified: false

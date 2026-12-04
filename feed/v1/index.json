@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/edgytoast/avp-ports-index/main/schema/feed-v1.schema.json",
   "schema_version": "1.8.0",
   "identifier": "com.trevorbilt.avp-ports-index",
-  "generated_at": "2026-12-04T16:29:34Z",
+  "generated_at": "2026-12-04T19:46:14Z",
   "publisher": {
     "name": "trevorbilt",
     "curator": "Trevor \"Toast\"",
@@ -1018,6 +1018,176 @@
           ]
         },
         "screenshots": []
+      }
+    },
+    {
+      "id": "wiicompiled-vr",
+      "name": "WiiCompiled Vision",
+      "kind": "port",
+      "game": {
+        "title": "Mario Kart Wii",
+        "original_platform": "wii",
+        "original_release_year": 2008
+      },
+      "repo_url": "https://github.com/iChris4/Wiicompiled_VR",
+      "source_ref": null,
+      "source_url": "https://github.com/iChris4/Wiicompiled_VR/tree/df362e054fc73c6647e9251f0d8bb39b5038ff20",
+      "install_doc_url": "https://github.com/iChris4/Wiicompiled_VR/blob/df362e054fc73c6647e9251f0d8bb39b5038ff20/AVP-INSTALL.md",
+      "install_guide": "AVP-INSTALL.md",
+      "developer": {
+        "name": null,
+        "github": "iChris4",
+        "url": null,
+        "github_verified": true
+      },
+      "credits": [
+        {
+          "name": "iChris4",
+          "role": "WiiCompiled Vision, the Apple Vision Pro port",
+          "url": "https://github.com/iChris4/Wiicompiled_VR"
+        },
+        {
+          "name": "Trevorbilt",
+          "role": "Install guide and AVP Ports Index listing",
+          "url": "https://trevorbilt.com"
+        },
+        {
+          "name": "WiiCompiled",
+          "role": "The Mario Kart Wii static recompilation this fork builds on",
+          "url": "https://github.com/patchzyy/Wiicompiled"
+        },
+        {
+          "name": "Aurora",
+          "role": "GameCube and Wii graphics layer",
+          "url": "https://github.com/encounter/aurora"
+        },
+        {
+          "name": "Dawn",
+          "role": "WebGPU implementation under Aurora",
+          "url": "https://dawn.googlesource.com/dawn"
+        },
+        {
+          "name": "heurazy",
+          "role": "mario-kart-wii-VR-port, source of the cockpit wheel and hand steering",
+          "url": "https://github.com/heurazy/mario-kart-wii-VR-port"
+        },
+        {
+          "name": "Dolphin Emulator",
+          "role": "Hardware reference, DSP coefficient ROM and WiiConnect24 bootstrap files",
+          "url": "https://github.com/dolphin-emu/dolphin"
+        },
+        {
+          "name": "Retro Rewind (ZPL)",
+          "role": "The supported mod distribution",
+          "url": "https://wiki.tockdom.com/wiki/Retro_Rewind"
+        },
+        {
+          "name": "Nintendo",
+          "role": "Original game",
+          "url": null
+        }
+      ],
+      "upstream": [
+        "https://github.com/iChris4/Wiicompiled_VR",
+        "https://github.com/patchzyy/Wiicompiled",
+        "https://github.com/encounter/aurora",
+        "https://github.com/heurazy/mario-kart-wii-VR-port"
+      ],
+      "self_reported_status": "working",
+      "status_notes": "Runs on Apple Vision Pro (tested on visionOS 26.6.1): the game opens in its own window and immersive races enter and leave on their own. The docs call the port experimental; comfort, frame timing and hand driving are still being tuned. Needs Xcode 26.",
+      "owner_verified": {
+        "verified": false,
+        "verified_on": null,
+        "verified_commit": null
+      },
+      "trust_tier": "working",
+      "curator_own": false,
+      "health": {
+        "status": "ok",
+        "failing_since": null
+      },
+      "scanned_commit": "df362e054fc73c6647e9251f0d8bb39b5038ff20",
+      "scanned_at": "2026-12-04T19:46:11Z",
+      "scan_kind": "automated",
+      "commits_since_scan": 0,
+      "scan_state": "current",
+      "archived": false,
+      "last_commit_date": "2026-12-02T18:53:57Z",
+      "license": {
+        "kind": "open-source",
+        "spdx": "GPL-3.0"
+      },
+      "visionos_min": "2.0",
+      "input": [
+        "game-controller",
+        "hand-tracking"
+      ],
+      "experiences": [
+        "2d",
+        "3d-immersive",
+        "6dof-immersive"
+      ],
+      "install": [
+        "build"
+      ],
+      "tags": [
+        "racing",
+        "kart",
+        "mario-kart",
+        "wii",
+        "recompilation",
+        "vr",
+        "first-person",
+        "hand-tracking"
+      ],
+      "description": "Mario Kart Wii on Apple Vision Pro through WiiCompiled, a static recompilation with no emulator: 6DoF stereo races, from the chase camera or a life-size cockpit, with the game in its own window beside your other apps. Bring your own PAL disc image.",
+      "page_url": "https://github.com/edgytoast/avp-ports-index/blob/main/ports/wiicompiled-vr.md",
+      "media": {
+        "commit": "df362e054fc73c6647e9251f0d8bb39b5038ff20",
+        "source": "readme",
+        "icon": {
+          "kind": "layered",
+          "layers": [
+            {
+              "bytes": 253691,
+              "format": "png",
+              "height": 1024,
+              "layer": "back",
+              "sha256": "41b9bcea04bbdef6f1d19cf5f8eddcbb69ed38b29f9189f9d0b1c6d9dc4286a0",
+              "url": "https://raw.githubusercontent.com/iChris4/Wiicompiled_VR/df362e054fc73c6647e9251f0d8bb39b5038ff20/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png",
+              "width": 1024
+            },
+            {
+              "bytes": 176793,
+              "format": "png",
+              "height": 1024,
+              "layer": "middle",
+              "sha256": "060a7a5052f86fdf1197a06cfb620c32178ff7117edce35dfe8f938d47e98e03",
+              "url": "https://raw.githubusercontent.com/iChris4/Wiicompiled_VR/df362e054fc73c6647e9251f0d8bb39b5038ff20/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/Middle.png",
+              "width": 1024
+            },
+            {
+              "bytes": 125847,
+              "format": "png",
+              "height": 1024,
+              "layer": "front",
+              "sha256": "82e8514c1ef50f441942b49c0a5d6a5126e69248d917525ff5b044957895ecfc",
+              "url": "https://raw.githubusercontent.com/iChris4/Wiicompiled_VR/df362e054fc73c6647e9251f0d8bb39b5038ff20/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png",
+              "width": 1024
+            }
+          ]
+        },
+        "screenshots": [
+          {
+            "alt": "Mario Kart WiiCompiled VR logo (logo by Inkwreck)",
+            "bytes": 2528072,
+            "format": "png",
+            "height": 2464,
+            "sha256": "8c4c7ab51ac2ebbcf803f82e366e226a59ce8af0fcfef6b6517cf5e6747e8668",
+            "url": "https://raw.githubusercontent.com/iChris4/Wiicompiled_VR/df362e054fc73c6647e9251f0d8bb39b5038ff20/docs/images/wiicompiled-vr-logo.png",
+            "width": 4190
+          }
+        ]
       }
     },
     {
@@ -2374,176 +2544,6 @@
       "description": "Portal 2 in VR on Apple Vision Pro, from the Nintendo Switch version: stereo 3D, head tracking, and your hand aims the portal gun while Joy-Cons walk. Built on nxnative from your own Switch dump. Listed from a copy with an install guide.",
       "page_url": "https://github.com/edgytoast/avp-ports-index/blob/main/ports/portal-2-vr.md",
       "media": null
-    },
-    {
-      "id": "wiicompiled-vr",
-      "name": "WiiCompiled Vision",
-      "kind": "port",
-      "game": {
-        "title": "Mario Kart Wii",
-        "original_platform": "wii",
-        "original_release_year": 2008
-      },
-      "repo_url": "https://github.com/edgytoast/wiicompiled_vr-avp-index",
-      "source_ref": "vision-pro",
-      "source_url": "https://github.com/edgytoast/wiicompiled_vr-avp-index/tree/f260a632741b0028ba57e66c7d728ae431502ba4",
-      "install_doc_url": "https://github.com/edgytoast/wiicompiled_vr-avp-index/blob/f260a632741b0028ba57e66c7d728ae431502ba4/AVP-INSTALL.md",
-      "install_guide": "AVP-INSTALL.md",
-      "developer": {
-        "name": null,
-        "github": "iChris4",
-        "url": null,
-        "github_verified": false
-      },
-      "credits": [
-        {
-          "name": "iChris4",
-          "role": "WiiCompiled Vision, the Apple Vision Pro port",
-          "url": "https://github.com/iChris4/Wiicompiled_VR"
-        },
-        {
-          "name": "Trevorbilt",
-          "role": "Install guide and AVP Ports Index listing",
-          "url": "https://trevorbilt.com"
-        },
-        {
-          "name": "WiiCompiled",
-          "role": "The Mario Kart Wii static recompilation this fork builds on",
-          "url": "https://github.com/patchzyy/Wiicompiled"
-        },
-        {
-          "name": "Aurora",
-          "role": "GameCube and Wii graphics layer",
-          "url": "https://github.com/encounter/aurora"
-        },
-        {
-          "name": "Dawn",
-          "role": "WebGPU implementation under Aurora",
-          "url": "https://dawn.googlesource.com/dawn"
-        },
-        {
-          "name": "heurazy",
-          "role": "mario-kart-wii-VR-port, source of the cockpit wheel and hand steering",
-          "url": "https://github.com/heurazy/mario-kart-wii-VR-port"
-        },
-        {
-          "name": "Dolphin Emulator",
-          "role": "Hardware reference, DSP coefficient ROM and WiiConnect24 bootstrap files",
-          "url": "https://github.com/dolphin-emu/dolphin"
-        },
-        {
-          "name": "Retro Rewind (ZPL)",
-          "role": "The supported mod distribution",
-          "url": "https://wiki.tockdom.com/wiki/Retro_Rewind"
-        },
-        {
-          "name": "Nintendo",
-          "role": "Original game",
-          "url": null
-        }
-      ],
-      "upstream": [
-        "https://github.com/iChris4/Wiicompiled_VR",
-        "https://github.com/patchzyy/Wiicompiled",
-        "https://github.com/encounter/aurora",
-        "https://github.com/heurazy/mario-kart-wii-VR-port"
-      ],
-      "self_reported_status": "working",
-      "status_notes": "Runs on Apple Vision Pro (tested on visionOS 26.6.1): menus on a virtual screen, races in stereo. The docs call the port experimental; comfort, frame timing and bare-hand driving are still being tuned.",
-      "owner_verified": {
-        "verified": false,
-        "verified_on": null,
-        "verified_commit": null
-      },
-      "trust_tier": "working",
-      "curator_own": false,
-      "health": {
-        "status": "ok",
-        "failing_since": null
-      },
-      "scanned_commit": "f260a632741b0028ba57e66c7d728ae431502ba4",
-      "scanned_at": "2026-11-25T08:49:04Z",
-      "scan_kind": "automated",
-      "commits_since_scan": 0,
-      "scan_state": "current",
-      "archived": false,
-      "last_commit_date": "2026-11-24T22:52:35Z",
-      "license": {
-        "kind": "open-source",
-        "spdx": "GPL-3.0"
-      },
-      "visionos_min": "2.0",
-      "input": [
-        "game-controller",
-        "hand-tracking"
-      ],
-      "experiences": [
-        "2d",
-        "3d-immersive",
-        "6dof-immersive"
-      ],
-      "install": [
-        "build"
-      ],
-      "tags": [
-        "racing",
-        "kart",
-        "mario-kart",
-        "wii",
-        "recompilation",
-        "vr",
-        "first-person",
-        "hand-tracking"
-      ],
-      "description": "Mario Kart Wii on Apple Vision Pro through WiiCompiled, a static recompilation with no emulator: 6DoF stereo races, from the chase camera or a life-size cockpit, with menus on a virtual screen, or a window. Bring your own PAL disc image. Listed from a copy with an install guide.",
-      "page_url": "https://github.com/edgytoast/avp-ports-index/blob/main/ports/wiicompiled-vr.md",
-      "media": {
-        "commit": "f260a632741b0028ba57e66c7d728ae431502ba4",
-        "source": "readme",
-        "icon": {
-          "kind": "layered",
-          "layers": [
-            {
-              "bytes": 253691,
-              "format": "png",
-              "height": 1024,
-              "layer": "back",
-              "sha256": "41b9bcea04bbdef6f1d19cf5f8eddcbb69ed38b29f9189f9d0b1c6d9dc4286a0",
-              "url": "https://raw.githubusercontent.com/edgytoast/wiicompiled_vr-avp-index/f260a632741b0028ba57e66c7d728ae431502ba4/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png",
-              "width": 1024
-            },
-            {
-              "bytes": 176793,
-              "format": "png",
-              "height": 1024,
-              "layer": "middle",
-              "sha256": "060a7a5052f86fdf1197a06cfb620c32178ff7117edce35dfe8f938d47e98e03",
-              "url": "https://raw.githubusercontent.com/edgytoast/wiicompiled_vr-avp-index/f260a632741b0028ba57e66c7d728ae431502ba4/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/Middle.png",
-              "width": 1024
-            },
-            {
-              "bytes": 125847,
-              "format": "png",
-              "height": 1024,
-              "layer": "front",
-              "sha256": "82e8514c1ef50f441942b49c0a5d6a5126e69248d917525ff5b044957895ecfc",
-              "url": "https://raw.githubusercontent.com/edgytoast/wiicompiled_vr-avp-index/f260a632741b0028ba57e66c7d728ae431502ba4/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png",
-              "width": 1024
-            }
-          ]
-        },
-        "screenshots": [
-          {
-            "alt": "Mario Kart WiiCompiled VR logo (logo by Inkwreck)",
-            "bytes": 2528072,
-            "format": "png",
-            "height": 2464,
-            "sha256": "8c4c7ab51ac2ebbcf803f82e366e226a59ce8af0fcfef6b6517cf5e6747e8668",
-            "url": "https://raw.githubusercontent.com/edgytoast/wiicompiled_vr-avp-index/f260a632741b0028ba57e66c7d728ae431502ba4/docs/images/wiicompiled-vr-logo.png",
-            "width": 4190
-          }
-        ]
-      }
     },
     {
       "id": "spaghettikart",

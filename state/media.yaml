@@ -1309,8 +1309,8 @@ vxpro:
   source: readme
 wiicompiled-vr:
   choice: null
-  collected_at: '2026-11-25T20:21:03Z'
-  commit: f260a632741b0028ba57e66c7d728ae431502ba4
+  collected_at: '2026-12-04T19:46:14Z'
+  commit: df362e054fc73c6647e9251f0d8bb39b5038ff20
   icon:
     kind: layered
     layers:
@@ -1319,21 +1319,21 @@ wiicompiled-vr:
       height: 1024
       layer: back
       sha256: 41b9bcea04bbdef6f1d19cf5f8eddcbb69ed38b29f9189f9d0b1c6d9dc4286a0
-      url: https://raw.githubusercontent.com/edgytoast/wiicompiled_vr-avp-index/f260a632741b0028ba57e66c7d728ae431502ba4/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png
+      url: https://raw.githubusercontent.com/iChris4/Wiicompiled_VR/df362e054fc73c6647e9251f0d8bb39b5038ff20/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png
       width: 1024
     - bytes: 176793
       format: png
       height: 1024
       layer: middle
       sha256: 060a7a5052f86fdf1197a06cfb620c32178ff7117edce35dfe8f938d47e98e03
-      url: https://raw.githubusercontent.com/edgytoast/wiicompiled_vr-avp-index/f260a632741b0028ba57e66c7d728ae431502ba4/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/Middle.png
+      url: https://raw.githubusercontent.com/iChris4/Wiicompiled_VR/df362e054fc73c6647e9251f0d8bb39b5038ff20/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/Middle.png
       width: 1024
     - bytes: 125847
       format: png
       height: 1024
       layer: front
       sha256: 82e8514c1ef50f441942b49c0a5d6a5126e69248d917525ff5b044957895ecfc
-      url: https://raw.githubusercontent.com/edgytoast/wiicompiled_vr-avp-index/f260a632741b0028ba57e66c7d728ae431502ba4/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png
+      url: https://raw.githubusercontent.com/iChris4/Wiicompiled_VR/df362e054fc73c6647e9251f0d8bb39b5038ff20/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png
       width: 1024
   screenshots:
   - alt: Mario Kart WiiCompiled VR logo (logo by Inkwreck)
@@ -1341,7 +1341,7 @@ wiicompiled-vr:
     format: png
     height: 2464
     sha256: 8c4c7ab51ac2ebbcf803f82e366e226a59ce8af0fcfef6b6517cf5e6747e8668
-    url: https://raw.githubusercontent.com/edgytoast/wiicompiled_vr-avp-index/f260a632741b0028ba57e66c7d728ae431502ba4/docs/images/wiicompiled-vr-logo.png
+    url: https://raw.githubusercontent.com/iChris4/Wiicompiled_VR/df362e054fc73c6647e9251f0d8bb39b5038ff20/docs/images/wiicompiled-vr-logo.png
     width: 4190
   skipped:
   - reason: not this repo's file or a GitHub attachment
@@ -1356,6 +1356,8 @@ wiicompiled-vr:
     src: https://img.shields.io/badge/Retro%20Rewind-supported-FF375F
   - reason: not this repo's file or a GitHub attachment
     src: https://img.shields.io/badge/install%20with-Wheel%20Wizard-8B5CF6
+  - reason: not this repo's file or a GitHub attachment
+    src: https://img.shields.io/github/downloads/patchzyy/Wiicompiled/total?color=00B8D9&amp;logo=github
   - reason: not this repo's file or a GitHub attachment
     src: https://img.shields.io/badge/license-GPLv3-2EA44F?logo=gnu&amp;logoColor=white
   source: readme
