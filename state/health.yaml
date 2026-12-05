@@ -65,7 +65,7 @@
   warnings: []
 '720':
   archived: false
-  commits_since_scan: 1
+  commits_since_scan: 0
   consecutive_failures: 0
   curator_own: false
   decay_reset_at: '2026-11-22T06:55:54Z'
@@ -89,10 +89,11 @@
   scan_declines: 0
   scan_errors: 0
   scan_kind: automated
+  scan_provider_errors: 0
   scan_refused: false
-  scan_state: behind
-  scanned_at: '2026-11-23T07:04:44Z'
-  scanned_commit: 3cfa4f2305c4f1eb2b4b1958f9d89f03b994da82
+  scan_state: current
+  scanned_at: '2026-12-05T06:39:48Z'
+  scanned_commit: b06b1c39c8ed113856a74228178d2eb2be92a4c4
   testflight: null
   warnings: []
 animal-crossing-vr:

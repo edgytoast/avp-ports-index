@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/edgytoast/avp-ports-index/main/schema/feed-v1.schema.json",
   "schema_version": "1.8.0",
   "identifier": "com.trevorbilt.avp-ports-index",
-  "generated_at": "2026-12-05T06:32:34Z",
+  "generated_at": "2026-12-05T06:39:49Z",
   "publisher": {
     "name": "trevorbilt",
     "curator": "Trevor \"Toast\"",
@@ -4658,8 +4658,8 @@
       },
       "repo_url": "https://github.com/Ywach404/720-avp",
       "source_ref": null,
-      "source_url": "https://github.com/Ywach404/720-avp/tree/3cfa4f2305c4f1eb2b4b1958f9d89f03b994da82",
-      "install_doc_url": "https://github.com/Ywach404/720-avp/blob/3cfa4f2305c4f1eb2b4b1958f9d89f03b994da82/AVP-INSTALL.md",
+      "source_url": "https://github.com/Ywach404/720-avp/tree/b06b1c39c8ed113856a74228178d2eb2be92a4c4",
+      "install_doc_url": "https://github.com/Ywach404/720-avp/blob/b06b1c39c8ed113856a74228178d2eb2be92a4c4/AVP-INSTALL.md",
       "install_guide": "AVP-INSTALL.md",
       "developer": {
         "name": "A.Cervantez",
@@ -4695,11 +4695,11 @@
         "status": "ok",
         "failing_since": null
       },
-      "scanned_commit": "3cfa4f2305c4f1eb2b4b1958f9d89f03b994da82",
-      "scanned_at": "2026-11-23T07:04:44Z",
+      "scanned_commit": "b06b1c39c8ed113856a74228178d2eb2be92a4c4",
+      "scanned_at": "2026-12-05T06:39:48Z",
       "scan_kind": "automated",
-      "commits_since_scan": 1,
-      "scan_state": "behind",
+      "commits_since_scan": 0,
+      "scan_state": "current",
       "archived": false,
       "last_commit_date": "2026-12-01T19:50:29Z",
       "license": {
