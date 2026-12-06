@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/edgytoast/avp-ports-index/main/schema/feed-v1.schema.json",
   "schema_version": "1.8.0",
   "identifier": "com.trevorbilt.avp-ports-index",
-  "generated_at": "2026-12-05T06:39:49Z",
+  "generated_at": "2026-12-06T06:32:25Z",
   "publisher": {
     "name": "trevorbilt",
     "curator": "Trevor \"Toast\"",
@@ -76,10 +76,10 @@
       "scanned_commit": "f040bb74940af970c0f92e014ae0053ce3ce7e0a",
       "scanned_at": "2026-11-25T20:46:22Z",
       "scan_kind": "automated",
-      "commits_since_scan": 753,
+      "commits_since_scan": 866,
       "scan_state": "behind",
       "archived": false,
-      "last_commit_date": "2026-12-05T00:14:20Z",
+      "last_commit_date": "2026-12-06T04:15:18Z",
       "license": {
         "kind": "open-source",
         "spdx": "Apache-2.0"
@@ -953,10 +953,10 @@
       "scanned_commit": "fb42e6aa58125250f23a000af0cf98fab7ed4841",
       "scanned_at": "2026-12-04T06:51:26Z",
       "scan_kind": "automated",
-      "commits_since_scan": 0,
-      "scan_state": "current",
+      "commits_since_scan": 2,
+      "scan_state": "behind",
       "archived": false,
-      "last_commit_date": "2026-12-04T06:36:46Z",
+      "last_commit_date": "2026-12-05T06:34:23Z",
       "license": {
         "kind": "custom",
         "spdx": null
@@ -4617,10 +4617,10 @@
       "scanned_commit": "31aa41b4101a413f69113985120ba095e1c9586f",
       "scanned_at": "2026-11-16T21:12:19Z",
       "scan_kind": "curator-reviewed",
-      "commits_since_scan": 489,
+      "commits_since_scan": 495,
       "scan_state": "behind",
       "archived": false,
-      "last_commit_date": "2026-12-04T18:45:54Z",
+      "last_commit_date": "2026-12-05T09:13:04Z",
       "license": {
         "kind": "open-source",
         "spdx": "MIT"
@@ -4723,7 +4723,7 @@
       "description": "As far as I can find, the first standalone, JIT based Xbox 360 emulator on Apple Vision Pro, and a sibling to Xbawks, my original Xbox emulator. A port of XeniOS with a visionOS shell: the game on a big screen in your room, JIT through Apparition, Sense or gamepad input. Bring your own games.",
       "page_url": "https://github.com/edgytoast/avp-ports-index/blob/main/ports/720.md",
       "media": {
-        "commit": "3cfa4f2305c4f1eb2b4b1958f9d89f03b994da82",
+        "commit": "b06b1c39c8ed113856a74228178d2eb2be92a4c4",
         "source": "entry",
         "icon": {
           "kind": "layered",
@@ -4734,7 +4734,7 @@
               "height": 1024,
               "layer": "back",
               "sha256": "d9bb346acc31e380b383134cc2c7192d852287abc13e96dfcbcd8912a02cd7bd",
-              "url": "https://raw.githubusercontent.com/Ywach404/720-avp/3cfa4f2305c4f1eb2b4b1958f9d89f03b994da82/tools/xros/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png",
+              "url": "https://raw.githubusercontent.com/Ywach404/720-avp/b06b1c39c8ed113856a74228178d2eb2be92a4c4/tools/xros/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png",
               "width": 1024
             },
             {
@@ -4743,7 +4743,7 @@
               "height": 1024,
               "layer": "middle",
               "sha256": "a6be19caafbef503d7a98f6d7734f41b9295376f8d26757632c28048022502bf",
-              "url": "https://raw.githubusercontent.com/Ywach404/720-avp/3cfa4f2305c4f1eb2b4b1958f9d89f03b994da82/tools/xros/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/Middle.png",
+              "url": "https://raw.githubusercontent.com/Ywach404/720-avp/b06b1c39c8ed113856a74228178d2eb2be92a4c4/tools/xros/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/Middle.png",
               "width": 1024
             },
             {
@@ -4752,7 +4752,7 @@
               "height": 1024,
               "layer": "front",
               "sha256": "26c88108eff9d5cfaaa2ad7049234041faa455a4ffe76f77ab2018ce09c5c766",
-              "url": "https://raw.githubusercontent.com/Ywach404/720-avp/3cfa4f2305c4f1eb2b4b1958f9d89f03b994da82/tools/xros/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png",
+              "url": "https://raw.githubusercontent.com/Ywach404/720-avp/b06b1c39c8ed113856a74228178d2eb2be92a4c4/tools/xros/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png",
               "width": 1024
             }
           ]
@@ -4764,7 +4764,7 @@
             "format": "gif",
             "height": 428,
             "sha256": "5f8742a75c11913742b8fa0faa7f76a79ef4becca46b3fb4dd90a10278983abb",
-            "url": "https://raw.githubusercontent.com/Ywach404/720-avp/3cfa4f2305c4f1eb2b4b1958f9d89f03b994da82/docs/media/dashboard.gif",
+            "url": "https://raw.githubusercontent.com/Ywach404/720-avp/b06b1c39c8ed113856a74228178d2eb2be92a4c4/docs/media/dashboard.gif",
             "width": 760
           },
           {
@@ -4773,7 +4773,7 @@
             "format": "gif",
             "height": 406,
             "sha256": "82d69ab9b38838fca4c8a23057e4a286a5d433e6e2303d7d81d01f4e03d9e48a",
-            "url": "https://raw.githubusercontent.com/Ywach404/720-avp/3cfa4f2305c4f1eb2b4b1958f9d89f03b994da82/docs/media/halo3.gif",
+            "url": "https://raw.githubusercontent.com/Ywach404/720-avp/b06b1c39c8ed113856a74228178d2eb2be92a4c4/docs/media/halo3.gif",
             "width": 720
           },
           {
@@ -4782,7 +4782,7 @@
             "format": "gif",
             "height": 406,
             "sha256": "7bf0649c7db6a5ccde853b47d709490b8f8604cb046e3dc9e9746679596ace20",
-            "url": "https://raw.githubusercontent.com/Ywach404/720-avp/3cfa4f2305c4f1eb2b4b1958f9d89f03b994da82/docs/media/marble-blast.gif",
+            "url": "https://raw.githubusercontent.com/Ywach404/720-avp/b06b1c39c8ed113856a74228178d2eb2be92a4c4/docs/media/marble-blast.gif",
             "width": 720
           }
         ]
