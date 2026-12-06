@@ -6,10 +6,10 @@ Port by [@bettse](https://github.com/bettse)
 Start with this command, which gets exactly the code that was scanned:
 
 ```
-git clone https://github.com/edgytoast/voxelnative && cd voxelnative && git checkout b020b29aa54f76a37a9cb254f5622cd2297e5d8c && git submodule update --init --recursive
+git clone https://github.com/edgytoast/voxelnative && cd voxelnative && git checkout e80e17138ac9054d2a2a30903555574468af94b9 && git submodule update --init --recursive
 ```
 
-Then follow the [install guide](https://github.com/edgytoast/voxelnative/blob/b020b29aa54f76a37a9cb254f5622cd2297e5d8c/AVP-INSTALL.md) from its build steps. Skip only its step that clones or downloads this repo, which would fetch newer code that may not have been scanned; keep every other step, including dependency downloads.
+Then follow the [install guide](https://github.com/edgytoast/voxelnative/blob/e80e17138ac9054d2a2a30903555574468af94b9/AVP-INSTALL.md) from its build steps. Skip only its step that clones or downloads this repo, which would fetch newer code that may not have been scanned; keep every other step, including dependency downloads.
 
 | | |
 | --- | --- |
@@ -17,9 +17,9 @@ Then follow the [install guide](https://github.com/edgytoast/voxelnative/blob/b0
 | Status | Working: Joining a server and playing works in the headset, with VoxeLibre as the daily driver. The README calls it a work in progress, rough in places. |
 | Plays as | 6DoF immersive |
 | Health | OK |
-| Scan | Scanned 2026-12-06 · 3 commits since |
-| Source (scanned) | [edgytoast/voxelnative at b020b29aa54f](https://github.com/edgytoast/voxelnative/tree/b020b29aa54f76a37a9cb254f5622cd2297e5d8c) |
-| Install guide | [AVP-INSTALL.md at b020b29aa54f](https://github.com/edgytoast/voxelnative/blob/b020b29aa54f76a37a9cb254f5622cd2297e5d8c/AVP-INSTALL.md) |
+| Scan | Scanned 2026-12-06 · 0 commits since |
+| Source (scanned) | [edgytoast/voxelnative at e80e17138ac9](https://github.com/edgytoast/voxelnative/tree/e80e17138ac9054d2a2a30903555574468af94b9) |
+| Install guide | [AVP-INSTALL.md at e80e17138ac9](https://github.com/edgytoast/voxelnative/blob/e80e17138ac9054d2a2a30903555574468af94b9/AVP-INSTALL.md) |
 | Repo | [edgytoast/voxelnative](https://github.com/edgytoast/voxelnative) |
 | License | Custom license |
 | Last commit | 2026-12-05 |
