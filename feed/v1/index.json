@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/edgytoast/avp-ports-index/main/schema/feed-v1.schema.json",
   "schema_version": "1.8.0",
   "identifier": "com.trevorbilt.avp-ports-index",
-  "generated_at": "2026-12-07T06:53:10Z",
+  "generated_at": "2026-12-07T17:34:24Z",
   "publisher": {
     "name": "trevorbilt",
     "curator": "Trevor \"Toast\"",
@@ -4727,7 +4727,7 @@
       "description": "Cyberpunk 2077's Mac App Store edition in stereo VR on Apple Vision Pro, running on the headset with no streaming. Your Mac prepares and installs your own copy; Joy-Cons and tracked wrists move the in-game arms and weapons.",
       "page_url": "https://github.com/edgytoast/avp-ports-index/blob/main/ports/vxpro.md",
       "media": {
-        "commit": "4498bec05b35fa290e55663f798cab6c85f5595c",
+        "commit": "02febbe1ccf5c553182ef5a9f72b16740c596fa2",
         "source": "readme",
         "icon": {
           "kind": "layered",
@@ -4738,7 +4738,7 @@
               "height": 1024,
               "layer": "back",
               "sha256": "0162873ef9b550af036da1fd508bd93daf7a2176e3dfff451f44b62131e6a12d",
-              "url": "https://raw.githubusercontent.com/Ag3497120/VXpro/4498bec05b35fa290e55663f798cab6c85f5595c/app/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/back.png",
+              "url": "https://raw.githubusercontent.com/Ag3497120/VXpro/02febbe1ccf5c553182ef5a9f72b16740c596fa2/app/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/back.png",
               "width": 1024
             },
             {
@@ -4747,7 +4747,7 @@
               "height": 1024,
               "layer": "middle",
               "sha256": "484e617fd4dd2f44b5ed16d5160d064ee04aeeb22792ab2bbf379382939b7e84",
-              "url": "https://raw.githubusercontent.com/Ag3497120/VXpro/4498bec05b35fa290e55663f798cab6c85f5595c/app/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/middle.png",
+              "url": "https://raw.githubusercontent.com/Ag3497120/VXpro/02febbe1ccf5c553182ef5a9f72b16740c596fa2/app/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/middle.png",
               "width": 1024
             },
             {
@@ -4756,7 +4756,7 @@
               "height": 1024,
               "layer": "front",
               "sha256": "67b6d661e1551fa99004124066a3d57abb06363bd07e9f1999d310f7e64e654f",
-              "url": "https://raw.githubusercontent.com/Ag3497120/VXpro/4498bec05b35fa290e55663f798cab6c85f5595c/app/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/front.png",
+              "url": "https://raw.githubusercontent.com/Ag3497120/VXpro/02febbe1ccf5c553182ef5a9f72b16740c596fa2/app/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/front.png",
               "width": 1024
             }
           ]
