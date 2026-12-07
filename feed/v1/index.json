@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/edgytoast/avp-ports-index/main/schema/feed-v1.schema.json",
   "schema_version": "1.8.0",
   "identifier": "com.trevorbilt.avp-ports-index",
-  "generated_at": "2026-12-07T17:34:24Z",
+  "generated_at": "2026-12-07T18:54:28Z",
   "publisher": {
     "name": "trevorbilt",
     "curator": "Trevor \"Toast\"",
@@ -1013,6 +1013,146 @@
               "layer": "front",
               "sha256": "a2356b0fb96058dac64c723e4476fc34aac3803a73e991b4e3d922f9dde868f0",
               "url": "https://raw.githubusercontent.com/edgytoast/voxelnative/e80e17138ac9054d2a2a30903555574468af94b9/native/Sources/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/icon_front.png",
+              "width": 1024
+            }
+          ]
+        },
+        "screenshots": []
+      }
+    },
+    {
+      "id": "ets2-vr",
+      "name": "Euro Truck Simulator 2 VR on Apple Vision Pro",
+      "kind": "port",
+      "game": {
+        "title": "Euro Truck Simulator 2",
+        "original_platform": "pc",
+        "original_release_year": 2012
+      },
+      "repo_url": "https://github.com/KiiWiiMeow/EuroTruckSimulator2VR-VisionPro",
+      "source_ref": null,
+      "source_url": "https://github.com/KiiWiiMeow/EuroTruckSimulator2VR-VisionPro/tree/b78dc8dc4d0e62b1f0f5cb37e2a644e84cfb8bf9",
+      "install_doc_url": "https://github.com/KiiWiiMeow/EuroTruckSimulator2VR-VisionPro/blob/b78dc8dc4d0e62b1f0f5cb37e2a644e84cfb8bf9/AVP-INSTALL.md",
+      "install_guide": "AVP-INSTALL.md",
+      "developer": {
+        "name": null,
+        "github": "KiiWiiMeow",
+        "url": null,
+        "github_verified": true
+      },
+      "credits": [
+        {
+          "name": "KiiWiiMeow",
+          "role": "The visionOS port",
+          "url": "https://github.com/KiiWiiMeow/EuroTruckSimulator2VR-VisionPro"
+        },
+        {
+          "name": "gseddon",
+          "role": "Skyrim VR on Apple Vision Pro, the VXRuntime port it builds on",
+          "url": "https://github.com/gseddon/Skyrim-VR-Vision-Pro"
+        },
+        {
+          "name": "Ag3497120",
+          "role": "VeRantyx, the x86-64 to ARM64 recompiler and Windows layer",
+          "url": "https://github.com/Ag3497120/VeRantyx"
+        },
+        {
+          "name": "Supreeeme",
+          "role": "xrizer, OpenVR on OpenXR",
+          "url": "https://github.com/Supreeeme/xrizer"
+        },
+        {
+          "name": "shinyquagsire23",
+          "role": "Klepton, the source of its visionOS OpenXR provider",
+          "url": "https://github.com/shinyquagsire23/Klepton"
+        },
+        {
+          "name": "SCS Software",
+          "role": "Original game",
+          "url": null
+        }
+      ],
+      "upstream": [
+        "https://github.com/gseddon/Skyrim-VR-Vision-Pro",
+        "https://github.com/Ag3497120/VeRantyx"
+      ],
+      "self_reported_status": "working",
+      "status_notes": "The developer reports it plays well: career, in-cab driving, Route Advisor, saves, sound and Sense controllers, smooth on Ultra with cab mirrors off. Built for game v1.62.2.1. Needs a paid Apple Developer account. Not tested by the curator.",
+      "owner_verified": {
+        "verified": false,
+        "verified_on": null,
+        "verified_commit": null
+      },
+      "trust_tier": "working",
+      "curator_own": false,
+      "health": {
+        "status": "ok",
+        "failing_since": null
+      },
+      "scanned_commit": "b78dc8dc4d0e62b1f0f5cb37e2a644e84cfb8bf9",
+      "scanned_at": "2026-12-07T18:54:23Z",
+      "scan_kind": "automated",
+      "commits_since_scan": 0,
+      "scan_state": "current",
+      "archived": false,
+      "last_commit_date": "2026-12-05T18:33:42Z",
+      "license": {
+        "kind": "open-source",
+        "spdx": "MIT"
+      },
+      "visionos_min": "26.0",
+      "input": [
+        "game-controller"
+      ],
+      "experiences": [
+        "6dof-immersive"
+      ],
+      "install": [
+        "build"
+      ],
+      "tags": [
+        "euro-truck-simulator-2",
+        "ets2",
+        "vr",
+        "6dof",
+        "driving",
+        "simulation",
+        "steam",
+        "aot-recompilation"
+      ],
+      "description": "The Windows PC version of Euro Truck Simulator 2 in full VR on Apple Vision Pro itself, with no PC or streaming: your Mac recompiles your own Steam copy for Apple silicon once, and the headset drives it with PS VR2 Sense controllers or a gamepad.",
+      "page_url": "https://github.com/edgytoast/avp-ports-index/blob/main/ports/ets2-vr.md",
+      "media": {
+        "commit": "b78dc8dc4d0e62b1f0f5cb37e2a644e84cfb8bf9",
+        "source": "readme",
+        "icon": {
+          "kind": "layered",
+          "layers": [
+            {
+              "bytes": 109718,
+              "format": "png",
+              "height": 1024,
+              "layer": "back",
+              "sha256": "d2713e3517eac4d5c6128c702b8e8cb1c4420947ee45b481e65effb8580115f0",
+              "url": "https://raw.githubusercontent.com/KiiWiiMeow/EuroTruckSimulator2VR-VisionPro/b78dc8dc4d0e62b1f0f5cb37e2a644e84cfb8bf9/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png",
+              "width": 1024
+            },
+            {
+              "bytes": 365831,
+              "format": "png",
+              "height": 1024,
+              "layer": "middle",
+              "sha256": "99039788e007be6a3bd2ee84dec3a813d1c779326fa16b773123c811bab88137",
+              "url": "https://raw.githubusercontent.com/KiiWiiMeow/EuroTruckSimulator2VR-VisionPro/b78dc8dc4d0e62b1f0f5cb37e2a644e84cfb8bf9/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/Middle.png",
+              "width": 1024
+            },
+            {
+              "bytes": 653609,
+              "format": "png",
+              "height": 1024,
+              "layer": "front",
+              "sha256": "e07f9b7c457eeb2389fc75790b23f78497d5551401faa54ce5b6e381aedf9567",
+              "url": "https://raw.githubusercontent.com/KiiWiiMeow/EuroTruckSimulator2VR-VisionPro/b78dc8dc4d0e62b1f0f5cb37e2a644e84cfb8bf9/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png",
               "width": 1024
             }
           ]

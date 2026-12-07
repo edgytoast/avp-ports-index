@@ -422,6 +422,14 @@ events:
   kind: port
   logged: '2026-12-04T19:46:14Z'
   name: WiiCompiled Vision
+- at: '2026-12-07T18:54:24Z'
+  developer: '@KiiWiiMeow'
+  event: added
+  game: Euro Truck Simulator 2
+  id: ets2-vr
+  kind: port
+  logged: '2026-12-07T18:54:28Z'
+  name: Euro Truck Simulator 2 VR on Apple Vision Pro
 schema_version: 1
 seen:
   listed:
@@ -513,6 +521,16 @@ seen:
       prebuilt: false
       repo: https://github.com/Ywach404/embrace
       status: developer-verified
+      testflight: false
+      verified: false
+    ets2-vr:
+      developer: '@KiiWiiMeow'
+      game: Euro Truck Simulator 2
+      kind: port
+      name: Euro Truck Simulator 2 VR on Apple Vision Pro
+      prebuilt: false
+      repo: https://github.com/KiiWiiMeow/EuroTruckSimulator2VR-VisionPro
+      status: working
       testflight: false
       verified: false
     galaxyvision:

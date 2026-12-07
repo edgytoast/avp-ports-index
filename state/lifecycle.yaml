@@ -88,6 +88,16 @@ embrace:
   status: listed
   submitted_by: Ywach404
   submitted_by_id: 155030226
+ets2-vr:
+  by: merge
+  changed_at: '2026-12-07T18:54:24Z'
+  listed_at: '2026-12-07T18:54:24Z'
+  owner_approved: false
+  repo: https://github.com/KiiWiiMeow/EuroTruckSimulator2VR-VisionPro
+  repo_id: 1484993127
+  status: listed
+  submitted_by: edgytoast
+  submitted_by_id: 146565462
 galaxyvision:
   by: merge
   changed_at: '2026-10-30T16:05:41Z'

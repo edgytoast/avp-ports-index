@@ -355,6 +355,37 @@ embrace:
     width: 1920
   skipped: []
   source: entry
+ets2-vr:
+  choice: null
+  collected_at: '2026-12-07T18:54:27Z'
+  commit: b78dc8dc4d0e62b1f0f5cb37e2a644e84cfb8bf9
+  icon:
+    kind: layered
+    layers:
+    - bytes: 109718
+      format: png
+      height: 1024
+      layer: back
+      sha256: d2713e3517eac4d5c6128c702b8e8cb1c4420947ee45b481e65effb8580115f0
+      url: https://raw.githubusercontent.com/KiiWiiMeow/EuroTruckSimulator2VR-VisionPro/b78dc8dc4d0e62b1f0f5cb37e2a644e84cfb8bf9/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png
+      width: 1024
+    - bytes: 365831
+      format: png
+      height: 1024
+      layer: middle
+      sha256: 99039788e007be6a3bd2ee84dec3a813d1c779326fa16b773123c811bab88137
+      url: https://raw.githubusercontent.com/KiiWiiMeow/EuroTruckSimulator2VR-VisionPro/b78dc8dc4d0e62b1f0f5cb37e2a644e84cfb8bf9/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/Middle.png
+      width: 1024
+    - bytes: 653609
+      format: png
+      height: 1024
+      layer: front
+      sha256: e07f9b7c457eeb2389fc75790b23f78497d5551401faa54ce5b6e381aedf9567
+      url: https://raw.githubusercontent.com/KiiWiiMeow/EuroTruckSimulator2VR-VisionPro/b78dc8dc4d0e62b1f0f5cb37e2a644e84cfb8bf9/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png
+      width: 1024
+  screenshots: []
+  skipped: []
+  source: readme
 galaxyvision:
   choice: null
   collected_at: '2026-10-30T16:05:45Z'
