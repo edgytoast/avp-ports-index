@@ -1252,7 +1252,7 @@ voxelnative:
   warnings: []
 vxpro:
   archived: false
-  commits_since_scan: 6
+  commits_since_scan: 0
   consecutive_failures: 0
   curator_own: false
   decay_reset_at: '2026-11-16T00:45:49Z'
@@ -1272,13 +1272,15 @@ vxpro:
   rescan_after: null
   rescan_hold: false
   routes: []
-  scan_confidence: 96
+  scan_confidence: 97
   scan_declines: 0
+  scan_errors: 0
   scan_kind: automated
+  scan_provider_errors: 0
   scan_refused: false
-  scan_state: behind
-  scanned_at: '2026-11-16T00:45:49Z'
-  scanned_commit: 4498bec05b35fa290e55663f798cab6c85f5595c
+  scan_state: current
+  scanned_at: '2026-12-07T06:53:09Z'
+  scanned_commit: 02febbe1ccf5c553182ef5a9f72b16740c596fa2
   testflight: null
   warnings: []
 wiicompiled-vr:

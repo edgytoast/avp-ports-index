@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/edgytoast/avp-ports-index/main/schema/feed-v1.schema.json",
   "schema_version": "1.8.0",
   "identifier": "com.trevorbilt.avp-ports-index",
-  "generated_at": "2026-12-07T06:45:00Z",
+  "generated_at": "2026-12-07T06:53:10Z",
   "publisher": {
     "name": "trevorbilt",
     "curator": "Trevor \"Toast\"",
@@ -4658,8 +4658,8 @@
       },
       "repo_url": "https://github.com/Ag3497120/VXpro",
       "source_ref": null,
-      "source_url": "https://github.com/Ag3497120/VXpro/tree/4498bec05b35fa290e55663f798cab6c85f5595c",
-      "install_doc_url": "https://github.com/Ag3497120/VXpro/blob/4498bec05b35fa290e55663f798cab6c85f5595c/AVP-INSTALL.md",
+      "source_url": "https://github.com/Ag3497120/VXpro/tree/02febbe1ccf5c553182ef5a9f72b16740c596fa2",
+      "install_doc_url": "https://github.com/Ag3497120/VXpro/blob/02febbe1ccf5c553182ef5a9f72b16740c596fa2/AVP-INSTALL.md",
       "install_guide": "AVP-INSTALL.md",
       "developer": {
         "name": null,
@@ -4693,11 +4693,11 @@
         "status": "ok",
         "failing_since": null
       },
-      "scanned_commit": "4498bec05b35fa290e55663f798cab6c85f5595c",
-      "scanned_at": "2026-11-16T00:45:49Z",
+      "scanned_commit": "02febbe1ccf5c553182ef5a9f72b16740c596fa2",
+      "scanned_at": "2026-12-07T06:53:09Z",
       "scan_kind": "automated",
-      "commits_since_scan": 6,
-      "scan_state": "behind",
+      "commits_since_scan": 0,
+      "scan_state": "current",
       "archived": false,
       "last_commit_date": "2026-12-06T19:47:02Z",
       "license": {

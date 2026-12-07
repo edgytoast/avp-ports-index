@@ -6,10 +6,10 @@ Port by [@Ag3497120](https://github.com/Ag3497120)
 Start with this command, which gets exactly the code that was scanned:
 
 ```
-git clone https://github.com/Ag3497120/VXpro && cd VXpro && git checkout 4498bec05b35fa290e55663f798cab6c85f5595c && git submodule update --init --recursive
+git clone https://github.com/Ag3497120/VXpro && cd VXpro && git checkout 02febbe1ccf5c553182ef5a9f72b16740c596fa2 && git submodule update --init --recursive
 ```
 
-Then follow the [install guide](https://github.com/Ag3497120/VXpro/blob/4498bec05b35fa290e55663f798cab6c85f5595c/AVP-INSTALL.md) from its build steps. Skip only its step that clones or downloads this repo, which would fetch newer code that may not have been scanned; keep every other step, including dependency downloads.
+Then follow the [install guide](https://github.com/Ag3497120/VXpro/blob/02febbe1ccf5c553182ef5a9f72b16740c596fa2/AVP-INSTALL.md) from its build steps. Skip only its step that clones or downloads this repo, which would fetch newer code that may not have been scanned; keep every other step, including dependency downloads.
 
 | | |
 | --- | --- |
@@ -17,9 +17,9 @@ Then follow the [install guide](https://github.com/Ag3497120/VXpro/blob/4498bec0
 | Status | Partially working: An experimental preview, per the developer: stereo VR on an M2 headset at about 37 fps, reprojected. Borders can show in some vehicle and story scenes; only English voice on 2.5.0. Needs 85 to 160 GB free on the headset. Not tested by the curator. |
 | Plays as | 6DoF immersive |
 | Health | OK |
-| Scan | Scanned 2026-11-16 · 6 commits since |
-| Source (scanned) | [Ag3497120/VXpro at 4498bec05b35](https://github.com/Ag3497120/VXpro/tree/4498bec05b35fa290e55663f798cab6c85f5595c) |
-| Install guide | [AVP-INSTALL.md at 4498bec05b35](https://github.com/Ag3497120/VXpro/blob/4498bec05b35fa290e55663f798cab6c85f5595c/AVP-INSTALL.md) |
+| Scan | Scanned 2026-12-07 · 0 commits since |
+| Source (scanned) | [Ag3497120/VXpro at 02febbe1ccf5](https://github.com/Ag3497120/VXpro/tree/02febbe1ccf5c553182ef5a9f72b16740c596fa2) |
+| Install guide | [AVP-INSTALL.md at 02febbe1ccf5](https://github.com/Ag3497120/VXpro/blob/02febbe1ccf5c553182ef5a9f72b16740c596fa2/AVP-INSTALL.md) |
 | Repo | [Ag3497120/VXpro](https://github.com/Ag3497120/VXpro) |
 | License | MIT |
 | Last commit | 2026-12-06 |
