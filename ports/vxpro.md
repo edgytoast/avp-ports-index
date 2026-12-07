@@ -17,12 +17,12 @@ Then follow the [install guide](https://github.com/Ag3497120/VXpro/blob/4498bec0
 | Status | Partially working: An experimental preview, per the developer: stereo VR on an M2 headset at about 37 fps, reprojected. Borders can show in some vehicle and story scenes; only English voice on 2.5.0. Needs 85 to 160 GB free on the headset. Not tested by the curator. |
 | Plays as | 6DoF immersive |
 | Health | OK |
-| Scan | Scanned 2026-11-16 · 0 commits since |
+| Scan | Scanned 2026-11-16 · 6 commits since |
 | Source (scanned) | [Ag3497120/VXpro at 4498bec05b35](https://github.com/Ag3497120/VXpro/tree/4498bec05b35fa290e55663f798cab6c85f5595c) |
 | Install guide | [AVP-INSTALL.md at 4498bec05b35](https://github.com/Ag3497120/VXpro/blob/4498bec05b35fa290e55663f798cab6c85f5595c/AVP-INSTALL.md) |
 | Repo | [Ag3497120/VXpro](https://github.com/Ag3497120/VXpro) |
 | License | MIT |
-| Last commit | 2026-11-16 |
+| Last commit | 2026-12-06 |
 | Input | game controller, hand tracking |
 | Tags | cyberpunk-2077, vr, 6dof, first-person, open-world, mac-app-store, hand-tracking |
 

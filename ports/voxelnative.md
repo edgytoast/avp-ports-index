@@ -22,7 +22,7 @@ Then follow the [install guide](https://github.com/edgytoast/voxelnative/blob/e8
 | Install guide | [AVP-INSTALL.md at e80e17138ac9](https://github.com/edgytoast/voxelnative/blob/e80e17138ac9054d2a2a30903555574468af94b9/AVP-INSTALL.md) |
 | Repo | [edgytoast/voxelnative](https://github.com/edgytoast/voxelnative) |
 | License | Custom license |
-| Last commit | 2026-12-05 |
+| Last commit | 2026-12-06 |
 | visionOS | 26.0 or later |
 | Input | game controller |
 | Tags | luanti, minetest, voxelibre, voxel, sandbox, vr, 6dof |
