@@ -1,0 +1,41 @@
+schema_version: 1
+id: phasmophobia-vr
+name: Phasmophobia VR on Apple Vision Pro
+game:
+  title: Phasmophobia
+  original_platform: pc
+  original_release_year: 2020
+repo: https://github.com/KiiWiiMeow/PhasmophobiaVR-VisionProNative
+developer:
+  github: KiiWiiMeow
+status: partially-working
+status_notes: "Experimental, per the developer: lobby, truck, ghost hunts, sound, saves and Sense controllers run on the headset. Singleplayer is tested far more than online, and new areas can pause once for shaders. Needs a paid Apple Developer account. Not tested by the curator."
+visionos_min: "26.0"
+input: [game-controller]
+experiences: [6dof-immersive]
+install: [build]
+description: >-
+  The Windows PC version of Phasmophobia in full VR on Apple Vision Pro itself, with no PC or streaming: your Mac recompiles
+  your own Steam copy for Apple silicon once, and the headset runs the ghost hunt with PS VR2 Sense controllers.
+tags: [phasmophobia, vr, 6dof, horror, co-op, steam, unity, aot-recompilation]
+credits:
+  - name: KiiWiiMeow
+    role: The visionOS port
+    url: https://github.com/KiiWiiMeow/PhasmophobiaVR-VisionProNative
+  - name: gseddon
+    role: Skyrim VR on Apple Vision Pro, the VXRuntime port it builds on
+    url: https://github.com/gseddon/Skyrim-VR-Vision-Pro
+  - name: Ag3497120
+    role: VeRantyx, the x86-64 to ARM64 recompiler and Windows layer
+    url: https://github.com/Ag3497120/VeRantyx
+  - name: Supreeeme
+    role: xrizer, OpenVR on OpenXR
+    url: https://github.com/Supreeeme/xrizer
+  - name: shinyquagsire23
+    role: Klepton, the source of its visionOS OpenXR provider
+    url: https://github.com/shinyquagsire23/Klepton
+  - name: Kinetic Games
+    role: Original game
+upstream:
+  - https://github.com/gseddon/Skyrim-VR-Vision-Pro
+  - https://github.com/Ag3497120/VeRantyx
