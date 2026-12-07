@@ -1,0 +1,41 @@
+schema_version: 1
+id: ets2-vr
+name: Euro Truck Simulator 2 VR on Apple Vision Pro
+game:
+  title: Euro Truck Simulator 2
+  original_platform: pc
+  original_release_year: 2012
+repo: https://github.com/KiiWiiMeow/EuroTruckSimulator2VR-VisionPro
+developer:
+  github: KiiWiiMeow
+status: working
+status_notes: "The developer reports it plays well: career, in-cab driving, Route Advisor, saves, sound and Sense controllers, smooth on Ultra with cab mirrors off. Built for game v1.62.2.1. Needs a paid Apple Developer account. Not tested by the curator."
+visionos_min: "26.0"
+input: [game-controller]
+experiences: [6dof-immersive]
+install: [build]
+description: >-
+  The Windows PC version of Euro Truck Simulator 2 in full VR on Apple Vision Pro itself, with no PC or streaming: your Mac
+  recompiles your own Steam copy for Apple silicon once, and the headset drives it with PS VR2 Sense controllers or a gamepad.
+tags: [euro-truck-simulator-2, ets2, vr, 6dof, driving, simulation, steam, aot-recompilation]
+credits:
+  - name: KiiWiiMeow
+    role: The visionOS port
+    url: https://github.com/KiiWiiMeow/EuroTruckSimulator2VR-VisionPro
+  - name: gseddon
+    role: Skyrim VR on Apple Vision Pro, the VXRuntime port it builds on
+    url: https://github.com/gseddon/Skyrim-VR-Vision-Pro
+  - name: Ag3497120
+    role: VeRantyx, the x86-64 to ARM64 recompiler and Windows layer
+    url: https://github.com/Ag3497120/VeRantyx
+  - name: Supreeeme
+    role: xrizer, OpenVR on OpenXR
+    url: https://github.com/Supreeeme/xrizer
+  - name: shinyquagsire23
+    role: Klepton, the source of its visionOS OpenXR provider
+    url: https://github.com/shinyquagsire23/Klepton
+  - name: SCS Software
+    role: Original game
+upstream:
+  - https://github.com/gseddon/Skyrim-VR-Vision-Pro
+  - https://github.com/Ag3497120/VeRantyx
