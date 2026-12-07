@@ -705,6 +705,37 @@ perfect-dark:
     width: 1920
   skipped: []
   source: readme
+phasmophobia-vr:
+  choice: null
+  collected_at: '2026-12-07T20:01:06Z'
+  commit: 3f796810bc653f334901d36e8226c6571ba05bdf
+  icon:
+    kind: layered
+    layers:
+    - bytes: 6488
+      format: png
+      height: 1024
+      layer: back
+      sha256: a92c05a208bf9b7a3fc8056e0adb7f878f7b0463c266c6fa8095dbaf788033c0
+      url: https://raw.githubusercontent.com/KiiWiiMeow/PhasmophobiaVR-VisionProNative/3f796810bc653f334901d36e8226c6571ba05bdf/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png
+      width: 1024
+    - bytes: 45251
+      format: png
+      height: 1024
+      layer: middle
+      sha256: cedf17fd0872211811ffb8c3875bf03cbdf546dc25eebfa3a9e074f5ab455d4f
+      url: https://raw.githubusercontent.com/KiiWiiMeow/PhasmophobiaVR-VisionProNative/3f796810bc653f334901d36e8226c6571ba05bdf/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/Middle.png
+      width: 1024
+    - bytes: 45062
+      format: png
+      height: 1024
+      layer: front
+      sha256: 9c16984f53c5f128fa78991df763e0f33ff2cdd07f48dc5caf6210e2e42510e6
+      url: https://raw.githubusercontent.com/KiiWiiMeow/PhasmophobiaVR-VisionProNative/3f796810bc653f334901d36e8226c6571ba05bdf/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png
+      width: 1024
+  screenshots: []
+  skipped: []
+  source: readme
 pokemon-gen1recomp:
   choice: null
   collected_at: '2026-11-25T20:20:43Z'

@@ -430,6 +430,14 @@ events:
   kind: port
   logged: '2026-12-07T18:54:28Z'
   name: Euro Truck Simulator 2 VR on Apple Vision Pro
+- at: '2026-12-07T20:01:02Z'
+  developer: '@KiiWiiMeow'
+  event: added
+  game: Phasmophobia
+  id: phasmophobia-vr
+  kind: port
+  logged: '2026-12-07T20:01:07Z'
+  name: Phasmophobia VR on Apple Vision Pro
 schema_version: 1
 seen:
   listed:
@@ -651,6 +659,16 @@ seen:
       prebuilt: true
       repo: https://github.com/edgytoast/perfect-dark-ios
       status: working
+      testflight: false
+      verified: false
+    phasmophobia-vr:
+      developer: '@KiiWiiMeow'
+      game: Phasmophobia
+      kind: port
+      name: Phasmophobia VR on Apple Vision Pro
+      prebuilt: false
+      repo: https://github.com/KiiWiiMeow/PhasmophobiaVR-VisionProNative
+      status: partially-working
       testflight: false
       verified: false
     pokemon-gen1recomp:

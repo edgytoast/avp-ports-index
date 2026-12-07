@@ -9,6 +9,7 @@ Want a heads-up instead of checking? Each week with news also goes out as a [rel
 
 ## December 2026
 
+- **Dec 7.** *Phasmophobia* joined the index: [Phasmophobia VR on Apple Vision Pro](ports/phasmophobia-vr.md) by @KiiWiiMeow.
 - **Dec 7.** *Euro Truck Simulator 2* joined the index: [Euro Truck Simulator 2 VR on Apple Vision Pro](ports/ets2-vr.md) by @KiiWiiMeow.
 - **Dec 4.** [WiiCompiled Vision](ports/wiicompiled-vr.md) (*Mario Kart Wii*): now listed from [iChris4/Wiicompiled_VR](https://github.com/iChris4/Wiicompiled_VR).
 - **Dec 2.** *Parasite Eve* joined the index: [Parasite AVP](ports/parasite-avp.md) by A. Cervantez.

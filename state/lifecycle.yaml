@@ -218,6 +218,16 @@ perfect-dark:
   status: listed
   submitted_by: edgytoast
   submitted_by_id: 146565462
+phasmophobia-vr:
+  by: merge
+  changed_at: '2026-12-07T20:01:02Z'
+  listed_at: '2026-12-07T20:01:02Z'
+  owner_approved: false
+  repo: https://github.com/KiiWiiMeow/PhasmophobiaVR-VisionProNative
+  repo_id: 1485000636
+  status: listed
+  submitted_by: edgytoast
+  submitted_by_id: 146565462
 pokemon-gen1recomp:
   by: merge
   changed_at: '2026-11-13T22:49:54Z'

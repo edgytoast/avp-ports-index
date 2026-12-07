@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/edgytoast/avp-ports-index/main/schema/feed-v1.schema.json",
   "schema_version": "1.8.0",
   "identifier": "com.trevorbilt.avp-ports-index",
-  "generated_at": "2026-12-07T18:54:28Z",
+  "generated_at": "2026-12-07T20:01:07Z",
   "publisher": {
     "name": "trevorbilt",
     "curator": "Trevor \"Toast\"",
@@ -4897,6 +4897,146 @@
               "layer": "front",
               "sha256": "67b6d661e1551fa99004124066a3d57abb06363bd07e9f1999d310f7e64e654f",
               "url": "https://raw.githubusercontent.com/Ag3497120/VXpro/02febbe1ccf5c553182ef5a9f72b16740c596fa2/app/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/front.png",
+              "width": 1024
+            }
+          ]
+        },
+        "screenshots": []
+      }
+    },
+    {
+      "id": "phasmophobia-vr",
+      "name": "Phasmophobia VR on Apple Vision Pro",
+      "kind": "port",
+      "game": {
+        "title": "Phasmophobia",
+        "original_platform": "pc",
+        "original_release_year": 2020
+      },
+      "repo_url": "https://github.com/KiiWiiMeow/PhasmophobiaVR-VisionProNative",
+      "source_ref": null,
+      "source_url": "https://github.com/KiiWiiMeow/PhasmophobiaVR-VisionProNative/tree/3f796810bc653f334901d36e8226c6571ba05bdf",
+      "install_doc_url": "https://github.com/KiiWiiMeow/PhasmophobiaVR-VisionProNative/blob/3f796810bc653f334901d36e8226c6571ba05bdf/AVP-INSTALL.md",
+      "install_guide": "AVP-INSTALL.md",
+      "developer": {
+        "name": null,
+        "github": "KiiWiiMeow",
+        "url": null,
+        "github_verified": true
+      },
+      "credits": [
+        {
+          "name": "KiiWiiMeow",
+          "role": "The visionOS port",
+          "url": "https://github.com/KiiWiiMeow/PhasmophobiaVR-VisionProNative"
+        },
+        {
+          "name": "gseddon",
+          "role": "Skyrim VR on Apple Vision Pro, the VXRuntime port it builds on",
+          "url": "https://github.com/gseddon/Skyrim-VR-Vision-Pro"
+        },
+        {
+          "name": "Ag3497120",
+          "role": "VeRantyx, the x86-64 to ARM64 recompiler and Windows layer",
+          "url": "https://github.com/Ag3497120/VeRantyx"
+        },
+        {
+          "name": "Supreeeme",
+          "role": "xrizer, OpenVR on OpenXR",
+          "url": "https://github.com/Supreeeme/xrizer"
+        },
+        {
+          "name": "shinyquagsire23",
+          "role": "Klepton, the source of its visionOS OpenXR provider",
+          "url": "https://github.com/shinyquagsire23/Klepton"
+        },
+        {
+          "name": "Kinetic Games",
+          "role": "Original game",
+          "url": null
+        }
+      ],
+      "upstream": [
+        "https://github.com/gseddon/Skyrim-VR-Vision-Pro",
+        "https://github.com/Ag3497120/VeRantyx"
+      ],
+      "self_reported_status": "partially-working",
+      "status_notes": "Experimental, per the developer: lobby, truck, ghost hunts, sound, saves and Sense controllers run on the headset. Singleplayer is tested far more than online, and new areas can pause once for shaders. Needs a paid Apple Developer account. Not tested by the curator.",
+      "owner_verified": {
+        "verified": false,
+        "verified_on": null,
+        "verified_commit": null
+      },
+      "trust_tier": "partially-working",
+      "curator_own": false,
+      "health": {
+        "status": "ok",
+        "failing_since": null
+      },
+      "scanned_commit": "3f796810bc653f334901d36e8226c6571ba05bdf",
+      "scanned_at": "2026-12-07T20:01:01Z",
+      "scan_kind": "automated",
+      "commits_since_scan": 0,
+      "scan_state": "current",
+      "archived": false,
+      "last_commit_date": "2026-12-05T18:57:48Z",
+      "license": {
+        "kind": "open-source",
+        "spdx": "MIT"
+      },
+      "visionos_min": "26.0",
+      "input": [
+        "game-controller"
+      ],
+      "experiences": [
+        "6dof-immersive"
+      ],
+      "install": [
+        "build"
+      ],
+      "tags": [
+        "phasmophobia",
+        "vr",
+        "6dof",
+        "horror",
+        "co-op",
+        "steam",
+        "unity",
+        "aot-recompilation"
+      ],
+      "description": "The Windows PC version of Phasmophobia in full VR on Apple Vision Pro itself, with no PC or streaming: your Mac recompiles your own Steam copy for Apple silicon once, and the headset runs the ghost hunt with PS VR2 Sense controllers.",
+      "page_url": "https://github.com/edgytoast/avp-ports-index/blob/main/ports/phasmophobia-vr.md",
+      "media": {
+        "commit": "3f796810bc653f334901d36e8226c6571ba05bdf",
+        "source": "readme",
+        "icon": {
+          "kind": "layered",
+          "layers": [
+            {
+              "bytes": 6488,
+              "format": "png",
+              "height": 1024,
+              "layer": "back",
+              "sha256": "a92c05a208bf9b7a3fc8056e0adb7f878f7b0463c266c6fa8095dbaf788033c0",
+              "url": "https://raw.githubusercontent.com/KiiWiiMeow/PhasmophobiaVR-VisionProNative/3f796810bc653f334901d36e8226c6571ba05bdf/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png",
+              "width": 1024
+            },
+            {
+              "bytes": 45251,
+              "format": "png",
+              "height": 1024,
+              "layer": "middle",
+              "sha256": "cedf17fd0872211811ffb8c3875bf03cbdf546dc25eebfa3a9e074f5ab455d4f",
+              "url": "https://raw.githubusercontent.com/KiiWiiMeow/PhasmophobiaVR-VisionProNative/3f796810bc653f334901d36e8226c6571ba05bdf/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/Middle.png",
+              "width": 1024
+            },
+            {
+              "bytes": 45062,
+              "format": "png",
+              "height": 1024,
+              "layer": "front",
+              "sha256": "9c16984f53c5f128fa78991df763e0f33ff2cdd07f48dc5caf6210e2e42510e6",
+              "url": "https://raw.githubusercontent.com/KiiWiiMeow/PhasmophobiaVR-VisionProNative/3f796810bc653f334901d36e8226c6571ba05bdf/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png",
               "width": 1024
             }
           ]
