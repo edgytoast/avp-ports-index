@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/edgytoast/avp-ports-index/main/schema/feed-v1.schema.json",
   "schema_version": "1.8.0",
   "identifier": "com.trevorbilt.avp-ports-index",
-  "generated_at": "2026-12-08T07:19:31Z",
+  "generated_at": "2026-12-08T07:28:45Z",
   "publisher": {
     "name": "trevorbilt",
     "curator": "Trevor \"Toast\"",
@@ -892,8 +892,8 @@
       },
       "repo_url": "https://github.com/edgytoast/windwaker-visionos",
       "source_ref": null,
-      "source_url": "https://github.com/edgytoast/windwaker-visionos/tree/72bb452cee137ae7616c72157c70cd9941b9da6d",
-      "install_doc_url": "https://github.com/edgytoast/windwaker-visionos/blob/72bb452cee137ae7616c72157c70cd9941b9da6d/AVP-INSTALL.md",
+      "source_url": "https://github.com/edgytoast/windwaker-visionos/tree/aeb5cc0ba4c30e347ebf47f68bc86d7a761c7702",
+      "install_doc_url": "https://github.com/edgytoast/windwaker-visionos/blob/aeb5cc0ba4c30e347ebf47f68bc86d7a761c7702/AVP-INSTALL.md",
       "install_guide": "AVP-INSTALL.md",
       "developer": {
         "name": "Trevorbilt",
@@ -961,11 +961,11 @@
         "status": "ok",
         "failing_since": null
       },
-      "scanned_commit": "72bb452cee137ae7616c72157c70cd9941b9da6d",
-      "scanned_at": "2026-11-25T07:22:44Z",
+      "scanned_commit": "aeb5cc0ba4c30e347ebf47f68bc86d7a761c7702",
+      "scanned_at": "2026-12-08T07:28:44Z",
       "scan_kind": "automated",
-      "commits_since_scan": 1,
-      "scan_state": "behind",
+      "commits_since_scan": 0,
+      "scan_state": "current",
       "archived": false,
       "last_commit_date": "2026-12-07T18:50:47Z",
       "license": {
