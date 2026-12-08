@@ -17,13 +17,13 @@ Then follow the [install guide](https://github.com/edgytoast/shar-visionos/blob/
 | Status | Working: Plays in the Full, Progressive and Window views, with PS VR2 Sense controllers, a gamepad or bare hands. Built and played on Apple Vision Pro. |
 | Plays as | 3D shared space, 6DoF immersive, 6DoF progressive |
 | Health | OK |
-| Scan | Scanned 2026-11-25 · 0 commits since |
+| Scan | Scanned 2026-11-25 · 1 commit since |
 | Source (scanned) | [edgytoast/shar-visionos at b7e1790feb4a](https://github.com/edgytoast/shar-visionos/tree/b7e1790feb4a4c5fd58944102a6926f214b32a95) |
 | Install guide | [AVP-INSTALL.md at b7e1790feb4a](https://github.com/edgytoast/shar-visionos/blob/b7e1790feb4a4c5fd58944102a6926f214b32a95/AVP-INSTALL.md) |
 | Repo | [edgytoast/shar-visionos](https://github.com/edgytoast/shar-visionos) |
 | Developer site | <https://trevorbilt.com> |
 | License | MIT |
-| Last commit | 2026-11-24 |
+| Last commit | 2026-12-07 |
 | visionOS | 26.0 or later |
 | Input | game controller, hand tracking |
 | Tags | vr, 6dof, driving, open-world, source-port |

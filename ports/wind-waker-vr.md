@@ -17,13 +17,13 @@ Then follow the [install guide](https://github.com/edgytoast/windwaker-visionos/
 | Status | Working: Plays in a window beside your apps, in 3D or in 2D like the original, with a gamepad; played on Apple Vision Pro. Full and Progressive VR are in the app behind an experimental switch, untested on a headset. |
 | Plays as | 2D, 3D shared space |
 | Health | OK |
-| Scan | Scanned 2026-11-25 · 0 commits since |
+| Scan | Scanned 2026-11-25 · 1 commit since |
 | Source (scanned) | [edgytoast/windwaker-visionos at 72bb452cee13](https://github.com/edgytoast/windwaker-visionos/tree/72bb452cee137ae7616c72157c70cd9941b9da6d) |
 | Install guide | [AVP-INSTALL.md at 72bb452cee13](https://github.com/edgytoast/windwaker-visionos/blob/72bb452cee137ae7616c72157c70cd9941b9da6d/AVP-INSTALL.md) |
 | Repo | [edgytoast/windwaker-visionos](https://github.com/edgytoast/windwaker-visionos) |
 | Developer site | <https://trevorbilt.com> |
 | License | MIT |
-| Last commit | 2026-11-24 |
+| Last commit | 2026-12-07 |
 | visionOS | 26.0 or later |
 | Input | game controller |
 | Tags | zelda, wind-waker, gamecube, decompilation, shared-space, window, aurora |
