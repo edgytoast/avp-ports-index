@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/edgytoast/avp-ports-index/main/schema/feed-v1.schema.json",
   "schema_version": "1.8.0",
   "identifier": "com.trevorbilt.avp-ports-index",
-  "generated_at": "2026-12-08T06:49:28Z",
+  "generated_at": "2026-12-08T07:10:53Z",
   "publisher": {
     "name": "trevorbilt",
     "curator": "Trevor \"Toast\"",
@@ -1385,8 +1385,8 @@
       },
       "repo_url": "https://github.com/edgytoast/tpvr-visionos",
       "source_ref": null,
-      "source_url": "https://github.com/edgytoast/tpvr-visionos/tree/5d89fc2f2b2ac75723a3ad4f8160b7c58a1e307d",
-      "install_doc_url": "https://github.com/edgytoast/tpvr-visionos/blob/5d89fc2f2b2ac75723a3ad4f8160b7c58a1e307d/AVP-INSTALL.md",
+      "source_url": "https://github.com/edgytoast/tpvr-visionos/tree/c7540e7b0ac627e3dd22671e7ae477305b0b6026",
+      "install_doc_url": "https://github.com/edgytoast/tpvr-visionos/blob/c7540e7b0ac627e3dd22671e7ae477305b0b6026/AVP-INSTALL.md",
       "install_guide": "AVP-INSTALL.md",
       "developer": {
         "name": "Trevorbilt",
@@ -1439,11 +1439,11 @@
         "status": "ok",
         "failing_since": null
       },
-      "scanned_commit": "5d89fc2f2b2ac75723a3ad4f8160b7c58a1e307d",
-      "scanned_at": "2026-11-25T07:19:39Z",
+      "scanned_commit": "c7540e7b0ac627e3dd22671e7ae477305b0b6026",
+      "scanned_at": "2026-12-08T07:10:52Z",
       "scan_kind": "automated",
-      "commits_since_scan": 1,
-      "scan_state": "behind",
+      "commits_since_scan": 0,
+      "scan_state": "current",
       "archived": false,
       "last_commit_date": "2026-12-07T18:50:31Z",
       "license": {
