@@ -553,7 +553,7 @@ lighthouse:
   warnings: []
 luigis-mansion-vr:
   archived: false
-  commits_since_scan: 1
+  commits_since_scan: 0
   consecutive_failures: 0
   curator_own: true
   decay_reset_at: '2026-10-31T01:08:02Z'
@@ -573,15 +573,15 @@ luigis-mansion-vr:
   rescan_after: null
   rescan_hold: false
   routes: []
-  scan_confidence: 95
+  scan_confidence: 96
   scan_declines: 0
   scan_errors: 0
   scan_kind: automated
   scan_provider_errors: 0
   scan_refused: false
-  scan_state: behind
-  scanned_at: '2026-11-25T07:22:19Z'
-  scanned_commit: f8edeaa21877716ab8641f5b2fd9ad337af64891
+  scan_state: current
+  scanned_at: '2026-12-08T07:19:30Z'
+  scanned_commit: 443ddd8616a9736057519a5e6fc881d0a2080e87
   testflight: null
   warnings:
   - S1-10

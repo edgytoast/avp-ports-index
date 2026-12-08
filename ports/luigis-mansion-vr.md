@@ -6,10 +6,10 @@ Port by Trevorbilt ([@edgytoast](https://github.com/edgytoast))
 Start with this command, which gets exactly the code that was scanned:
 
 ```
-git clone https://github.com/edgytoast/luigismansion-visionos && cd luigismansion-visionos && git checkout f8edeaa21877716ab8641f5b2fd9ad337af64891 && git submodule update --init --recursive
+git clone https://github.com/edgytoast/luigismansion-visionos && cd luigismansion-visionos && git checkout 443ddd8616a9736057519a5e6fc881d0a2080e87 && git submodule update --init --recursive
 ```
 
-Then follow the [install guide](https://github.com/edgytoast/luigismansion-visionos/blob/f8edeaa21877716ab8641f5b2fd9ad337af64891/AVP-INSTALL.md) from its build steps. Skip only its step that clones or downloads this repo, which would fetch newer code that may not have been scanned; keep every other step, including dependency downloads.
+Then follow the [install guide](https://github.com/edgytoast/luigismansion-visionos/blob/443ddd8616a9736057519a5e6fc881d0a2080e87/AVP-INSTALL.md) from its build steps. Skip only its step that clones or downloads this repo, which would fetch newer code that may not have been scanned; keep every other step, including dependency downloads.
 
 | | |
 | --- | --- |
@@ -17,9 +17,9 @@ Then follow the [install guide](https://github.com/edgytoast/luigismansion-visio
 | Status | Working: Plays with a gamepad \(the only input supported\) as a world-locked diorama in your room \(Full\) and as a model on your table beside other apps, both played on Apple Vision Pro. USA disc \(GLME01\) only. |
 | Plays as | 3D shared space, 3D tabletop |
 | Health | OK |
-| Scan | Scanned 2026-11-25 · 1 commit since |
-| Source (scanned) | [edgytoast/luigismansion-visionos at f8edeaa21877](https://github.com/edgytoast/luigismansion-visionos/tree/f8edeaa21877716ab8641f5b2fd9ad337af64891) |
-| Install guide | [AVP-INSTALL.md at f8edeaa21877](https://github.com/edgytoast/luigismansion-visionos/blob/f8edeaa21877716ab8641f5b2fd9ad337af64891/AVP-INSTALL.md) |
+| Scan | Scanned 2026-12-08 · 0 commits since |
+| Source (scanned) | [edgytoast/luigismansion-visionos at 443ddd8616a9](https://github.com/edgytoast/luigismansion-visionos/tree/443ddd8616a9736057519a5e6fc881d0a2080e87) |
+| Install guide | [AVP-INSTALL.md at 443ddd8616a9](https://github.com/edgytoast/luigismansion-visionos/blob/443ddd8616a9736057519a5e6fc881d0a2080e87/AVP-INSTALL.md) |
 | Repo | [edgytoast/luigismansion-visionos](https://github.com/edgytoast/luigismansion-visionos) |
 | Developer site | <https://trevorbilt.com> |
 | License | No license stated |
