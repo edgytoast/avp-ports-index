@@ -115,14 +115,14 @@ animal-crossing-vr:
     spdx: null
   outreach_issue_url: null
   outreach_opened_at: null
-  rescan_after: null
+  rescan_after: '2026-12-08T09:08:22Z'
   rescan_hold: false
   routes: []
   scan_confidence: 96
   scan_declines: 0
   scan_errors: 0
   scan_kind: automated
-  scan_provider_errors: 0
+  scan_provider_errors: 1
   scan_refused: false
   scan_state: behind
   scanned_at: '2026-11-25T07:18:06Z'
