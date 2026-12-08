@@ -986,7 +986,7 @@ santosvision:
   - S1-10
 shar-visionos:
   archived: false
-  commits_since_scan: 1
+  commits_since_scan: 0
   consecutive_failures: 0
   curator_own: true
   decay_reset_at: '2026-10-04T17:59:25Z'
@@ -1006,15 +1006,15 @@ shar-visionos:
   rescan_after: null
   rescan_hold: false
   routes: []
-  scan_confidence: 96
+  scan_confidence: 95
   scan_declines: 0
   scan_errors: 0
   scan_kind: automated
   scan_provider_errors: 0
   scan_refused: false
-  scan_state: behind
-  scanned_at: '2026-11-25T06:44:11Z'
-  scanned_commit: b7e1790feb4a4c5fd58944102a6926f214b32a95
+  scan_state: current
+  scanned_at: '2026-12-08T06:49:27Z'
+  scanned_commit: 0f9a34ee4fc4a4f5785b3068783811c28102f8e7
   testflight: null
   warnings: []
 sheikahvision:
