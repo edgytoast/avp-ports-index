@@ -135,8 +135,8 @@
   source: entry
 animal-crossing-vr:
   choice: null
-  collected_at: '2026-11-25T20:20:24Z'
-  commit: c39d6dea7d4a497e9c0afe72b1fa02cce6d174da
+  collected_at: '2026-12-09T06:42:35Z'
+  commit: d174a41d2de16048c1741646416cdd86bb910751
   icon:
     kind: layered
     layers:
@@ -145,21 +145,21 @@ animal-crossing-vr:
       height: 1024
       layer: back
       sha256: cd106f05a2a245e9cdbc30d85ed5e9c347a4ef747a09bc265833d14440318bfb
-      url: https://raw.githubusercontent.com/edgytoast/animalcrossing-visionos/c39d6dea7d4a497e9c0afe72b1fa02cce6d174da/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png
+      url: https://raw.githubusercontent.com/edgytoast/animalcrossing-visionos/d174a41d2de16048c1741646416cdd86bb910751/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png
       width: 1024
     - bytes: 62278
       format: png
       height: 1024
       layer: middle
       sha256: 87c97c335c21810adcd7d5bb88408d0801d0b5e41c2b0cbcfcb9fc315af5c7d9
-      url: https://raw.githubusercontent.com/edgytoast/animalcrossing-visionos/c39d6dea7d4a497e9c0afe72b1fa02cce6d174da/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/Middle.png
+      url: https://raw.githubusercontent.com/edgytoast/animalcrossing-visionos/d174a41d2de16048c1741646416cdd86bb910751/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/Middle.png
       width: 1024
     - bytes: 172170
       format: png
       height: 1024
       layer: front
       sha256: c2f84baf2c48322809d2c1bf9911c014c17a4bd4ed03f69939c6d75295e6f2f9
-      url: https://raw.githubusercontent.com/edgytoast/animalcrossing-visionos/c39d6dea7d4a497e9c0afe72b1fa02cce6d174da/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png
+      url: https://raw.githubusercontent.com/edgytoast/animalcrossing-visionos/d174a41d2de16048c1741646416cdd86bb910751/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png
       width: 1024
   screenshots:
   - alt: The player outside their house, beside the town's notice board and mailbox, in a window floating in a living room
@@ -167,25 +167,25 @@ animal-crossing-vr:
     format: jpeg
     height: 900
     sha256: 000034e745656dd6c267f89b8a58eabe03cfb9a8ccfc5357bc1929958d6a6f3f
-    url: https://raw.githubusercontent.com/edgytoast/animalcrossing-visionos/c39d6dea7d4a497e9c0afe72b1fa02cce6d174da/docs/images/window-view.jpg
+    url: https://raw.githubusercontent.com/edgytoast/animalcrossing-visionos/d174a41d2de16048c1741646416cdd86bb910751/docs/images/window-view.jpg
     width: 1600
   - alt: 'First person in town: a house with a green roof behind a white fence, fruit trees, a paved path and a notice board, under a blue sky'
     bytes: 196566
     format: jpeg
     height: 900
     sha256: f6a2976b30a12b6c6b33d919814e1bc664abf3074c0b8ac17ef76ea5e00f9b94
-    url: https://raw.githubusercontent.com/edgytoast/animalcrossing-visionos/c39d6dea7d4a497e9c0afe72b1fa02cce6d174da/docs/images/full-immersion.jpg
+    url: https://raw.githubusercontent.com/edgytoast/animalcrossing-visionos/d174a41d2de16048c1741646416cdd86bb910751/docs/images/full-immersion.jpg
     width: 1600
   - alt: 'The same window seen from the side: the notice board and the house stand out of the town behind the glass'
     bytes: 189667
     format: jpeg
     height: 1025
     sha256: 9d7bd63197fd75a5deea92ed2830f5cc9ae769ef4b24bfd7cdba9ba17c4fd43e
-    url: https://raw.githubusercontent.com/edgytoast/animalcrossing-visionos/c39d6dea7d4a497e9c0afe72b1fa02cce6d174da/docs/images/window-angle.jpg
+    url: https://raw.githubusercontent.com/edgytoast/animalcrossing-visionos/d174a41d2de16048c1741646416cdd86bb910751/docs/images/window-angle.jpg
     width: 1600
   skipped:
   - reason: smaller than 480x270
-    src: https://raw.githubusercontent.com/edgytoast/animalcrossing-visionos/c39d6dea7d4a497e9c0afe72b1fa02cce6d174da/docs/images/trevorbilt.png
+    src: https://raw.githubusercontent.com/edgytoast/animalcrossing-visionos/d174a41d2de16048c1741646416cdd86bb910751/docs/images/trevorbilt.png
   source: readme
 apotris:
   choice: null
@@ -564,8 +564,8 @@ lighthouse:
   source: readme
 luigis-mansion-vr:
   choice: null
-  collected_at: '2026-11-25T20:20:38Z'
-  commit: f8edeaa21877716ab8641f5b2fd9ad337af64891
+  collected_at: '2026-12-09T06:42:36Z'
+  commit: 443ddd8616a9736057519a5e6fc881d0a2080e87
   icon:
     kind: layered
     layers:
@@ -574,21 +574,21 @@ luigis-mansion-vr:
       height: 1024
       layer: back
       sha256: a1846baf98573c7d7db578b786db3eabc5e45cd996d9ab07ac377b4af9d923dd
-      url: https://raw.githubusercontent.com/edgytoast/luigismansion-visionos/f8edeaa21877716ab8641f5b2fd9ad337af64891/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png
+      url: https://raw.githubusercontent.com/edgytoast/luigismansion-visionos/443ddd8616a9736057519a5e6fc881d0a2080e87/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png
       width: 1024
     - bytes: 53743
       format: png
       height: 1024
       layer: middle
       sha256: baa72eafc3cd3f4dc41799fdd8f1e9af8c1e5f024ea9bc36815db56100a1b73f
-      url: https://raw.githubusercontent.com/edgytoast/luigismansion-visionos/f8edeaa21877716ab8641f5b2fd9ad337af64891/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/Middle.png
+      url: https://raw.githubusercontent.com/edgytoast/luigismansion-visionos/443ddd8616a9736057519a5e6fc881d0a2080e87/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/Middle.png
       width: 1024
     - bytes: 185977
       format: png
       height: 1024
       layer: front
       sha256: 3808bd1aa8214f2b7679b6afcad54c337448df477a984fff59bdab67acb04044
-      url: https://raw.githubusercontent.com/edgytoast/luigismansion-visionos/f8edeaa21877716ab8641f5b2fd9ad337af64891/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png
+      url: https://raw.githubusercontent.com/edgytoast/luigismansion-visionos/443ddd8616a9736057519a5e6fc881d0a2080e87/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png
       width: 1024
   screenshots: []
   skipped:
@@ -939,8 +939,8 @@ rtcw-avp:
   source: readme
 shar-visionos:
   choice: null
-  collected_at: '2026-11-25T20:20:49Z'
-  commit: b7e1790feb4a4c5fd58944102a6926f214b32a95
+  collected_at: '2026-12-09T06:42:38Z'
+  commit: 0f9a34ee4fc4a4f5785b3068783811c28102f8e7
   icon:
     kind: layered
     layers:
@@ -949,21 +949,21 @@ shar-visionos:
       height: 1024
       layer: back
       sha256: bfc59e06045c8b8899e7cef6e355fa6bd729c55b4247b83e44b3d7af3a707518
-      url: https://raw.githubusercontent.com/edgytoast/shar-visionos/b7e1790feb4a4c5fd58944102a6926f214b32a95/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png
+      url: https://raw.githubusercontent.com/edgytoast/shar-visionos/0f9a34ee4fc4a4f5785b3068783811c28102f8e7/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png
       width: 1024
     - bytes: 13154
       format: png
       height: 1024
       layer: middle
       sha256: bb86f27582c84ad9cdf0d6c4bead67497f42401c16f9dd6291ede3edece6c866
-      url: https://raw.githubusercontent.com/edgytoast/shar-visionos/b7e1790feb4a4c5fd58944102a6926f214b32a95/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/Middle.png
+      url: https://raw.githubusercontent.com/edgytoast/shar-visionos/0f9a34ee4fc4a4f5785b3068783811c28102f8e7/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/Middle.png
       width: 1024
     - bytes: 255706
       format: png
       height: 1024
       layer: front
       sha256: 03f6d2e0a807d4e86127ea624f6c8f80b9d1995a8e392d137bef0abd613f1542
-      url: https://raw.githubusercontent.com/edgytoast/shar-visionos/b7e1790feb4a4c5fd58944102a6926f214b32a95/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png
+      url: https://raw.githubusercontent.com/edgytoast/shar-visionos/0f9a34ee4fc4a4f5785b3068783811c28102f8e7/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png
       width: 1024
   screenshots:
   - alt: Homer outside 742 Evergreen Terrace, in a window floating in a living room
@@ -971,30 +971,30 @@ shar-visionos:
     format: jpeg
     height: 900
     sha256: a320cc2af0dbe94cf7bd325c0c09b1934d08a8623f1d033df2963a9fd6ee7638
-    url: https://raw.githubusercontent.com/edgytoast/shar-visionos/b7e1790feb4a4c5fd58944102a6926f214b32a95/docs/images/window-view.jpg
+    url: https://raw.githubusercontent.com/edgytoast/shar-visionos/0f9a34ee4fc4a4f5785b3068783811c28102f8e7/docs/images/window-view.jpg
     width: 1600
   - alt: 'The same window seen from the side: the scene has real depth behind the glass'
     bytes: 156675
     format: jpeg
     height: 1025
     sha256: 9878be455e47250e07507e710fdbfba0e193ea6d05f4f4effaa045ced787f657
-    url: https://raw.githubusercontent.com/edgytoast/shar-visionos/b7e1790feb4a4c5fd58944102a6926f214b32a95/docs/images/window-angle.jpg
+    url: https://raw.githubusercontent.com/edgytoast/shar-visionos/0f9a34ee4fc4a4f5785b3068783811c28102f8e7/docs/images/window-angle.jpg
     width: 1600
   skipped:
   - reason: not this repo's file or a GitHub attachment
     src: https://img.shields.io/badge/AVP_Ports_Index-listed-0A84FF
   - reason: smaller than 480x270
-    src: https://raw.githubusercontent.com/edgytoast/shar-visionos/b7e1790feb4a4c5fd58944102a6926f214b32a95/docs/images/trevorbilt.png
+    src: https://raw.githubusercontent.com/edgytoast/shar-visionos/0f9a34ee4fc4a4f5785b3068783811c28102f8e7/docs/images/trevorbilt.png
   - reason: not a PNG, JPEG, GIF or WebP
-    src: https://raw.githubusercontent.com/edgytoast/shar-visionos/b7e1790feb4a4c5fd58944102a6926f214b32a95/docs/images/hands/hand-pinch-middle-left-move.svg
+    src: https://raw.githubusercontent.com/edgytoast/shar-visionos/0f9a34ee4fc4a4f5785b3068783811c28102f8e7/docs/images/hands/hand-pinch-middle-left-move.svg
   - reason: not a PNG, JPEG, GIF or WebP
-    src: https://raw.githubusercontent.com/edgytoast/shar-visionos/b7e1790feb4a4c5fd58944102a6926f214b32a95/docs/images/hands/hand-pinch-little-right-turn.svg
+    src: https://raw.githubusercontent.com/edgytoast/shar-visionos/0f9a34ee4fc4a4f5785b3068783811c28102f8e7/docs/images/hands/hand-pinch-little-right-turn.svg
   - reason: not a PNG, JPEG, GIF or WebP
-    src: https://raw.githubusercontent.com/edgytoast/shar-visionos/b7e1790feb4a4c5fd58944102a6926f214b32a95/docs/images/hands/hand-pinch-middle-right.svg
+    src: https://raw.githubusercontent.com/edgytoast/shar-visionos/0f9a34ee4fc4a4f5785b3068783811c28102f8e7/docs/images/hands/hand-pinch-middle-right.svg
   - reason: not a PNG, JPEG, GIF or WebP
-    src: https://raw.githubusercontent.com/edgytoast/shar-visionos/b7e1790feb4a4c5fd58944102a6926f214b32a95/docs/images/hands/hand-pinch-ring-right.svg
+    src: https://raw.githubusercontent.com/edgytoast/shar-visionos/0f9a34ee4fc4a4f5785b3068783811c28102f8e7/docs/images/hands/hand-pinch-ring-right.svg
   - reason: not a PNG, JPEG, GIF or WebP
-    src: https://raw.githubusercontent.com/edgytoast/shar-visionos/b7e1790feb4a4c5fd58944102a6926f214b32a95/docs/images/hands/hand-swing-right.svg
+    src: https://raw.githubusercontent.com/edgytoast/shar-visionos/0f9a34ee4fc4a4f5785b3068783811c28102f8e7/docs/images/hands/hand-swing-right.svg
   source: readme
 sheikahvision:
   choice: null
@@ -1211,8 +1211,8 @@ starship:
   source: readme
 twilight-princess-vr:
   choice: null
-  collected_at: '2026-11-25T20:20:59Z'
-  commit: 5d89fc2f2b2ac75723a3ad4f8160b7c58a1e307d
+  collected_at: '2026-12-09T06:42:40Z'
+  commit: c7540e7b0ac627e3dd22671e7ae477305b0b6026
   icon:
     kind: layered
     layers:
@@ -1221,21 +1221,21 @@ twilight-princess-vr:
       height: 1024
       layer: back
       sha256: 6af87336e2ee53c66bbcc0d11877937a9ca7bdfc2082aae78a1db8695bb9ec06
-      url: https://raw.githubusercontent.com/edgytoast/tpvr-visionos/5d89fc2f2b2ac75723a3ad4f8160b7c58a1e307d/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png
+      url: https://raw.githubusercontent.com/edgytoast/tpvr-visionos/c7540e7b0ac627e3dd22671e7ae477305b0b6026/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png
       width: 1024
     - bytes: 124181
       format: png
       height: 1024
       layer: middle
       sha256: 77e2032cd45d5033eb37ba9b440e6f3dad82d82ccbd080ed64d9a9b44901d71c
-      url: https://raw.githubusercontent.com/edgytoast/tpvr-visionos/5d89fc2f2b2ac75723a3ad4f8160b7c58a1e307d/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/Middle.png
+      url: https://raw.githubusercontent.com/edgytoast/tpvr-visionos/c7540e7b0ac627e3dd22671e7ae477305b0b6026/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/Middle.png
       width: 1024
     - bytes: 116263
       format: png
       height: 1024
       layer: front
       sha256: d6fdee278d3a65966659b93def5179629edab6a19bc0c4f5ff2a02cdb61f2fc3
-      url: https://raw.githubusercontent.com/edgytoast/tpvr-visionos/5d89fc2f2b2ac75723a3ad4f8160b7c58a1e307d/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png
+      url: https://raw.githubusercontent.com/edgytoast/tpvr-visionos/c7540e7b0ac627e3dd22671e7ae477305b0b6026/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png
       width: 1024
   screenshots:
   - alt: Link at Ordon Ranch, in a window floating in a living room
@@ -1243,27 +1243,27 @@ twilight-princess-vr:
     format: jpeg
     height: 900
     sha256: c9d3f91f26037437afa5e31bf194467c626ba5b03e300baaa57b0b7a1b38ac46
-    url: https://raw.githubusercontent.com/edgytoast/tpvr-visionos/5d89fc2f2b2ac75723a3ad4f8160b7c58a1e307d/docs/images/window-view.jpg
+    url: https://raw.githubusercontent.com/edgytoast/tpvr-visionos/c7540e7b0ac627e3dd22671e7ae477305b0b6026/docs/images/window-view.jpg
     width: 1600
   - alt: 'Ordon Ranch in first person: the ranch house, goats and a rancher, with the HUD floating ahead'
     bytes: 269050
     format: jpeg
     height: 900
     sha256: 256761e065afb0cf24d1649924783648761e5f94a3726dadf9a069d8588c115d
-    url: https://raw.githubusercontent.com/edgytoast/tpvr-visionos/5d89fc2f2b2ac75723a3ad4f8160b7c58a1e307d/docs/images/full-immersion.jpg
+    url: https://raw.githubusercontent.com/edgytoast/tpvr-visionos/c7540e7b0ac627e3dd22671e7ae477305b0b6026/docs/images/full-immersion.jpg
     width: 1600
   - alt: 'The same window seen from the side: Link and the ranch house have real depth behind the glass'
     bytes: 184753
     format: jpeg
     height: 1025
     sha256: 89646502795cadf67303561fe5dcc32ab46e5209574c2c12977a4a50106c0030
-    url: https://raw.githubusercontent.com/edgytoast/tpvr-visionos/5d89fc2f2b2ac75723a3ad4f8160b7c58a1e307d/docs/images/window-angle.jpg
+    url: https://raw.githubusercontent.com/edgytoast/tpvr-visionos/c7540e7b0ac627e3dd22671e7ae477305b0b6026/docs/images/window-angle.jpg
     width: 1600
   skipped:
   - reason: not this repo's file or a GitHub attachment
     src: https://img.shields.io/badge/AVP_Ports_Index-listed-0A84FF
   - reason: smaller than 480x270
-    src: https://raw.githubusercontent.com/edgytoast/tpvr-visionos/5d89fc2f2b2ac75723a3ad4f8160b7c58a1e307d/docs/images/trevorbilt.png
+    src: https://raw.githubusercontent.com/edgytoast/tpvr-visionos/c7540e7b0ac627e3dd22671e7ae477305b0b6026/docs/images/trevorbilt.png
   source: readme
 visr:
   choice: null
@@ -1425,8 +1425,8 @@ wiicompiled-vr:
   source: readme
 wind-waker-vr:
   choice: null
-  collected_at: '2026-11-25T20:21:06Z'
-  commit: 72bb452cee137ae7616c72157c70cd9941b9da6d
+  collected_at: '2026-12-09T06:42:41Z'
+  commit: aeb5cc0ba4c30e347ebf47f68bc86d7a761c7702
   icon:
     kind: layered
     layers:
@@ -1435,21 +1435,21 @@ wind-waker-vr:
       height: 1024
       layer: back
       sha256: 307bb6afe1e04d949ea493aff4c85f647eaad3c8cb780ad3b525ea3c9807d744
-      url: https://raw.githubusercontent.com/edgytoast/windwaker-visionos/72bb452cee137ae7616c72157c70cd9941b9da6d/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png
+      url: https://raw.githubusercontent.com/edgytoast/windwaker-visionos/aeb5cc0ba4c30e347ebf47f68bc86d7a761c7702/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png
       width: 1024
     - bytes: 172114
       format: png
       height: 1024
       layer: middle
       sha256: ed6f26d218d12716598d0aff696ec46dbd3d52877abfc16e37f0fdabd970e89e
-      url: https://raw.githubusercontent.com/edgytoast/windwaker-visionos/72bb452cee137ae7616c72157c70cd9941b9da6d/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/Middle.png
+      url: https://raw.githubusercontent.com/edgytoast/windwaker-visionos/aeb5cc0ba4c30e347ebf47f68bc86d7a761c7702/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/Middle.png
       width: 1024
     - bytes: 122170
       format: png
       height: 1024
       layer: front
       sha256: 26b7e7568edc896ad85c053666dbf63f596a5c08d361f671de1c952cb68b7b3a
-      url: https://raw.githubusercontent.com/edgytoast/windwaker-visionos/72bb452cee137ae7616c72157c70cd9941b9da6d/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png
+      url: https://raw.githubusercontent.com/edgytoast/windwaker-visionos/aeb5cc0ba4c30e347ebf47f68bc86d7a761c7702/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png
       width: 1024
   screenshots:
   - alt: Link on Outset Island's pier, in a window floating in a living room
@@ -1457,14 +1457,14 @@ wind-waker-vr:
     format: jpeg
     height: 922
     sha256: 50d81fc83ad74804f7bf112280f22b02ca25f473dd5cb20b6806723aab0c5d4a
-    url: https://raw.githubusercontent.com/edgytoast/windwaker-visionos/72bb452cee137ae7616c72157c70cd9941b9da6d/visionos/docs/images/window-3d.jpg
+    url: https://raw.githubusercontent.com/edgytoast/windwaker-visionos/aeb5cc0ba4c30e347ebf47f68bc86d7a761c7702/visionos/docs/images/window-3d.jpg
     width: 1640
   - alt: 'Link on Windfall Island''s dock, in a window seen from off to one side: he and the cliffs stand out of the sea behind the glass'
     bytes: 123448
     format: jpeg
     height: 697
     sha256: d7f61553f75c02f23c47ff69f246220445fc4363ae77774c9bafc907a85ed5cc
-    url: https://raw.githubusercontent.com/edgytoast/windwaker-visionos/72bb452cee137ae7616c72157c70cd9941b9da6d/visionos/docs/images/window-angle.jpg
+    url: https://raw.githubusercontent.com/edgytoast/windwaker-visionos/aeb5cc0ba4c30e347ebf47f68bc86d7a761c7702/visionos/docs/images/window-angle.jpg
     width: 1240
   skipped:
   - reason: not this repo's file or a GitHub attachment

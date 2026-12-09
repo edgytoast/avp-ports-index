@@ -17,13 +17,13 @@ Then follow the [install guide](https://github.com/edgytoast/Shipwright-ios/blob
 | Status | Working |
 | Plays as | 2D, 3D immersive, 6DoF immersive |
 | Health | OK |
-| Scan | Scanned 2026-11-25 · 0 commits since |
+| Scan | Scanned 2026-11-25 · 2 commits since |
 | Source (scanned) | [edgytoast/Shipwright-ios at 3c8715d84b54](https://github.com/edgytoast/Shipwright-ios/tree/3c8715d84b54867b4af82b8de0cd7181b9847cfb) |
 | Install guide | [AVP-INSTALL.md at 3c8715d84b54](https://github.com/edgytoast/Shipwright-ios/blob/3c8715d84b54867b4af82b8de0cd7181b9847cfb/AVP-INSTALL.md) |
 | Prebuilt app | The developer publishes an app you can sideload; see their repo. The index's safety check covers the source code, not the app. |
 | Repo | [edgytoast/Shipwright-ios](https://github.com/edgytoast/Shipwright-ios) |
 | License | MIT |
-| Last commit | 2026-11-24 |
+| Last commit | 2026-12-08 |
 | visionOS | 2.0 or later |
 | Input | game controller |
 | Tags | zelda, ocarina-of-time, n64, source-port, harbour-masters, vr, first-person, stereo-3d |

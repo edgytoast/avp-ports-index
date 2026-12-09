@@ -32,11 +32,11 @@ Twilight Princess in first person on Apple Vision Pro: JoeyAW's TPVR mod on Dusk
 
 ## Screenshots
 
-From the port's README at 5d89fc2f2b2a.
+From the port's README at c7540e7b0ac6.
 
-<img src="https://raw.githubusercontent.com/edgytoast/tpvr-visionos/5d89fc2f2b2ac75723a3ad4f8160b7c58a1e307d/docs/images/window-view.jpg" alt="Link at Ordon Ranch, in a window floating in a living room" width="400">
-<img src="https://raw.githubusercontent.com/edgytoast/tpvr-visionos/5d89fc2f2b2ac75723a3ad4f8160b7c58a1e307d/docs/images/full-immersion.jpg" alt="Ordon Ranch in first person: the ranch house, goats and a rancher, with the HUD floating ahead" width="400">
-<img src="https://raw.githubusercontent.com/edgytoast/tpvr-visionos/5d89fc2f2b2ac75723a3ad4f8160b7c58a1e307d/docs/images/window-angle.jpg" alt="The same window seen from the side: Link and the ranch house have real depth behind the glass" width="400">
+<img src="https://raw.githubusercontent.com/edgytoast/tpvr-visionos/c7540e7b0ac627e3dd22671e7ae477305b0b6026/docs/images/window-view.jpg" alt="Link at Ordon Ranch, in a window floating in a living room" width="400">
+<img src="https://raw.githubusercontent.com/edgytoast/tpvr-visionos/c7540e7b0ac627e3dd22671e7ae477305b0b6026/docs/images/full-immersion.jpg" alt="Ordon Ranch in first person: the ranch house, goats and a rancher, with the HUD floating ahead" width="400">
+<img src="https://raw.githubusercontent.com/edgytoast/tpvr-visionos/c7540e7b0ac627e3dd22671e7ae477305b0b6026/docs/images/window-angle.jpg" alt="The same window seen from the side: Link and the ranch house have real depth behind the glass" width="400">
 
 ## Credits
 
