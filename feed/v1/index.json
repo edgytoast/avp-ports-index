@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/edgytoast/avp-ports-index/main/schema/feed-v1.schema.json",
   "schema_version": "1.8.0",
   "identifier": "com.trevorbilt.avp-ports-index",
-  "generated_at": "2026-12-09T07:02:49Z",
+  "generated_at": "2026-12-09T07:05:16Z",
   "publisher": {
     "name": "trevorbilt",
     "curator": "Trevor \"Toast\"",
@@ -1033,8 +1033,8 @@
       },
       "repo_url": "https://github.com/edgytoast/voxelnative",
       "source_ref": null,
-      "source_url": "https://github.com/edgytoast/voxelnative/tree/e80e17138ac9054d2a2a30903555574468af94b9",
-      "install_doc_url": "https://github.com/edgytoast/voxelnative/blob/e80e17138ac9054d2a2a30903555574468af94b9/AVP-INSTALL.md",
+      "source_url": "https://github.com/edgytoast/voxelnative/tree/7fb8d6ad2ed333307e12c595137111e859273252",
+      "install_doc_url": "https://github.com/edgytoast/voxelnative/blob/7fb8d6ad2ed333307e12c595137111e859273252/AVP-INSTALL.md",
       "install_guide": "AVP-INSTALL.md",
       "developer": {
         "name": null,
@@ -1091,11 +1091,11 @@
         "status": "ok",
         "failing_since": null
       },
-      "scanned_commit": "e80e17138ac9054d2a2a30903555574468af94b9",
-      "scanned_at": "2026-12-06T07:02:02Z",
+      "scanned_commit": "7fb8d6ad2ed333307e12c595137111e859273252",
+      "scanned_at": "2026-12-09T07:05:15Z",
       "scan_kind": "automated",
-      "commits_since_scan": 2,
-      "scan_state": "behind",
+      "commits_since_scan": 0,
+      "scan_state": "current",
       "archived": false,
       "last_commit_date": "2026-12-08T06:36:33Z",
       "license": {
