@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/edgytoast/avp-ports-index/main/schema/feed-v1.schema.json",
   "schema_version": "1.8.0",
   "identifier": "com.trevorbilt.avp-ports-index",
-  "generated_at": "2026-12-09T06:42:42Z",
+  "generated_at": "2026-12-09T06:47:01Z",
   "publisher": {
     "name": "trevorbilt",
     "curator": "Trevor \"Toast\"",
@@ -1172,8 +1172,8 @@
       },
       "repo_url": "https://github.com/edgytoast/Shipwright-ios",
       "source_ref": null,
-      "source_url": "https://github.com/edgytoast/Shipwright-ios/tree/3c8715d84b54867b4af82b8de0cd7181b9847cfb",
-      "install_doc_url": "https://github.com/edgytoast/Shipwright-ios/blob/3c8715d84b54867b4af82b8de0cd7181b9847cfb/AVP-INSTALL.md",
+      "source_url": "https://github.com/edgytoast/Shipwright-ios/tree/5225cf16f744c40a4eb7368fd1715696491f1f1b",
+      "install_doc_url": "https://github.com/edgytoast/Shipwright-ios/blob/5225cf16f744c40a4eb7368fd1715696491f1f1b/AVP-INSTALL.md",
       "install_guide": "AVP-INSTALL.md",
       "developer": {
         "name": null,
@@ -1231,11 +1231,11 @@
         "status": "ok",
         "failing_since": null
       },
-      "scanned_commit": "3c8715d84b54867b4af82b8de0cd7181b9847cfb",
-      "scanned_at": "2026-11-25T07:44:36Z",
+      "scanned_commit": "5225cf16f744c40a4eb7368fd1715696491f1f1b",
+      "scanned_at": "2026-12-09T06:47:00Z",
       "scan_kind": "automated",
-      "commits_since_scan": 2,
-      "scan_state": "behind",
+      "commits_since_scan": 0,
+      "scan_state": "current",
       "archived": false,
       "last_commit_date": "2026-12-08T06:36:14Z",
       "license": {

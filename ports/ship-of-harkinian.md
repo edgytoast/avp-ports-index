@@ -6,10 +6,10 @@ Port by [@rebelancap](https://github.com/rebelancap)
 Start with this command, which gets exactly the code that was scanned:
 
 ```
-git clone https://github.com/edgytoast/Shipwright-ios && cd Shipwright-ios && git checkout 3c8715d84b54867b4af82b8de0cd7181b9847cfb && git submodule update --init --recursive
+git clone https://github.com/edgytoast/Shipwright-ios && cd Shipwright-ios && git checkout 5225cf16f744c40a4eb7368fd1715696491f1f1b && git submodule update --init --recursive
 ```
 
-Then follow the [install guide](https://github.com/edgytoast/Shipwright-ios/blob/3c8715d84b54867b4af82b8de0cd7181b9847cfb/AVP-INSTALL.md) from its build steps. Skip only its step that clones or downloads this repo, which would fetch newer code that may not have been scanned; keep every other step, including dependency downloads.
+Then follow the [install guide](https://github.com/edgytoast/Shipwright-ios/blob/5225cf16f744c40a4eb7368fd1715696491f1f1b/AVP-INSTALL.md) from its build steps. Skip only its step that clones or downloads this repo, which would fetch newer code that may not have been scanned; keep every other step, including dependency downloads.
 
 | | |
 | --- | --- |
@@ -17,9 +17,9 @@ Then follow the [install guide](https://github.com/edgytoast/Shipwright-ios/blob
 | Status | Working |
 | Plays as | 2D, 3D immersive, 6DoF immersive |
 | Health | OK |
-| Scan | Scanned 2026-11-25 · 2 commits since |
-| Source (scanned) | [edgytoast/Shipwright-ios at 3c8715d84b54](https://github.com/edgytoast/Shipwright-ios/tree/3c8715d84b54867b4af82b8de0cd7181b9847cfb) |
-| Install guide | [AVP-INSTALL.md at 3c8715d84b54](https://github.com/edgytoast/Shipwright-ios/blob/3c8715d84b54867b4af82b8de0cd7181b9847cfb/AVP-INSTALL.md) |
+| Scan | Scanned 2026-12-09 · 0 commits since |
+| Source (scanned) | [edgytoast/Shipwright-ios at 5225cf16f744](https://github.com/edgytoast/Shipwright-ios/tree/5225cf16f744c40a4eb7368fd1715696491f1f1b) |
+| Install guide | [AVP-INSTALL.md at 5225cf16f744](https://github.com/edgytoast/Shipwright-ios/blob/5225cf16f744c40a4eb7368fd1715696491f1f1b/AVP-INSTALL.md) |
 | Prebuilt app | The developer publishes an app you can sideload; see their repo. The index's safety check covers the source code, not the app. |
 | Repo | [edgytoast/Shipwright-ios](https://github.com/edgytoast/Shipwright-ios) |
 | License | MIT |
