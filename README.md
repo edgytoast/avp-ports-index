@@ -103,7 +103,7 @@ Emulators that run on the headset and play a console's own games. They're held t
 
 | Plays | Emulator | Developer | Plays as | Trust | Health | License | Last commit | Scan | Install guide | TestFlight |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Original Xbox games | [Xbawks](ports/xbawks.md) | A.Cervantez ([@Ywach404](https://github.com/Ywach404)) | 2D | Working | OK | GPL-2.0 | 2026-12-10 | Scanned 2026-12-01 · 2 commits since | [AVP-INSTALL.md](https://github.com/Ywach404/xbawks-avp/blob/5e55575a84d1d62db804b4582341b2ef6e6965ad/AVP-INSTALL.md) |  |
+| Original Xbox games | [Xbawks](ports/xbawks.md) | A.Cervantez ([@Ywach404](https://github.com/Ywach404)) | 2D | Working | OK | GPL-2.0 | 2026-12-10 | Scanned 2026-12-10 · 0 commits since | [AVP-INSTALL.md](https://github.com/Ywach404/xbawks-avp/blob/818e6d29d253695eadab044181d384212de8c3f7/AVP-INSTALL.md) |  |
 | Xbox 360 games | [720](ports/720.md) | A.Cervantez ([@Ywach404](https://github.com/Ywach404)) | 2D | Partially working | OK | GPL-2.0 | 2026-12-01 | Scanned 2026-12-05 · 0 commits since | [AVP-INSTALL.md](https://github.com/Ywach404/720-avp/blob/b06b1c39c8ed113856a74228178d2eb2be92a4c4/AVP-INSTALL.md) |  |
 | Nintendo 3DS games | [Holofold](ports/holofold.md) | [@zlinoliver](https://github.com/zlinoliver) | 3D shared space (stereo) | Partially working | OK | GPL-2.0 | 2026-11-25 | Scanned 2026-11-25 · 0 commits since | [AVP-INSTALL.md](https://github.com/zlinoliver/Holofold/blob/c646470c3eeb06365846edb94b7a4fdb7870da2c/AVP-INSTALL.md) |  |
 

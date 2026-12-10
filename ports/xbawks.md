@@ -6,10 +6,10 @@ Emulator by A.Cervantez ([@Ywach404](https://github.com/Ywach404))
 Start with this command, which gets exactly the code that was scanned:
 
 ```
-git clone https://github.com/Ywach404/xbawks-avp && cd xbawks-avp && git checkout 5e55575a84d1d62db804b4582341b2ef6e6965ad && git submodule update --init --recursive
+git clone https://github.com/Ywach404/xbawks-avp && cd xbawks-avp && git checkout 818e6d29d253695eadab044181d384212de8c3f7 && git submodule update --init --recursive
 ```
 
-Then follow the [install guide](https://github.com/Ywach404/xbawks-avp/blob/5e55575a84d1d62db804b4582341b2ef6e6965ad/AVP-INSTALL.md) from its build steps. Skip only its step that clones or downloads this repo, which would fetch newer code that may not have been scanned; keep every other step, including dependency downloads.
+Then follow the [install guide](https://github.com/Ywach404/xbawks-avp/blob/818e6d29d253695eadab044181d384212de8c3f7/AVP-INSTALL.md) from its build steps. Skip only its step that clones or downloads this repo, which would fetch newer code that may not have been scanned; keep every other step, including dependency downloads.
 
 | | |
 | --- | --- |
@@ -17,9 +17,9 @@ Then follow the [install guide](https://github.com/Ywach404/xbawks-avp/blob/5e55
 | Status | Working: Original Xbox emulator \(xemu port\) running on the headset. Needs Apparition on a Mac at every launch for JIT. Many titles play; see the compatibility table. |
 | Plays as | 2D |
 | Health | OK |
-| Scan | Scanned 2026-12-01 · 2 commits since |
-| Source (scanned) | [Ywach404/xbawks-avp at 5e55575a84d1](https://github.com/Ywach404/xbawks-avp/tree/5e55575a84d1d62db804b4582341b2ef6e6965ad) |
-| Install guide | [AVP-INSTALL.md at 5e55575a84d1](https://github.com/Ywach404/xbawks-avp/blob/5e55575a84d1d62db804b4582341b2ef6e6965ad/AVP-INSTALL.md) |
+| Scan | Scanned 2026-12-10 · 0 commits since |
+| Source (scanned) | [Ywach404/xbawks-avp at 818e6d29d253](https://github.com/Ywach404/xbawks-avp/tree/818e6d29d253695eadab044181d384212de8c3f7) |
+| Install guide | [AVP-INSTALL.md at 818e6d29d253](https://github.com/Ywach404/xbawks-avp/blob/818e6d29d253695eadab044181d384212de8c3f7/AVP-INSTALL.md) |
 | Repo | [Ywach404/xbawks-avp](https://github.com/Ywach404/xbawks-avp) |
 | License | GPL-2.0 |
 | Last commit | 2026-12-10 |
