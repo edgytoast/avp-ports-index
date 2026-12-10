@@ -17,12 +17,12 @@ Then follow the [install guide](https://github.com/Ywach404/xbawks-avp/blob/5e55
 | Status | Working: Original Xbox emulator \(xemu port\) running on the headset. Needs Apparition on a Mac at every launch for JIT. Many titles play; see the compatibility table. |
 | Plays as | 2D |
 | Health | OK |
-| Scan | Scanned 2026-12-01 · 0 commits since |
+| Scan | Scanned 2026-12-01 · 2 commits since |
 | Source (scanned) | [Ywach404/xbawks-avp at 5e55575a84d1](https://github.com/Ywach404/xbawks-avp/tree/5e55575a84d1d62db804b4582341b2ef6e6965ad) |
 | Install guide | [AVP-INSTALL.md at 5e55575a84d1](https://github.com/Ywach404/xbawks-avp/blob/5e55575a84d1d62db804b4582341b2ef6e6965ad/AVP-INSTALL.md) |
 | Repo | [Ywach404/xbawks-avp](https://github.com/Ywach404/xbawks-avp) |
 | License | GPL-2.0 |
-| Last commit | 2026-11-30 |
+| Last commit | 2026-12-10 |
 | visionOS | 26.0 or later |
 | Input | game controller |
 | Tags | emulator |

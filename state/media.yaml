@@ -824,8 +824,8 @@ portal-2-vr:
   source: readme
 primedgun:
   choice: null
-  collected_at: '2026-11-28T05:00:28Z'
-  commit: d9aa4a0294a0584ce7aa325b6aae4d041da2a0f5
+  collected_at: '2026-12-10T06:41:58Z'
+  commit: f20078585dada3a091d5034f895eef7d89d7137f
   icon:
     kind: layered
     layers:
@@ -834,14 +834,14 @@ primedgun:
       height: 1024
       layer: back
       sha256: f3012a4c682e1c2dc1f5d30098dc6073092b994b2b2fa0ced8199da0339706ad
-      url: https://raw.githubusercontent.com/iChris4/MetroidPrimePortVR/d9aa4a0294a0584ce7aa325b6aae4d041da2a0f5/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png
+      url: https://raw.githubusercontent.com/iChris4/MetroidPrimePortVR/f20078585dada3a091d5034f895eef7d89d7137f/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png
       width: 1024
     - bytes: 535162
       format: png
       height: 1024
       layer: front
       sha256: 50591663bb6f817722ee5ce02b57e0f1c10b318ae3eb2d0e3baf247709584fd4
-      url: https://raw.githubusercontent.com/iChris4/MetroidPrimePortVR/d9aa4a0294a0584ce7aa325b6aae4d041da2a0f5/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png
+      url: https://raw.githubusercontent.com/iChris4/MetroidPrimePortVR/f20078585dada3a091d5034f895eef7d89d7137f/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png
       width: 1024
   screenshots: []
   skipped: []
@@ -1049,8 +1049,8 @@ sheikahvision:
   source: readme
 ship-of-harkinian:
   choice: null
-  collected_at: '2026-11-25T20:20:51Z'
-  commit: 3c8715d84b54867b4af82b8de0cd7181b9847cfb
+  collected_at: '2026-12-10T06:41:59Z'
+  commit: 5225cf16f744c40a4eb7368fd1715696491f1f1b
   icon:
     kind: layered
     layers:
@@ -1059,14 +1059,14 @@ ship-of-harkinian:
       height: 1024
       layer: back
       sha256: 27bbe097503620c9c93376749a851d2994a9c75d87fa219294c39a448125bf79
-      url: https://raw.githubusercontent.com/edgytoast/Shipwright-ios/3c8715d84b54867b4af82b8de0cd7181b9847cfb/app/ios/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/back.png
+      url: https://raw.githubusercontent.com/edgytoast/Shipwright-ios/5225cf16f744c40a4eb7368fd1715696491f1f1b/app/ios/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/back.png
       width: 1024
     - bytes: 146715
       format: png
       height: 1024
       layer: front
       sha256: 4c9160a9c89a790c9b08ab814a9f2199fdd6fb69d365543360792300ec097a51
-      url: https://raw.githubusercontent.com/edgytoast/Shipwright-ios/3c8715d84b54867b4af82b8de0cd7181b9847cfb/app/ios/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/front.png
+      url: https://raw.githubusercontent.com/edgytoast/Shipwright-ios/5225cf16f744c40a4eb7368fd1715696491f1f1b/app/ios/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/front.png
       width: 1024
   screenshots:
   - alt: 'The Legend of Zelda: Ocarina of Time on Apple Vision Pro'
@@ -1074,7 +1074,7 @@ ship-of-harkinian:
     format: jpeg
     height: 1440
     sha256: 5aa5c91f74d6189ac9f3edf90b59a1e2a83e8471617801f8b697f517a333b232
-    url: https://raw.githubusercontent.com/edgytoast/Shipwright-ios/3c8715d84b54867b4af82b8de0cd7181b9847cfb/docs/screenshots/visionos-window.jpg
+    url: https://raw.githubusercontent.com/edgytoast/Shipwright-ios/5225cf16f744c40a4eb7368fd1715696491f1f1b/docs/screenshots/visionos-window.jpg
     width: 2560
   skipped: []
   source: readme
@@ -1305,8 +1305,8 @@ visr:
   source: readme
 voxelnative:
   choice: null
-  collected_at: '2026-12-07T06:44:59Z'
-  commit: e80e17138ac9054d2a2a30903555574468af94b9
+  collected_at: '2026-12-10T06:42:00Z'
+  commit: 7fb8d6ad2ed333307e12c595137111e859273252
   icon:
     kind: layered
     layers:
@@ -1315,21 +1315,21 @@ voxelnative:
       height: 1024
       layer: back
       sha256: 943263a819496a9eb0887d4524d5b91f7577c563a19cabf952108f07f28289a7
-      url: https://raw.githubusercontent.com/edgytoast/voxelnative/e80e17138ac9054d2a2a30903555574468af94b9/native/Sources/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/icon_back.png
+      url: https://raw.githubusercontent.com/edgytoast/voxelnative/7fb8d6ad2ed333307e12c595137111e859273252/native/Sources/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/icon_back.png
       width: 1024
     - bytes: 6556
       format: png
       height: 1024
       layer: middle
       sha256: 86a4380e78c0d24d66bf590bfd51a3d81e4824aa566028419db4b96745cf1f8d
-      url: https://raw.githubusercontent.com/edgytoast/voxelnative/e80e17138ac9054d2a2a30903555574468af94b9/native/Sources/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/icon_middle.png
+      url: https://raw.githubusercontent.com/edgytoast/voxelnative/7fb8d6ad2ed333307e12c595137111e859273252/native/Sources/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/icon_middle.png
       width: 1024
     - bytes: 39994
       format: png
       height: 1024
       layer: front
       sha256: a2356b0fb96058dac64c723e4476fc34aac3803a73e991b4e3d922f9dde868f0
-      url: https://raw.githubusercontent.com/edgytoast/voxelnative/e80e17138ac9054d2a2a30903555574468af94b9/native/Sources/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/icon_front.png
+      url: https://raw.githubusercontent.com/edgytoast/voxelnative/7fb8d6ad2ed333307e12c595137111e859273252/native/Sources/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/icon_front.png
       width: 1024
   screenshots: []
   skipped:
