@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/edgytoast/avp-ports-index/main/schema/feed-v1.schema.json",
   "schema_version": "1.8.0",
   "identifier": "com.trevorbilt.avp-ports-index",
-  "generated_at": "2026-12-10T06:48:29Z",
+  "generated_at": "2026-12-11T06:41:15Z",
   "publisher": {
     "name": "trevorbilt",
     "curator": "Trevor \"Toast\"",
@@ -76,10 +76,10 @@
       "scanned_commit": "f040bb74940af970c0f92e014ae0053ce3ce7e0a",
       "scanned_at": "2026-11-25T20:46:22Z",
       "scan_kind": "automated",
-      "commits_since_scan": 1081,
+      "commits_since_scan": 1165,
       "scan_state": "behind",
       "archived": false,
-      "last_commit_date": "2026-12-10T04:16:14Z",
+      "last_commit_date": "2026-12-11T05:46:53Z",
       "license": {
         "kind": "open-source",
         "spdx": "Apache-2.0"
@@ -956,7 +956,7 @@
       "description": "Original Xbox emulator for Apple Vision Pro, running on the headset. A port of xemu with a visionOS shell, JIT through Apparition, and PSVR2 Sense and Bluetooth controller input. Watch it run: https://youtu.be/AnmeuEjDdMU Sibling project 720, for the Xbox 360: https://github.com/Ywach404/720-avp",
       "page_url": "https://github.com/edgytoast/avp-ports-index/blob/main/ports/xbawks.md",
       "media": {
-        "commit": "5e55575a84d1d62db804b4582341b2ef6e6965ad",
+        "commit": "818e6d29d253695eadab044181d384212de8c3f7",
         "source": "entry",
         "icon": {
           "kind": "layered",
@@ -967,7 +967,7 @@
               "height": 1024,
               "layer": "back",
               "sha256": "7656c65111af62db03d5d1013862351dc2b0f18bb30f4b317b8400e10d67e62a",
-              "url": "https://raw.githubusercontent.com/Ywach404/xbawks-avp/5e55575a84d1d62db804b4582341b2ef6e6965ad/tools/xros/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png",
+              "url": "https://raw.githubusercontent.com/Ywach404/xbawks-avp/818e6d29d253695eadab044181d384212de8c3f7/tools/xros/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png",
               "width": 1024
             },
             {
@@ -976,7 +976,7 @@
               "height": 1024,
               "layer": "middle",
               "sha256": "24bb31e51369ec2515e74bbd4de60e32c3a27ce90b5a9331c30954004e396144",
-              "url": "https://raw.githubusercontent.com/Ywach404/xbawks-avp/5e55575a84d1d62db804b4582341b2ef6e6965ad/tools/xros/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/Middle.png",
+              "url": "https://raw.githubusercontent.com/Ywach404/xbawks-avp/818e6d29d253695eadab044181d384212de8c3f7/tools/xros/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/Middle.png",
               "width": 1024
             },
             {
@@ -985,7 +985,7 @@
               "height": 1024,
               "layer": "front",
               "sha256": "c18db22bf2b6a83882e8b3d742ec2fb4a00360d0c1a05884681bb6dcf274bede",
-              "url": "https://raw.githubusercontent.com/Ywach404/xbawks-avp/5e55575a84d1d62db804b4582341b2ef6e6965ad/tools/xros/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png",
+              "url": "https://raw.githubusercontent.com/Ywach404/xbawks-avp/818e6d29d253695eadab044181d384212de8c3f7/tools/xros/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png",
               "width": 1024
             }
           ]
@@ -997,7 +997,7 @@
             "format": "gif",
             "height": 506,
             "sha256": "01dca4c151bfdd793a48bf35aa1142ad0429df8b7317759734cbbd49c0fff683",
-            "url": "https://raw.githubusercontent.com/Ywach404/xbawks-avp/5e55575a84d1d62db804b4582341b2ef6e6965ad/docs/media/promo.gif",
+            "url": "https://raw.githubusercontent.com/Ywach404/xbawks-avp/818e6d29d253695eadab044181d384212de8c3f7/docs/media/promo.gif",
             "width": 900
           },
           {
@@ -1006,7 +1006,7 @@
             "format": "gif",
             "height": 315,
             "sha256": "84c501f4d737562c00f572686c68888f123e02b2e453884553ee976589eca924",
-            "url": "https://raw.githubusercontent.com/Ywach404/xbawks-avp/5e55575a84d1d62db804b4582341b2ef6e6965ad/docs/media/colorways.gif",
+            "url": "https://raw.githubusercontent.com/Ywach404/xbawks-avp/818e6d29d253695eadab044181d384212de8c3f7/docs/media/colorways.gif",
             "width": 560
           },
           {
@@ -1015,7 +1015,7 @@
             "format": "gif",
             "height": 315,
             "sha256": "4d6772f41fc48fb85c270a315ab0733a3fcb6d3cde74fd97dfbca89b3b79b7ed",
-            "url": "https://raw.githubusercontent.com/Ywach404/xbawks-avp/5e55575a84d1d62db804b4582341b2ef6e6965ad/docs/media/dpad.gif",
+            "url": "https://raw.githubusercontent.com/Ywach404/xbawks-avp/818e6d29d253695eadab044181d384212de8c3f7/docs/media/dpad.gif",
             "width": 560
           }
         ]
@@ -4757,10 +4757,10 @@
       "scanned_commit": "31aa41b4101a413f69113985120ba095e1c9586f",
       "scanned_at": "2026-11-16T21:12:19Z",
       "scan_kind": "curator-reviewed",
-      "commits_since_scan": 601,
+      "commits_since_scan": 610,
       "scan_state": "behind",
       "archived": false,
-      "last_commit_date": "2026-12-10T01:44:52Z",
+      "last_commit_date": "2026-12-10T11:07:47Z",
       "license": {
         "kind": "open-source",
         "spdx": "MIT"
