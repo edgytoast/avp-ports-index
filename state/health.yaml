@@ -1284,7 +1284,7 @@ visr:
   warnings: []
 voxelnative:
   archived: false
-  commits_since_scan: 2
+  commits_since_scan: 0
   consecutive_failures: 0
   curator_own: false
   decay_reset_at: '2026-11-14T02:35:02Z'
@@ -1304,15 +1304,15 @@ voxelnative:
   rescan_after: null
   rescan_hold: false
   routes: []
-  scan_confidence: 97
+  scan_confidence: 96
   scan_declines: 0
   scan_errors: 0
   scan_kind: automated
   scan_provider_errors: 0
   scan_refused: false
-  scan_state: behind
-  scanned_at: '2026-12-09T07:05:15Z'
-  scanned_commit: 7fb8d6ad2ed333307e12c595137111e859273252
+  scan_state: current
+  scanned_at: '2026-12-12T06:47:58Z'
+  scanned_commit: f8843fa7bbb78e84c6539cb528f15aae1f4c168a
   testflight:
     app: VoxelNative
     source: edgytoast/voxelnative README.md
