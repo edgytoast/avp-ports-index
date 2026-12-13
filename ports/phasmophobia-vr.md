@@ -16,7 +16,7 @@ Then follow the [install guide](https://github.com/KiiWiiMeow/PhasmophobiaVR-Vis
 | Trust | Partially working |
 | Status | Partially working: Experimental, per the developer: lobby, truck, ghost hunts, sound, saves and Sense controllers run on the headset. Singleplayer is tested far more than online, and new areas can pause once for shaders. Needs a paid Apple Developer account. Not tested by the curator. |
 | Plays as | 6DoF immersive |
-| Health | OK |
+| Health | ⚠ May have issues (since 2026-12-13) |
 | Scan | Scanned 2026-12-07 · 0 commits since |
 | Source (scanned) | [KiiWiiMeow/PhasmophobiaVR-VisionProNative at 3f796810bc65](https://github.com/KiiWiiMeow/PhasmophobiaVR-VisionProNative/tree/3f796810bc653f334901d36e8226c6571ba05bdf) |
 | Install guide | [AVP-INSTALL.md at 3f796810bc65](https://github.com/KiiWiiMeow/PhasmophobiaVR-VisionProNative/blob/3f796810bc653f334901d36e8226c6571ba05bdf/AVP-INSTALL.md) |

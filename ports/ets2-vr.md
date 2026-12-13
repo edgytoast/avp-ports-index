@@ -16,7 +16,7 @@ Then follow the [install guide](https://github.com/KiiWiiMeow/EuroTruckSimulator
 | Trust | Working |
 | Status | Working: The developer reports it plays well: career, in-cab driving, Route Advisor, saves, sound and Sense controllers, smooth on Ultra with cab mirrors off. Built for game v1.62.2.1. Needs a paid Apple Developer account. Not tested by the curator. |
 | Plays as | 6DoF immersive |
-| Health | OK |
+| Health | ⚠ May have issues (since 2026-12-13) |
 | Scan | Scanned 2026-12-07 · 0 commits since |
 | Source (scanned) | [KiiWiiMeow/EuroTruckSimulator2VR-VisionPro at b78dc8dc4d0e](https://github.com/KiiWiiMeow/EuroTruckSimulator2VR-VisionPro/tree/b78dc8dc4d0e62b1f0f5cb37e2a644e84cfb8bf9) |
 | Install guide | [AVP-INSTALL.md at b78dc8dc4d0e](https://github.com/KiiWiiMeow/EuroTruckSimulator2VR-VisionPro/blob/b78dc8dc4d0e62b1f0f5cb37e2a644e84cfb8bf9/AVP-INSTALL.md) |

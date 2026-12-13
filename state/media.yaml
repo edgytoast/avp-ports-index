@@ -824,8 +824,8 @@ portal-2-vr:
   source: readme
 primedgun:
   choice: null
-  collected_at: '2026-12-10T06:41:58Z'
-  commit: f20078585dada3a091d5034f895eef7d89d7137f
+  collected_at: '2026-12-13T06:37:52Z'
+  commit: 395db2f532384ffd507c475b4ced2bdcaba9897e
   icon:
     kind: layered
     layers:
@@ -834,14 +834,14 @@ primedgun:
       height: 1024
       layer: back
       sha256: f3012a4c682e1c2dc1f5d30098dc6073092b994b2b2fa0ced8199da0339706ad
-      url: https://raw.githubusercontent.com/iChris4/MetroidPrimePortVR/f20078585dada3a091d5034f895eef7d89d7137f/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png
+      url: https://raw.githubusercontent.com/iChris4/MetroidPrimePortVR/395db2f532384ffd507c475b4ced2bdcaba9897e/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png
       width: 1024
     - bytes: 535162
       format: png
       height: 1024
       layer: front
       sha256: 50591663bb6f817722ee5ce02b57e0f1c10b318ae3eb2d0e3baf247709584fd4
-      url: https://raw.githubusercontent.com/iChris4/MetroidPrimePortVR/f20078585dada3a091d5034f895eef7d89d7137f/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png
+      url: https://raw.githubusercontent.com/iChris4/MetroidPrimePortVR/395db2f532384ffd507c475b4ced2bdcaba9897e/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png
       width: 1024
   screenshots: []
   skipped: []
@@ -1305,8 +1305,8 @@ visr:
   source: readme
 voxelnative:
   choice: null
-  collected_at: '2026-12-10T06:42:00Z'
-  commit: 7fb8d6ad2ed333307e12c595137111e859273252
+  collected_at: '2026-12-13T06:37:53Z'
+  commit: f8843fa7bbb78e84c6539cb528f15aae1f4c168a
   icon:
     kind: layered
     layers:
@@ -1315,21 +1315,21 @@ voxelnative:
       height: 1024
       layer: back
       sha256: 943263a819496a9eb0887d4524d5b91f7577c563a19cabf952108f07f28289a7
-      url: https://raw.githubusercontent.com/edgytoast/voxelnative/7fb8d6ad2ed333307e12c595137111e859273252/native/Sources/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/icon_back.png
+      url: https://raw.githubusercontent.com/edgytoast/voxelnative/f8843fa7bbb78e84c6539cb528f15aae1f4c168a/native/Sources/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/icon_back.png
       width: 1024
     - bytes: 6556
       format: png
       height: 1024
       layer: middle
       sha256: 86a4380e78c0d24d66bf590bfd51a3d81e4824aa566028419db4b96745cf1f8d
-      url: https://raw.githubusercontent.com/edgytoast/voxelnative/7fb8d6ad2ed333307e12c595137111e859273252/native/Sources/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/icon_middle.png
+      url: https://raw.githubusercontent.com/edgytoast/voxelnative/f8843fa7bbb78e84c6539cb528f15aae1f4c168a/native/Sources/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/icon_middle.png
       width: 1024
     - bytes: 39994
       format: png
       height: 1024
       layer: front
       sha256: a2356b0fb96058dac64c723e4476fc34aac3803a73e991b4e3d922f9dde868f0
-      url: https://raw.githubusercontent.com/edgytoast/voxelnative/7fb8d6ad2ed333307e12c595137111e859273252/native/Sources/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/icon_front.png
+      url: https://raw.githubusercontent.com/edgytoast/voxelnative/f8843fa7bbb78e84c6539cb528f15aae1f4c168a/native/Sources/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/icon_front.png
       width: 1024
   screenshots: []
   skipped:
