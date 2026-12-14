@@ -1,0 +1,113 @@
+{
+ "taken": "2026-12-14",
+ "window_days": 14,
+ "referrers": [
+  {
+   "referrer": "reddit.com",
+   "count": 56,
+   "uniques": 39
+  },
+  {
+   "referrer": "com.reddit.frontpage",
+   "count": 19,
+   "uniques": 12
+  },
+  {
+   "referrer": "github.com",
+   "count": 17,
+   "uniques": 11
+  },
+  {
+   "referrer": "trevorbilt.substack.com",
+   "count": 12,
+   "uniques": 6
+  },
+  {
+   "referrer": "teams.public.onecdn.static.microsoft",
+   "count": 4,
+   "uniques": 2
+  },
+  {
+   "referrer": "DuckDuckGo",
+   "count": 3,
+   "uniques": 3
+  },
+  {
+   "referrer": "lastweekinavp.substack.com",
+   "count": 2,
+   "uniques": 2
+  },
+  {
+   "referrer": "substack.com",
+   "count": 2,
+   "uniques": 2
+  },
+  {
+   "referrer": "old.reddit.com",
+   "count": 1,
+   "uniques": 1
+  }
+ ],
+ "paths": [
+  {
+   "path": "/edgytoast/avp-ports-index",
+   "title": "Overview",
+   "count": 348,
+   "uniques": 156
+  },
+  {
+   "path": "/edgytoast/avp-ports-index/blob/main/ports/vxpro.md",
+   "title": "/blob/main/ports/vxpro.md",
+   "count": 130,
+   "uniques": 104
+  },
+  {
+   "path": "/edgytoast/avp-ports-index/blob/main/ports/primedgun.md",
+   "title": "/blob/main/ports/primedgun.md",
+   "count": 91,
+   "uniques": 87
+  },
+  {
+   "path": "/edgytoast/avp-ports-index/blob/main/ports/sheikahvision.md",
+   "title": "/blob/main/ports/sheikahvision.md",
+   "count": 84,
+   "uniques": 78
+  },
+  {
+   "path": "/edgytoast/avp-ports-index/blob/main/ports/parasite-avp.md",
+   "title": "/blob/main/ports/parasite-avp.md",
+   "count": 34,
+   "uniques": 34
+  },
+  {
+   "path": "/edgytoast/avp-ports-index/blob/main/ports/quakeavp.md",
+   "title": "/blob/main/ports/quakeavp.md",
+   "count": 29,
+   "uniques": 29
+  },
+  {
+   "path": "/edgytoast/avp-ports-index/blob/main/ports/macnativegames-totk.md",
+   "title": "/blob/main/ports/macnativegames-totk.md",
+   "count": 22,
+   "uniques": 22
+  },
+  {
+   "path": "/edgytoast/avp-ports-index/blob/main/ports/jkxr.md",
+   "title": "/blob/main/ports/jkxr.md",
+   "count": 21,
+   "uniques": 19
+  },
+  {
+   "path": "/edgytoast/avp-ports-index/blob/main/ports/mountain-64.md",
+   "title": "/blob/main/ports/mountain-64.md",
+   "count": 17,
+   "uniques": 17
+  },
+  {
+   "path": "/edgytoast/avp-ports-index/blob/main/ports/holofold.md",
+   "title": "/blob/main/ports/holofold.md",
+   "count": 17,
+   "uniques": 11
+  }
+ ]
+}
