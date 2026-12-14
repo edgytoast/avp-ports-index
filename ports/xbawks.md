@@ -31,11 +31,11 @@ Original Xbox emulator for Apple Vision Pro, running on the headset. A port of x
 
 ## Screenshots
 
-From the port's repo at 818e6d29d253.
+From the port's repo at dc91d24c24f5.
 
-<img src="https://raw.githubusercontent.com/Ywach404/xbawks-avp/818e6d29d253695eadab044181d384212de8c3f7/docs/media/promo.gif" alt="Screenshot of Xbawks" width="400">
-<img src="https://raw.githubusercontent.com/Ywach404/xbawks-avp/818e6d29d253695eadab044181d384212de8c3f7/docs/media/colorways.gif" alt="Screenshot of Xbawks" width="400">
-<img src="https://raw.githubusercontent.com/Ywach404/xbawks-avp/818e6d29d253695eadab044181d384212de8c3f7/docs/media/dpad.gif" alt="Screenshot of Xbawks" width="400">
+<img src="https://raw.githubusercontent.com/Ywach404/xbawks-avp/dc91d24c24f51874de32e4d3de986309769256b6/docs/media/promo.gif" alt="Screenshot of Xbawks" width="400">
+<img src="https://raw.githubusercontent.com/Ywach404/xbawks-avp/dc91d24c24f51874de32e4d3de986309769256b6/docs/media/colorways.gif" alt="Screenshot of Xbawks" width="400">
+<img src="https://raw.githubusercontent.com/Ywach404/xbawks-avp/dc91d24c24f51874de32e4d3de986309769256b6/docs/media/dpad.gif" alt="Screenshot of Xbawks" width="400">
 
 ## Credits
 
