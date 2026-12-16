@@ -5,9 +5,9 @@ game:
   title: Euro Truck Simulator 2
   original_platform: pc
   original_release_year: 2012
-repo: https://github.com/KiiWiiMeow/EuroTruckSimulator2VR-VisionPro
+repo: https://github.com/KiiWiiKona/European-Truck-Simulator-2-Vision-Pro-Native-
 developer:
-  github: KiiWiiMeow
+  github: KiiWiiKona
 status: working
 status_notes: "The developer reports it plays well: career, in-cab driving, Route Advisor, saves, sound and Sense controllers, smooth on Ultra with cab mirrors off. Built for game v1.62.2.1. Needs a paid Apple Developer account. Not tested by the curator."
 visionos_min: "26.0"
@@ -19,9 +19,9 @@ description: >-
   recompiles your own Steam copy for Apple silicon once, and the headset drives it with PS VR2 Sense controllers or a gamepad.
 tags: [euro-truck-simulator-2, ets2, vr, 6dof, driving, simulation, steam, aot-recompilation]
 credits:
-  - name: KiiWiiMeow
+  - name: KiiWiiKona
     role: The visionOS port
-    url: https://github.com/KiiWiiMeow/EuroTruckSimulator2VR-VisionPro
+    url: https://github.com/KiiWiiKona/European-Truck-Simulator-2-Vision-Pro-Native-
   - name: gseddon
     role: Skyrim VR on Apple Vision Pro, the VXRuntime port it builds on
     url: https://github.com/gseddon/Skyrim-VR-Vision-Pro
