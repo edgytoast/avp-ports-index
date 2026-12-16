@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/edgytoast/avp-ports-index/main/schema/feed-v1.schema.json",
   "schema_version": "1.8.0",
   "identifier": "com.trevorbilt.avp-ports-index",
-  "generated_at": "2026-12-15T06:41:53Z",
+  "generated_at": "2026-12-16T06:32:18Z",
   "publisher": {
     "name": "trevorbilt",
     "curator": "Trevor \"Toast\"",
@@ -76,10 +76,10 @@
       "scanned_commit": "f040bb74940af970c0f92e014ae0053ce3ce7e0a",
       "scanned_at": "2026-11-25T20:46:22Z",
       "scan_kind": "automated",
-      "commits_since_scan": 1472,
+      "commits_since_scan": 1532,
       "scan_state": "behind",
       "archived": false,
-      "last_commit_date": "2026-12-14T20:09:40Z",
+      "last_commit_date": "2026-12-16T00:42:43Z",
       "license": {
         "kind": "open-source",
         "spdx": "Apache-2.0"
@@ -882,6 +882,147 @@
       }
     },
     {
+      "id": "primedgun",
+      "name": "PrimedGun 2.0",
+      "kind": "port",
+      "game": {
+        "title": "Metroid Prime",
+        "original_platform": "gamecube",
+        "original_release_year": 2002
+      },
+      "repo_url": "https://github.com/iChris4/MetroidPrimePortVR",
+      "source_ref": null,
+      "source_url": "https://github.com/iChris4/MetroidPrimePortVR/tree/6dd391ab92fd99c959d0948855e3b8758c97b5fb",
+      "install_doc_url": "https://github.com/iChris4/MetroidPrimePortVR/blob/6dd391ab92fd99c959d0948855e3b8758c97b5fb/AVP-INSTALL.md",
+      "install_guide": "AVP-INSTALL.md",
+      "developer": {
+        "name": null,
+        "github": "iChris4",
+        "url": null,
+        "github_verified": true
+      },
+      "credits": [
+        {
+          "name": "Nobbie and iChris4",
+          "role": "PrimedGun 2.0, including the Apple Vision Pro build",
+          "url": "https://github.com/iChris4/MetroidPrimePortVR"
+        },
+        {
+          "name": "Nobbie",
+          "role": "The original PrimedGun",
+          "url": "https://github.com/Nobbie248/PrimedGun"
+        },
+        {
+          "name": "PrimeDecomp",
+          "role": "The Metroid Prime decompilation the game is built from",
+          "url": null
+        },
+        {
+          "name": "Odran's MetroidPrimePort",
+          "role": "Native port the engine builds on",
+          "url": null
+        },
+        {
+          "name": "Aurora",
+          "role": "GameCube graphics layer",
+          "url": "https://github.com/encounter/aurora"
+        },
+        {
+          "name": "Dawn",
+          "role": "WebGPU implementation under Aurora",
+          "url": "https://dawn.googlesource.com/dawn"
+        },
+        {
+          "name": "Wiicompiled VR",
+          "role": "OpenXR and visionOS layer",
+          "url": "https://github.com/iChris4/Wiicompiled_VR"
+        },
+        {
+          "name": "Nintendo and Retro Studios",
+          "role": "Original game",
+          "url": null
+        }
+      ],
+      "upstream": [
+        "https://github.com/Nobbie248/PrimedGun",
+        "https://github.com/iChris4/Wiicompiled_VR"
+      ],
+      "self_reported_status": "working",
+      "status_notes": "Played on a headset with PS VR2 Sense controllers (the Frigate and beyond) and a DualSense, per the developers. Stereo comfort, frame pacing and Joy-Con hand tracking are not yet checked there. Needs a paid developer account. Not tested by the curator.",
+      "owner_verified": {
+        "verified": false,
+        "verified_on": null,
+        "verified_commit": null
+      },
+      "trust_tier": "working",
+      "curator_own": false,
+      "health": {
+        "status": "ok",
+        "failing_since": null
+      },
+      "scanned_commit": "6dd391ab92fd99c959d0948855e3b8758c97b5fb",
+      "scanned_at": "2026-12-13T06:51:34Z",
+      "scan_kind": "automated",
+      "commits_since_scan": 1,
+      "scan_state": "behind",
+      "archived": false,
+      "last_commit_date": "2026-12-16T03:41:21Z",
+      "license": {
+        "kind": "open-source",
+        "spdx": "CC0-1.0"
+      },
+      "visionos_min": "26.0",
+      "input": [
+        "game-controller",
+        "hand-tracking"
+      ],
+      "experiences": [
+        "6dof-immersive"
+      ],
+      "install": [
+        "build"
+      ],
+      "tags": [
+        "metroid",
+        "metroid-prime",
+        "gamecube",
+        "decompilation",
+        "vr",
+        "first-person",
+        "shooter"
+      ],
+      "description": "Metroid Prime in native VR, built from the PrimeDecomp decompilation with no emulator: a 6DoF arm cannon that follows your Sense controller or Joy-Con, room-scale movement, and randomizer and Archipelago support. By Nobbie and iChris4. Bring your own disc image.",
+      "page_url": "https://github.com/edgytoast/avp-ports-index/blob/main/ports/primedgun.md",
+      "media": {
+        "commit": "6dd391ab92fd99c959d0948855e3b8758c97b5fb",
+        "source": "readme",
+        "icon": {
+          "kind": "layered",
+          "layers": [
+            {
+              "bytes": 594089,
+              "format": "png",
+              "height": 1024,
+              "layer": "back",
+              "sha256": "f3012a4c682e1c2dc1f5d30098dc6073092b994b2b2fa0ced8199da0339706ad",
+              "url": "https://raw.githubusercontent.com/iChris4/MetroidPrimePortVR/6dd391ab92fd99c959d0948855e3b8758c97b5fb/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png",
+              "width": 1024
+            },
+            {
+              "bytes": 535162,
+              "format": "png",
+              "height": 1024,
+              "layer": "front",
+              "sha256": "50591663bb6f817722ee5ce02b57e0f1c10b318ae3eb2d0e3baf247709584fd4",
+              "url": "https://raw.githubusercontent.com/iChris4/MetroidPrimePortVR/6dd391ab92fd99c959d0948855e3b8758c97b5fb/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png",
+              "width": 1024
+            }
+          ]
+        },
+        "screenshots": []
+      }
+    },
+    {
       "id": "xbawks",
       "name": "Xbawks",
       "kind": "emulator",
@@ -1019,147 +1160,6 @@
             "width": 560
           }
         ]
-      }
-    },
-    {
-      "id": "primedgun",
-      "name": "PrimedGun 2.0",
-      "kind": "port",
-      "game": {
-        "title": "Metroid Prime",
-        "original_platform": "gamecube",
-        "original_release_year": 2002
-      },
-      "repo_url": "https://github.com/iChris4/MetroidPrimePortVR",
-      "source_ref": null,
-      "source_url": "https://github.com/iChris4/MetroidPrimePortVR/tree/6dd391ab92fd99c959d0948855e3b8758c97b5fb",
-      "install_doc_url": "https://github.com/iChris4/MetroidPrimePortVR/blob/6dd391ab92fd99c959d0948855e3b8758c97b5fb/AVP-INSTALL.md",
-      "install_guide": "AVP-INSTALL.md",
-      "developer": {
-        "name": null,
-        "github": "iChris4",
-        "url": null,
-        "github_verified": true
-      },
-      "credits": [
-        {
-          "name": "Nobbie and iChris4",
-          "role": "PrimedGun 2.0, including the Apple Vision Pro build",
-          "url": "https://github.com/iChris4/MetroidPrimePortVR"
-        },
-        {
-          "name": "Nobbie",
-          "role": "The original PrimedGun",
-          "url": "https://github.com/Nobbie248/PrimedGun"
-        },
-        {
-          "name": "PrimeDecomp",
-          "role": "The Metroid Prime decompilation the game is built from",
-          "url": null
-        },
-        {
-          "name": "Odran's MetroidPrimePort",
-          "role": "Native port the engine builds on",
-          "url": null
-        },
-        {
-          "name": "Aurora",
-          "role": "GameCube graphics layer",
-          "url": "https://github.com/encounter/aurora"
-        },
-        {
-          "name": "Dawn",
-          "role": "WebGPU implementation under Aurora",
-          "url": "https://dawn.googlesource.com/dawn"
-        },
-        {
-          "name": "Wiicompiled VR",
-          "role": "OpenXR and visionOS layer",
-          "url": "https://github.com/iChris4/Wiicompiled_VR"
-        },
-        {
-          "name": "Nintendo and Retro Studios",
-          "role": "Original game",
-          "url": null
-        }
-      ],
-      "upstream": [
-        "https://github.com/Nobbie248/PrimedGun",
-        "https://github.com/iChris4/Wiicompiled_VR"
-      ],
-      "self_reported_status": "working",
-      "status_notes": "Played on a headset with PS VR2 Sense controllers (the Frigate and beyond) and a DualSense, per the developers. Stereo comfort, frame pacing and Joy-Con hand tracking are not yet checked there. Needs a paid developer account. Not tested by the curator.",
-      "owner_verified": {
-        "verified": false,
-        "verified_on": null,
-        "verified_commit": null
-      },
-      "trust_tier": "working",
-      "curator_own": false,
-      "health": {
-        "status": "ok",
-        "failing_since": null
-      },
-      "scanned_commit": "6dd391ab92fd99c959d0948855e3b8758c97b5fb",
-      "scanned_at": "2026-12-13T06:51:34Z",
-      "scan_kind": "automated",
-      "commits_since_scan": 0,
-      "scan_state": "current",
-      "archived": false,
-      "last_commit_date": "2026-12-12T23:34:55Z",
-      "license": {
-        "kind": "open-source",
-        "spdx": "CC0-1.0"
-      },
-      "visionos_min": "26.0",
-      "input": [
-        "game-controller",
-        "hand-tracking"
-      ],
-      "experiences": [
-        "6dof-immersive"
-      ],
-      "install": [
-        "build"
-      ],
-      "tags": [
-        "metroid",
-        "metroid-prime",
-        "gamecube",
-        "decompilation",
-        "vr",
-        "first-person",
-        "shooter"
-      ],
-      "description": "Metroid Prime in native VR, built from the PrimeDecomp decompilation with no emulator: a 6DoF arm cannon that follows your Sense controller or Joy-Con, room-scale movement, and randomizer and Archipelago support. By Nobbie and iChris4. Bring your own disc image.",
-      "page_url": "https://github.com/edgytoast/avp-ports-index/blob/main/ports/primedgun.md",
-      "media": {
-        "commit": "6dd391ab92fd99c959d0948855e3b8758c97b5fb",
-        "source": "readme",
-        "icon": {
-          "kind": "layered",
-          "layers": [
-            {
-              "bytes": 594089,
-              "format": "png",
-              "height": 1024,
-              "layer": "back",
-              "sha256": "f3012a4c682e1c2dc1f5d30098dc6073092b994b2b2fa0ced8199da0339706ad",
-              "url": "https://raw.githubusercontent.com/iChris4/MetroidPrimePortVR/6dd391ab92fd99c959d0948855e3b8758c97b5fb/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png",
-              "width": 1024
-            },
-            {
-              "bytes": 535162,
-              "format": "png",
-              "height": 1024,
-              "layer": "front",
-              "sha256": "50591663bb6f817722ee5ce02b57e0f1c10b318ae3eb2d0e3baf247709584fd4",
-              "url": "https://raw.githubusercontent.com/iChris4/MetroidPrimePortVR/6dd391ab92fd99c959d0948855e3b8758c97b5fb/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png",
-              "width": 1024
-            }
-          ]
-        },
-        "screenshots": []
       }
     },
     {
@@ -4757,10 +4757,10 @@
       "scanned_commit": "31aa41b4101a413f69113985120ba095e1c9586f",
       "scanned_at": "2026-11-16T21:12:19Z",
       "scan_kind": "curator-reviewed",
-      "commits_since_scan": 839,
+      "commits_since_scan": 855,
       "scan_state": "behind",
       "archived": false,
-      "last_commit_date": "2026-12-15T02:15:56Z",
+      "last_commit_date": "2026-12-15T18:44:22Z",
       "license": {
         "kind": "open-source",
         "spdx": "MIT"
