@@ -5,9 +5,9 @@ game:
   title: Phasmophobia
   original_platform: pc
   original_release_year: 2020
-repo: https://github.com/KiiWiiKona/Phasmophobia-Vision-Pro-Native
+repo: https://github.com/icykona/Phasmophobia-Vision-Pro-Native
 developer:
-  github: KiiWiiKona
+  github: icykona
 status: partially-working
 status_notes: "Experimental, per the developer: lobby, truck, ghost hunts, sound, saves and Sense controllers run on the headset. Singleplayer is tested far more than online, and new areas can pause once for shaders. Needs a paid Apple Developer account. Not tested by the curator."
 visionos_min: "26.0"
@@ -19,9 +19,9 @@ description: >-
   your own Steam copy for Apple silicon once, and the headset runs the ghost hunt with PS VR2 Sense controllers.
 tags: [phasmophobia, vr, 6dof, horror, co-op, steam, unity, aot-recompilation]
 credits:
-  - name: KiiWiiKona
+  - name: icykona
     role: The visionOS port
-    url: https://github.com/KiiWiiKona/Phasmophobia-Vision-Pro-Native
+    url: https://github.com/icykona/Phasmophobia-Vision-Pro-Native
   - name: gseddon
     role: Skyrim VR on Apple Vision Pro, the VXRuntime port it builds on
     url: https://github.com/gseddon/Skyrim-VR-Vision-Pro
