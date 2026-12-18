@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/edgytoast/avp-ports-index/main/schema/feed-v1.schema.json",
   "schema_version": "1.8.0",
   "identifier": "com.trevorbilt.avp-ports-index",
-  "generated_at": "2026-12-17T06:32:18Z",
+  "generated_at": "2026-12-18T06:31:38Z",
   "publisher": {
     "name": "trevorbilt",
     "curator": "Trevor \"Toast\"",
@@ -4757,10 +4757,10 @@
       "scanned_commit": "31aa41b4101a413f69113985120ba095e1c9586f",
       "scanned_at": "2026-11-16T21:12:19Z",
       "scan_kind": "curator-reviewed",
-      "commits_since_scan": 871,
+      "commits_since_scan": 906,
       "scan_state": "behind",
       "archived": false,
-      "last_commit_date": "2026-12-16T13:03:02Z",
+      "last_commit_date": "2026-12-17T18:40:38Z",
       "license": {
         "kind": "open-source",
         "spdx": "MIT"
