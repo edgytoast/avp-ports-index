@@ -1,0 +1,27 @@
+schema_version: 1
+id: voyager-arcade-decomp
+name: Voyager Arcade
+game:
+  title: "Star Trek: Voyager – The Arcade Game"
+  original_platform: other
+  original_release_year: 2002
+repo: https://github.com/kristenadd/voyager-arcade-decomp
+developer:
+  github: kristenadd
+status: working
+status_notes: "The game, sound and service menu run on Apple Vision Pro, per the developer, with PS VR2 Sense controllers as light guns for two players. Needs a paid developer account and your own copy of build e4. Not tested by the curator."
+visionos_min: "26.0"
+input: [game-controller, hand-tracking]
+experiences: [2d]
+install: [build]
+description: >-
+  The 2002 Star Trek: Voyager light-gun arcade game on Apple Vision Pro, translated to native arm64
+  from your own copy at build time, with no emulator. A floating window you aim at by looking and
+  pinching, with a controller, or with two PS VR2 Sense light guns. Bring your own game folder.
+tags: [star-trek, star-trek-voyager, arcade, light-gun, shooter, static-recompilation, psvr2-sense, two-player]
+credits:
+  - name: kristenadd
+    role: The native port, including the Apple Vision Pro build
+    url: https://github.com/kristenadd/voyager-arcade-decomp
+  - name: Team Play and Monaco Entertainment
+    role: Original game
