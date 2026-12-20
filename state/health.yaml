@@ -842,13 +842,13 @@ primedgun:
   outreach_issue_url: null
   outreach_opened_at: null
   relist_pending: false
-  rescan_after: '2026-12-20T10:52:36Z'
+  rescan_after: '2026-12-21T11:07:03Z'
   rescan_hold: false
   routes:
   - S1-11d
   scan_confidence: 95
   scan_declines: 0
-  scan_errors: 2
+  scan_errors: 3
   scan_kind: automated
   scan_provider_errors: 0
   scan_refused: false
