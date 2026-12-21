@@ -260,3 +260,32 @@ def test_a_later_pass_leaves_a_refusal_note_open(rt, gh, signal, stays_open):
     assert "passed" in gh.comment_store[triage["number"]][-1]["body"]
     health = store.State.load(rt.root).health["good"]
     assert health["scanned_commit"] == SHA(11) and health["scan_refused"] is False
+
+
+def test_rescan_flag_on_files_unchanged_since_the_last_pass_retries_once_then_flags(rt, gh):
+    """decision 74: avp-craft #161, a flag on bytes that passed before, retries instead of pulling."""
+    setup_rescan(rt, gh, approved_bytes=b"not these", head_bytes=b"wasm v1")
+    rt.http.put(SHA(5), WASM, b"wasm v1")  # same bytes at the last passing commit
+    state = store.State.load(rt.root)
+    state.lifecycle["good"]["owner_approved"] = False
+    state.save()
+    assert rescan(rt)[0] == "flag"
+    state = store.State.load(rt.root)
+    health = state.health["good"]
+    assert health["scan_unchanged_flags"] == 1 and health["rescan_after"]
+    assert not health["rescan_hold"] and health["flagged_commit"] is None
+    assert state.lifecycle["good"]["status"] == "listed" and not blocklist.is_flagged(state, rt.salt, 11)
+    assert not any(i["title"] == "Triage: good" for i in gh.issue_store.values())
+    assert rescan(rt)[0] == "flag"  # the retry agrees: it flags as usual
+    state = store.State.load(rt.root)
+    health = state.health["good"]
+    assert health["rescan_hold"] and health["flagged_commit"] == SHA(11) and health["scan_unchanged_flags"] == 0
+    assert state.lifecycle["good"]["status"] == "pulled"
+
+
+def test_rescan_flag_on_a_changed_file_flags_at_once(rt, gh):
+    setup_rescan(rt, gh, approved_bytes=b"not these", head_bytes=b"wasm v2")
+    rt.http.put(SHA(5), WASM, b"wasm v1")
+    assert rescan(rt)[0] == "flag"
+    health = store.State.load(rt.root).health["good"]
+    assert health["rescan_hold"] and health["flagged_commit"] == SHA(11) and not health.get("scan_unchanged_flags")
