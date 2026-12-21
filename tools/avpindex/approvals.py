@@ -82,6 +82,24 @@ def record(state: store.State, entry_id: str, repo: dict, sha: str, paths: list 
     return recorded, notes
 
 
+def unchanged_since(repo_name: str, base: str | None, sha: str, verdict: dict | None, http=None) -> list[str] | None:
+    """The files a rescan's flag rests on (findings above `low`), when every one of them has the same
+    SHA-256 at `sha` as at `base`, the last commit that passed; otherwise None (decision 74). Never raises:
+    a file missing at either commit, or any failure to check, counts as changed."""
+    try:
+        paths = flagged_files(verdict, skip=NOTES)
+        if not base or not paths:
+            return None
+        owner, name = repo_name.split("/", 1)
+        http = http or requests.Session()
+        for path in paths:
+            if sha256_at(http, owner, name, sha, path) != sha256_at(http, owner, name, base, path):
+                return None
+        return paths
+    except Exception:  # noqa: BLE001 - when in doubt, the flag stands
+        return None
+
+
 def clearance(state: store.State, entry_id: str | None, repo_id: int, repo_name: str, sha: str,
               verdict: dict | None, policy: dict, http=None) -> list[dict] | None:
     """The approved files that clear a flag, or None if it stands. Never raises: any failure keeps the flag."""

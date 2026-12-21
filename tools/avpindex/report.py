@@ -37,6 +37,8 @@ ERROR_QUIET_TRIES = 3                    # a rescan that couldn't finish is retr
 PROVIDER_QUICK_TRIES = 3                 # a review Google cancelled itself (an agent outage) never counts against the
                                          # port or opens a note: a rescan retries DECLINE_RETRY apart this many times,
                                          # then ERROR_RETRY apart until the agent works again (decision 72)
+UNCHANGED_FLAG_TRIES = 1                 # a rescan flagged only on files unchanged since the last pass is retried
+                                         # quietly this many times, DECLINE_RETRY apart, before it flags (decision 74)
 PROVIDER_PR_TRIES = 6                    # a PR goes back in the queue this many times in a row for it, then such
                                          # endings count like any other unfinished review
 
@@ -202,6 +204,7 @@ def apply_rescan_flag(rt, state: store.State, inputs: Inputs, outcome: dict, thr
     health["rescan_hold"] = True
     health["scan_declines"] = 0  # the agent did review this commit
     health["scan_errors"] = 0
+    health["scan_unchanged_flags"] = 0
     health["scan_refused"] = False
     blocklist.add_flag(state, rt.salt, inputs.repo_id)
     record = state.lifecycle[entry_id]
@@ -396,6 +399,10 @@ def rescan(rt, inputs: Inputs, outcome: dict, threshold: int) -> None:
         rt.summary(f"Rescan of {inputs.entry_id} deferred; it stays a candidate.")
         return
 
+    unchanged = (approvals.unchanged_since(inputs.linked_repo, inputs.base_commit, inputs.linked_commit,
+                                           outcome.get("verdict"), rt.http)
+                 if result == "flag" else None)
+
     def mutate() -> None:
         state = store.State.load(rt.root)
         record = state.lifecycle.get(inputs.entry_id) or {}
@@ -419,6 +426,7 @@ def rescan(rt, inputs: Inputs, outcome: dict, threshold: int) -> None:
             health["scan_declines"] = 0
             health["scan_errors"] = 0
             health["scan_provider_errors"] = 0
+            health["scan_unchanged_flags"] = 0
             health["scan_refused"] = False
             again = " on a later try" if declined_before else ""
             passed = (f"Gemini reviewed `{inputs.linked_commit}`{again} and it passed (confidence {confidence}), so "
@@ -431,6 +439,14 @@ def rescan(rt, inputs: Inputs, outcome: dict, threshold: int) -> None:
                 # A pass at the pin settles an earlier "couldn't finish" or "no work" note: close it (decision 66).
                 # A note about a flag stays open; a flag holds rescans anyway.
                 rt.close_triage(inputs.entry_id, passed + " Nothing more is needed here.")
+        elif result == "flag" and unchanged and int(health.get("scan_unchanged_flags") or 0) < UNCHANGED_FLAG_TRIES:
+            # Every file the flag rests on has the same bytes as at the last passing scan (decision 74): the
+            # listing stays at its reviewed pin and the rescan is retried quietly, as after an error.
+            health = state.health_record(inputs.entry_id)
+            health["scan_unchanged_flags"] = int(health.get("scan_unchanged_flags") or 0) + 1
+            health["rescan_after"] = store.iso(store.utcnow() + DECLINE_RETRY)
+            rt.summary(f"Rescan of {inputs.entry_id} flagged only files unchanged since `{inputs.base_commit}` "
+                       f"passed ({', '.join(unchanged)}); trying again after {health['rescan_after']}.")
         elif result == "flag":
             apply_rescan_flag(rt, state, inputs, outcome, threshold)
         elif result == "declined":
