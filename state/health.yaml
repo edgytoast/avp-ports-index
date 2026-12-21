@@ -1,6 +1,6 @@
 117-vision:
   archived: false
-  commits_since_scan: 1
+  commits_since_scan: 0
   consecutive_failures: 0
   curator_own: false
   decay_reset_at: '2026-10-29T07:06:17Z'
@@ -17,18 +17,19 @@
     spdx: null
   outreach_issue_url: null
   outreach_opened_at: null
-  rescan_after: '2026-12-21T10:54:43Z'
+  rescan_after: null
   rescan_hold: false
   routes:
   - S1-11d
-  scan_confidence: 100
+  scan_confidence: 95
   scan_declines: 0
-  scan_errors: 2
+  scan_errors: 0
   scan_kind: automated
+  scan_provider_errors: 0
   scan_refused: false
-  scan_state: behind
-  scanned_at: '2026-10-30T08:19:26Z'
-  scanned_commit: ab3dad0f33c6175f391ed5ed27556a8706832b62
+  scan_state: current
+  scanned_at: '2026-12-21T11:07:03Z'
+  scanned_commit: bda9e46216c884e6f439eddd19d0ba9ccd0ccac8
   testflight: null
   warnings: []
 2ship2harkinian:

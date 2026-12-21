@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/edgytoast/avp-ports-index/main/schema/feed-v1.schema.json",
   "schema_version": "1.8.0",
   "identifier": "com.trevorbilt.avp-ports-index",
-  "generated_at": "2026-12-21T06:40:47Z",
+  "generated_at": "2026-12-21T11:07:04Z",
   "publisher": {
     "name": "trevorbilt",
     "curator": "Trevor \"Toast\"",
@@ -4907,8 +4907,8 @@
       },
       "repo_url": "https://github.com/zschwendi/117-vision",
       "source_ref": null,
-      "source_url": "https://github.com/zschwendi/117-vision/tree/ab3dad0f33c6175f391ed5ed27556a8706832b62",
-      "install_doc_url": "https://github.com/zschwendi/117-vision/blob/ab3dad0f33c6175f391ed5ed27556a8706832b62/AVP-INSTALL.md",
+      "source_url": "https://github.com/zschwendi/117-vision/tree/bda9e46216c884e6f439eddd19d0ba9ccd0ccac8",
+      "install_doc_url": "https://github.com/zschwendi/117-vision/blob/bda9e46216c884e6f439eddd19d0ba9ccd0ccac8/AVP-INSTALL.md",
       "install_guide": "AVP-INSTALL.md",
       "developer": {
         "name": "Zach Schwendiman",
@@ -4939,11 +4939,11 @@
         "status": "ok",
         "failing_since": null
       },
-      "scanned_commit": "ab3dad0f33c6175f391ed5ed27556a8706832b62",
-      "scanned_at": "2026-10-30T08:19:26Z",
+      "scanned_commit": "bda9e46216c884e6f439eddd19d0ba9ccd0ccac8",
+      "scanned_at": "2026-12-21T11:07:03Z",
       "scan_kind": "automated",
-      "commits_since_scan": 1,
-      "scan_state": "behind",
+      "commits_since_scan": 0,
+      "scan_state": "current",
       "archived": false,
       "last_commit_date": "2026-12-20T18:48:17Z",
       "license": {
