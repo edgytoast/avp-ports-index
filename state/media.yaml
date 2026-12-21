@@ -698,6 +698,37 @@ parasite-avp:
     width: 480
   skipped: []
   source: entry
+payday2-vr:
+  choice: null
+  collected_at: '2026-12-21T17:50:25Z'
+  commit: 6cd05c780d238b56c88090a7e0f8858e3836c5cf
+  icon:
+    kind: layered
+    layers:
+    - bytes: 68936
+      format: png
+      height: 1024
+      layer: back
+      sha256: f67a74b11e75d25f94fc9aee4b1f8bd538cdb25350ec0f1071fd3f49ff526425
+      url: https://raw.githubusercontent.com/icykona/Payday-2-Vision-Pro-Native/6cd05c780d238b56c88090a7e0f8858e3836c5cf/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png
+      width: 1024
+    - bytes: 56086
+      format: png
+      height: 1024
+      layer: middle
+      sha256: 951b72f568354458cb164afd3a0e0ef0fb5b9de0150cbf15a41227e3add3568c
+      url: https://raw.githubusercontent.com/icykona/Payday-2-Vision-Pro-Native/6cd05c780d238b56c88090a7e0f8858e3836c5cf/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/Middle.png
+      width: 1024
+    - bytes: 51087
+      format: png
+      height: 1024
+      layer: front
+      sha256: 0be480ed8289e23992b9335d49e8e566ad4c6a949553c8ba9efa98bd98d49620
+      url: https://raw.githubusercontent.com/icykona/Payday-2-Vision-Pro-Native/6cd05c780d238b56c88090a7e0f8858e3836c5cf/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png
+      width: 1024
+  screenshots: []
+  skipped: []
+  source: readme
 perfect-dark:
   choice: null
   collected_at: '2026-11-30T06:45:51Z'

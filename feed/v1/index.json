@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/edgytoast/avp-ports-index/main/schema/feed-v1.schema.json",
   "schema_version": "1.8.0",
   "identifier": "com.trevorbilt.avp-ports-index",
-  "generated_at": "2026-12-21T17:04:37Z",
+  "generated_at": "2026-12-21T17:50:25Z",
   "publisher": {
     "name": "trevorbilt",
     "curator": "Trevor \"Toast\"",
@@ -1137,6 +1137,145 @@
               "layer": "front",
               "sha256": "50591663bb6f817722ee5ce02b57e0f1c10b318ae3eb2d0e3baf247709584fd4",
               "url": "https://raw.githubusercontent.com/iChris4/MetroidPrimePortVR/c3632a9a364d5534921a1b3bca98ae91be66d44f/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png",
+              "width": 1024
+            }
+          ]
+        },
+        "screenshots": []
+      }
+    },
+    {
+      "id": "payday2-vr",
+      "name": "PAYDAY 2 VR on Apple Vision Pro",
+      "kind": "port",
+      "game": {
+        "title": "PAYDAY 2",
+        "original_platform": "pc",
+        "original_release_year": 2013
+      },
+      "repo_url": "https://github.com/icykona/Payday-2-Vision-Pro-Native",
+      "source_ref": null,
+      "source_url": "https://github.com/icykona/Payday-2-Vision-Pro-Native/tree/6cd05c780d238b56c88090a7e0f8858e3836c5cf",
+      "install_doc_url": "https://github.com/icykona/Payday-2-Vision-Pro-Native/blob/6cd05c780d238b56c88090a7e0f8858e3836c5cf/AVP-INSTALL.md",
+      "install_guide": "AVP-INSTALL.md",
+      "developer": {
+        "name": null,
+        "github": "icykona",
+        "url": null,
+        "github_verified": true
+      },
+      "credits": [
+        {
+          "name": "icykona",
+          "role": "The visionOS port",
+          "url": "https://github.com/icykona/Payday-2-Vision-Pro-Native"
+        },
+        {
+          "name": "gseddon",
+          "role": "Skyrim VR on Apple Vision Pro, the VXRuntime port it builds on",
+          "url": "https://github.com/gseddon/Skyrim-VR-Vision-Pro"
+        },
+        {
+          "name": "Ag3497120",
+          "role": "VeRantyx, the x86-64 to ARM64 recompiler and Windows layer",
+          "url": "https://github.com/Ag3497120/VeRantyx"
+        },
+        {
+          "name": "Supreeeme",
+          "role": "xrizer, OpenVR on OpenXR",
+          "url": "https://github.com/Supreeeme/xrizer"
+        },
+        {
+          "name": "shinyquagsire23",
+          "role": "Klepton, the source of its visionOS OpenXR provider",
+          "url": "https://github.com/shinyquagsire23/Klepton"
+        },
+        {
+          "name": "OVERKILL Software / Starbreeze",
+          "role": "Original game",
+          "url": null
+        }
+      ],
+      "upstream": [
+        "https://github.com/gseddon/Skyrim-VR-Vision-Pro",
+        "https://github.com/Ag3497120/VeRantyx"
+      ],
+      "self_reported_status": "working",
+      "status_notes": "The developer reports full VR play in Crime.Net Offline with an AI crew: menus, safehouse, heists, Sense controllers, saves and audio. Online multiplayer doesn't work. Needs a paid Apple Developer account. Not tested by the curator.",
+      "owner_verified": {
+        "verified": false,
+        "verified_on": null,
+        "verified_commit": null
+      },
+      "trust_tier": "working",
+      "curator_own": false,
+      "health": {
+        "status": "ok",
+        "failing_since": null
+      },
+      "scanned_commit": "6cd05c780d238b56c88090a7e0f8858e3836c5cf",
+      "scanned_at": "2026-12-21T17:50:20Z",
+      "scan_kind": "automated",
+      "commits_since_scan": 0,
+      "scan_state": "current",
+      "archived": false,
+      "last_commit_date": "2026-12-16T03:52:11Z",
+      "license": {
+        "kind": "open-source",
+        "spdx": "MIT"
+      },
+      "visionos_min": "26.0",
+      "input": [
+        "game-controller"
+      ],
+      "experiences": [
+        "6dof-immersive"
+      ],
+      "install": [
+        "build"
+      ],
+      "tags": [
+        "payday-2",
+        "vr",
+        "6dof",
+        "shooter",
+        "heist",
+        "steam",
+        "aot-recompilation"
+      ],
+      "description": "The Windows PC version of PAYDAY 2 VR on Apple Vision Pro itself, with no PC or streaming: your Mac recompiles your own Steam copy for Apple silicon once, and the headset runs solo heists with an AI crew on PS VR2 Sense controllers.",
+      "page_url": "https://github.com/edgytoast/avp-ports-index/blob/main/ports/payday2-vr.md",
+      "media": {
+        "commit": "6cd05c780d238b56c88090a7e0f8858e3836c5cf",
+        "source": "readme",
+        "icon": {
+          "kind": "layered",
+          "layers": [
+            {
+              "bytes": 68936,
+              "format": "png",
+              "height": 1024,
+              "layer": "back",
+              "sha256": "f67a74b11e75d25f94fc9aee4b1f8bd538cdb25350ec0f1071fd3f49ff526425",
+              "url": "https://raw.githubusercontent.com/icykona/Payday-2-Vision-Pro-Native/6cd05c780d238b56c88090a7e0f8858e3836c5cf/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png",
+              "width": 1024
+            },
+            {
+              "bytes": 56086,
+              "format": "png",
+              "height": 1024,
+              "layer": "middle",
+              "sha256": "951b72f568354458cb164afd3a0e0ef0fb5b9de0150cbf15a41227e3add3568c",
+              "url": "https://raw.githubusercontent.com/icykona/Payday-2-Vision-Pro-Native/6cd05c780d238b56c88090a7e0f8858e3836c5cf/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/Middle.png",
+              "width": 1024
+            },
+            {
+              "bytes": 51087,
+              "format": "png",
+              "height": 1024,
+              "layer": "front",
+              "sha256": "0be480ed8289e23992b9335d49e8e566ad4c6a949553c8ba9efa98bd98d49620",
+              "url": "https://raw.githubusercontent.com/icykona/Payday-2-Vision-Pro-Native/6cd05c780d238b56c88090a7e0f8858e3836c5cf/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png",
               "width": 1024
             }
           ]

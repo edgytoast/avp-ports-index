@@ -725,6 +725,38 @@ parasite-avp:
   scanned_commit: 5866a4f7a03caf7af0891ca14ecb6386d70a19d3
   testflight: null
   warnings: []
+payday2-vr:
+  archived: false
+  commits_since_scan: 0
+  consecutive_failures: 0
+  curator_own: false
+  decay_reset_at: '2026-12-21T17:50:21Z'
+  failing_since: null
+  failures: []
+  flagged_commit: null
+  flagged_files: []
+  github_verified: true
+  health: ok
+  last_checked: null
+  last_commit_date: '2026-12-16T03:52:11Z'
+  license:
+    kind: open-source
+    spdx: MIT
+  outreach_issue_url: null
+  outreach_opened_at: null
+  relist_pending: false
+  rescan_after: null
+  rescan_hold: false
+  routes: []
+  scan_confidence: 94
+  scan_declines: 0
+  scan_errors: 0
+  scan_kind: automated
+  scan_refused: false
+  scan_state: current
+  scanned_at: '2026-12-21T17:50:20Z'
+  scanned_commit: 6cd05c780d238b56c88090a7e0f8858e3836c5cf
+  warnings: []
 perfect-dark:
   archived: false
   commits_since_scan: 0
