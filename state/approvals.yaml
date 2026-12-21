@@ -26,6 +26,19 @@ avp-craft:
     path: work/natives/scripts/build-svc.sh
     sha256: 6fbe1c67e62b3e11ff010ef4d5d440254209a672752ff6d47573d96270f05ffe
   repo_id: 1416290859
+ets2-vr:
+  files:
+  - approved_at: '2026-12-21T17:59:12Z'
+    bytes: 69649
+    commit: 16538843c1ab4cd32fc02659f5067fa9a3ddf7cf
+    path: tools/__pycache__/skyrim_aot_pipeline.cpython-315.pyc
+    sha256: b4571a1160b7d754d6c15479a6428b11140549505312333100710d842d0614eb
+  - approved_at: '2026-12-21T17:59:13Z'
+    bytes: 14121
+    commit: 16538843c1ab4cd32fc02659f5067fa9a3ddf7cf
+    path: tools/skyrim_prepare.py
+    sha256: 48215dc7f4f13838859a061ccf04a295b43910a28acc452338af0011b1180087
+  repo_id: 1498681167
 half-life-vr:
   files:
   - approved_at: '2026-10-09T17:02:29Z'
@@ -90,6 +103,34 @@ macnativegames-totk:
     path: windows_games/ra2/scripts/ios/build_deps.sh
     sha256: b5fdb72f5695666e0171b07f3efc6db77beec56a7d748832caa921e35d53263f
   repo_id: 1423689866
+phasmophobia-vr:
+  files:
+  - approved_at: '2026-12-21T17:59:16Z'
+    bytes: 9982
+    commit: f1651224f9d66be1bd4d7e23bbf8a0b9fd5b5a50
+    path: tools/__pycache__/vxrt_env.cpython-315.pyc
+    sha256: 4312ab05aeab8906f07ac859b4dfc80e0430b7d089a50f6ebab332a15de9e4d6
+  - approved_at: '2026-12-21T17:59:16Z'
+    bytes: 69639
+    commit: f1651224f9d66be1bd4d7e23bbf8a0b9fd5b5a50
+    path: tools/__pycache__/skyrim_aot_pipeline.cpython-315.pyc
+    sha256: 16a1561bffe3e15c64139ef966b4bf5952b08a345335c476e83df2c5a99e08b3
+  - approved_at: '2026-12-21T17:59:16Z'
+    bytes: 14320
+    commit: f1651224f9d66be1bd4d7e23bbf8a0b9fd5b5a50
+    path: VXRuntime/tools/__pycache__/native_vr_run.cpython-315.pyc
+    sha256: 5328e5a0c9854690ecff7f3776d784dfb07c46aa66e0c484a02387b7bb69d40b
+  - approved_at: '2026-12-21T17:59:17Z'
+    bytes: 15871
+    commit: f1651224f9d66be1bd4d7e23bbf8a0b9fd5b5a50
+    path: VXRuntime/tools/__pycache__/vx_abi_scan.cpython-315.pyc
+    sha256: 571612fa3691a5850a23dec7c37c9303e9c9eec7496509eb3cf12fe024e383cb
+  - approved_at: '2026-12-21T17:59:17Z'
+    bytes: 14121
+    commit: f1651224f9d66be1bd4d7e23bbf8a0b9fd5b5a50
+    path: tools/skyrim_prepare.py
+    sha256: 48215dc7f4f13838859a061ccf04a295b43910a28acc452338af0011b1180087
+  repo_id: 1498682896
 portal-2-vr:
   files:
   - approved_at: '2026-11-15T17:29:48Z'

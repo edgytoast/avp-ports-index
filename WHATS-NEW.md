@@ -9,6 +9,8 @@ Want a heads-up instead of checking? Each week with news also goes out as a [rel
 
 ## December 2026
 
+- **Dec 21.** [Phasmophobia VR on Apple Vision Pro](ports/phasmophobia-vr.md) (*Phasmophobia*): now listed from [icykona/Phasmophobia-Vision-Pro-Native](https://github.com/icykona/Phasmophobia-Vision-Pro-Native).
+- **Dec 21.** [Euro Truck Simulator 2 VR on Apple Vision Pro](ports/ets2-vr.md) (*Euro Truck Simulator 2*): now listed from [icykona/European-Truck-Simulator-2-Vision-Pro-Native-](https://github.com/icykona/European-Truck-Simulator-2-Vision-Pro-Native-).
 - **Dec 21.** *PAYDAY 2* joined the index: [PAYDAY 2 VR on Apple Vision Pro](ports/payday2-vr.md) by @icykona.
 - **Dec 21.** *Daytona USA* joined the index: [Daytona Vision](ports/daytona-vision.md) by @djfumberger.
 - **Dec 21.** [AVPcraft](ports/avp-craft.md) (*Minecraft: Java Edition*) is back on the list.

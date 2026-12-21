@@ -100,11 +100,11 @@ embrace:
   submitted_by_id: 155030226
 ets2-vr:
   by: merge
-  changed_at: '2026-12-07T18:54:24Z'
+  changed_at: '2026-12-21T17:59:13Z'
   listed_at: '2026-12-07T18:54:24Z'
-  owner_approved: false
-  repo: https://github.com/KiiWiiMeow/EuroTruckSimulator2VR-VisionPro
-  repo_id: 1484993127
+  owner_approved: true
+  repo: https://github.com/icykona/European-Truck-Simulator-2-Vision-Pro-Native-
+  repo_id: 1498681167
   status: listed
   submitted_by: edgytoast
   submitted_by_id: 146565462
@@ -240,11 +240,11 @@ perfect-dark:
   submitted_by_id: 146565462
 phasmophobia-vr:
   by: merge
-  changed_at: '2026-12-07T20:01:02Z'
+  changed_at: '2026-12-21T17:59:17Z'
   listed_at: '2026-12-07T20:01:02Z'
-  owner_approved: false
-  repo: https://github.com/KiiWiiMeow/PhasmophobiaVR-VisionProNative
-  repo_id: 1485000636
+  owner_approved: true
+  repo: https://github.com/icykona/Phasmophobia-Vision-Pro-Native
+  repo_id: 1498682896
   status: listed
   submitted_by: edgytoast
   submitted_by_id: 146565462

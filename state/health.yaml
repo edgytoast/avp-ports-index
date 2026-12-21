@@ -343,7 +343,7 @@ ets2-vr:
   github_verified: true
   health: issues
   last_checked: '2026-12-21T06:36:25Z'
-  last_commit_date: '2026-12-05T18:33:42Z'
+  last_commit_date: '2026-12-16T04:07:25Z'
   license:
     kind: open-source
     spdx: MIT
@@ -353,14 +353,14 @@ ets2-vr:
   rescan_after: null
   rescan_hold: false
   routes: []
-  scan_confidence: 95
+  scan_confidence: null
   scan_declines: 0
   scan_errors: 0
-  scan_kind: automated
+  scan_kind: curator-reviewed
   scan_refused: false
   scan_state: current
-  scanned_at: '2026-12-07T18:54:23Z'
-  scanned_commit: b78dc8dc4d0e62b1f0f5cb37e2a644e84cfb8bf9
+  scanned_at: '2026-12-21T17:59:12Z'
+  scanned_commit: 16538843c1ab4cd32fc02659f5067fa9a3ddf7cf
   testflight: null
   warnings: []
 galaxyvision:
@@ -805,7 +805,7 @@ phasmophobia-vr:
   github_verified: true
   health: issues
   last_checked: '2026-12-21T06:36:25Z'
-  last_commit_date: '2026-12-05T18:57:48Z'
+  last_commit_date: '2026-12-16T04:07:39Z'
   license:
     kind: open-source
     spdx: MIT
@@ -815,14 +815,14 @@ phasmophobia-vr:
   rescan_after: null
   rescan_hold: false
   routes: []
-  scan_confidence: 95
+  scan_confidence: null
   scan_declines: 0
   scan_errors: 0
-  scan_kind: automated
+  scan_kind: curator-reviewed
   scan_refused: false
   scan_state: current
-  scanned_at: '2026-12-07T20:01:01Z'
-  scanned_commit: 3f796810bc653f334901d36e8226c6571ba05bdf
+  scanned_at: '2026-12-21T17:59:15Z'
+  scanned_commit: f1651224f9d66be1bd4d7e23bbf8a0b9fd5b5a50
   testflight: null
   warnings: []
 pokemon-gen1recomp:

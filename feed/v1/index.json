@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/edgytoast/avp-ports-index/main/schema/feed-v1.schema.json",
   "schema_version": "1.8.0",
   "identifier": "com.trevorbilt.avp-ports-index",
-  "generated_at": "2026-12-21T17:50:25Z",
+  "generated_at": "2026-12-21T17:59:20Z",
   "publisher": {
     "name": "trevorbilt",
     "curator": "Trevor \"Toast\"",
@@ -1137,6 +1137,146 @@
               "layer": "front",
               "sha256": "50591663bb6f817722ee5ce02b57e0f1c10b318ae3eb2d0e3baf247709584fd4",
               "url": "https://raw.githubusercontent.com/iChris4/MetroidPrimePortVR/c3632a9a364d5534921a1b3bca98ae91be66d44f/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png",
+              "width": 1024
+            }
+          ]
+        },
+        "screenshots": []
+      }
+    },
+    {
+      "id": "ets2-vr",
+      "name": "Euro Truck Simulator 2 VR on Apple Vision Pro",
+      "kind": "port",
+      "game": {
+        "title": "Euro Truck Simulator 2",
+        "original_platform": "pc",
+        "original_release_year": 2012
+      },
+      "repo_url": "https://github.com/icykona/European-Truck-Simulator-2-Vision-Pro-Native-",
+      "source_ref": null,
+      "source_url": "https://github.com/icykona/European-Truck-Simulator-2-Vision-Pro-Native-/tree/16538843c1ab4cd32fc02659f5067fa9a3ddf7cf",
+      "install_doc_url": "https://github.com/icykona/European-Truck-Simulator-2-Vision-Pro-Native-/blob/16538843c1ab4cd32fc02659f5067fa9a3ddf7cf/AVP-INSTALL.md",
+      "install_guide": "AVP-INSTALL.md",
+      "developer": {
+        "name": null,
+        "github": "icykona",
+        "url": null,
+        "github_verified": true
+      },
+      "credits": [
+        {
+          "name": "icykona",
+          "role": "The visionOS port",
+          "url": "https://github.com/icykona/European-Truck-Simulator-2-Vision-Pro-Native-"
+        },
+        {
+          "name": "gseddon",
+          "role": "Skyrim VR on Apple Vision Pro, the VXRuntime port it builds on",
+          "url": "https://github.com/gseddon/Skyrim-VR-Vision-Pro"
+        },
+        {
+          "name": "Ag3497120",
+          "role": "VeRantyx, the x86-64 to ARM64 recompiler and Windows layer",
+          "url": "https://github.com/Ag3497120/VeRantyx"
+        },
+        {
+          "name": "Supreeeme",
+          "role": "xrizer, OpenVR on OpenXR",
+          "url": "https://github.com/Supreeeme/xrizer"
+        },
+        {
+          "name": "shinyquagsire23",
+          "role": "Klepton, the source of its visionOS OpenXR provider",
+          "url": "https://github.com/shinyquagsire23/Klepton"
+        },
+        {
+          "name": "SCS Software",
+          "role": "Original game",
+          "url": null
+        }
+      ],
+      "upstream": [
+        "https://github.com/gseddon/Skyrim-VR-Vision-Pro",
+        "https://github.com/Ag3497120/VeRantyx"
+      ],
+      "self_reported_status": "working",
+      "status_notes": "The developer reports it plays well: career, in-cab driving, Route Advisor, saves, sound and Sense controllers, smooth on Ultra with cab mirrors off. Built for game v1.62.2.1. Needs a paid Apple Developer account. Not tested by the curator.",
+      "owner_verified": {
+        "verified": false,
+        "verified_on": null,
+        "verified_commit": null
+      },
+      "trust_tier": "working",
+      "curator_own": false,
+      "health": {
+        "status": "issues",
+        "failing_since": "2026-12-13T06:34:03Z"
+      },
+      "scanned_commit": "16538843c1ab4cd32fc02659f5067fa9a3ddf7cf",
+      "scanned_at": "2026-12-21T17:59:12Z",
+      "scan_kind": "curator-reviewed",
+      "commits_since_scan": 0,
+      "scan_state": "current",
+      "archived": false,
+      "last_commit_date": "2026-12-16T04:07:25Z",
+      "license": {
+        "kind": "open-source",
+        "spdx": "MIT"
+      },
+      "visionos_min": "26.0",
+      "input": [
+        "game-controller"
+      ],
+      "experiences": [
+        "6dof-immersive"
+      ],
+      "install": [
+        "build"
+      ],
+      "tags": [
+        "euro-truck-simulator-2",
+        "ets2",
+        "vr",
+        "6dof",
+        "driving",
+        "simulation",
+        "steam",
+        "aot-recompilation"
+      ],
+      "description": "The Windows PC version of Euro Truck Simulator 2 in full VR on Apple Vision Pro itself, with no PC or streaming: your Mac recompiles your own Steam copy for Apple silicon once, and the headset drives it with PS VR2 Sense controllers or a gamepad.",
+      "page_url": "https://github.com/edgytoast/avp-ports-index/blob/main/ports/ets2-vr.md",
+      "media": {
+        "commit": "16538843c1ab4cd32fc02659f5067fa9a3ddf7cf",
+        "source": "readme",
+        "icon": {
+          "kind": "layered",
+          "layers": [
+            {
+              "bytes": 109718,
+              "format": "png",
+              "height": 1024,
+              "layer": "back",
+              "sha256": "d2713e3517eac4d5c6128c702b8e8cb1c4420947ee45b481e65effb8580115f0",
+              "url": "https://raw.githubusercontent.com/icykona/European-Truck-Simulator-2-Vision-Pro-Native-/16538843c1ab4cd32fc02659f5067fa9a3ddf7cf/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png",
+              "width": 1024
+            },
+            {
+              "bytes": 365831,
+              "format": "png",
+              "height": 1024,
+              "layer": "middle",
+              "sha256": "99039788e007be6a3bd2ee84dec3a813d1c779326fa16b773123c811bab88137",
+              "url": "https://raw.githubusercontent.com/icykona/European-Truck-Simulator-2-Vision-Pro-Native-/16538843c1ab4cd32fc02659f5067fa9a3ddf7cf/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/Middle.png",
+              "width": 1024
+            },
+            {
+              "bytes": 653609,
+              "format": "png",
+              "height": 1024,
+              "layer": "front",
+              "sha256": "e07f9b7c457eeb2389fc75790b23f78497d5551401faa54ce5b6e381aedf9567",
+              "url": "https://raw.githubusercontent.com/icykona/European-Truck-Simulator-2-Vision-Pro-Native-/16538843c1ab4cd32fc02659f5067fa9a3ddf7cf/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png",
               "width": 1024
             }
           ]
@@ -2525,146 +2665,6 @@
             "width": 1600
           }
         ]
-      }
-    },
-    {
-      "id": "ets2-vr",
-      "name": "Euro Truck Simulator 2 VR on Apple Vision Pro",
-      "kind": "port",
-      "game": {
-        "title": "Euro Truck Simulator 2",
-        "original_platform": "pc",
-        "original_release_year": 2012
-      },
-      "repo_url": "https://github.com/KiiWiiMeow/EuroTruckSimulator2VR-VisionPro",
-      "source_ref": null,
-      "source_url": "https://github.com/KiiWiiMeow/EuroTruckSimulator2VR-VisionPro/tree/b78dc8dc4d0e62b1f0f5cb37e2a644e84cfb8bf9",
-      "install_doc_url": "https://github.com/KiiWiiMeow/EuroTruckSimulator2VR-VisionPro/blob/b78dc8dc4d0e62b1f0f5cb37e2a644e84cfb8bf9/AVP-INSTALL.md",
-      "install_guide": "AVP-INSTALL.md",
-      "developer": {
-        "name": null,
-        "github": "KiiWiiMeow",
-        "url": null,
-        "github_verified": true
-      },
-      "credits": [
-        {
-          "name": "KiiWiiMeow",
-          "role": "The visionOS port",
-          "url": "https://github.com/KiiWiiMeow/EuroTruckSimulator2VR-VisionPro"
-        },
-        {
-          "name": "gseddon",
-          "role": "Skyrim VR on Apple Vision Pro, the VXRuntime port it builds on",
-          "url": "https://github.com/gseddon/Skyrim-VR-Vision-Pro"
-        },
-        {
-          "name": "Ag3497120",
-          "role": "VeRantyx, the x86-64 to ARM64 recompiler and Windows layer",
-          "url": "https://github.com/Ag3497120/VeRantyx"
-        },
-        {
-          "name": "Supreeeme",
-          "role": "xrizer, OpenVR on OpenXR",
-          "url": "https://github.com/Supreeeme/xrizer"
-        },
-        {
-          "name": "shinyquagsire23",
-          "role": "Klepton, the source of its visionOS OpenXR provider",
-          "url": "https://github.com/shinyquagsire23/Klepton"
-        },
-        {
-          "name": "SCS Software",
-          "role": "Original game",
-          "url": null
-        }
-      ],
-      "upstream": [
-        "https://github.com/gseddon/Skyrim-VR-Vision-Pro",
-        "https://github.com/Ag3497120/VeRantyx"
-      ],
-      "self_reported_status": "working",
-      "status_notes": "The developer reports it plays well: career, in-cab driving, Route Advisor, saves, sound and Sense controllers, smooth on Ultra with cab mirrors off. Built for game v1.62.2.1. Needs a paid Apple Developer account. Not tested by the curator.",
-      "owner_verified": {
-        "verified": false,
-        "verified_on": null,
-        "verified_commit": null
-      },
-      "trust_tier": "working",
-      "curator_own": false,
-      "health": {
-        "status": "issues",
-        "failing_since": "2026-12-13T06:34:03Z"
-      },
-      "scanned_commit": "b78dc8dc4d0e62b1f0f5cb37e2a644e84cfb8bf9",
-      "scanned_at": "2026-12-07T18:54:23Z",
-      "scan_kind": "automated",
-      "commits_since_scan": 0,
-      "scan_state": "current",
-      "archived": false,
-      "last_commit_date": "2026-12-05T18:33:42Z",
-      "license": {
-        "kind": "open-source",
-        "spdx": "MIT"
-      },
-      "visionos_min": "26.0",
-      "input": [
-        "game-controller"
-      ],
-      "experiences": [
-        "6dof-immersive"
-      ],
-      "install": [
-        "build"
-      ],
-      "tags": [
-        "euro-truck-simulator-2",
-        "ets2",
-        "vr",
-        "6dof",
-        "driving",
-        "simulation",
-        "steam",
-        "aot-recompilation"
-      ],
-      "description": "The Windows PC version of Euro Truck Simulator 2 in full VR on Apple Vision Pro itself, with no PC or streaming: your Mac recompiles your own Steam copy for Apple silicon once, and the headset drives it with PS VR2 Sense controllers or a gamepad.",
-      "page_url": "https://github.com/edgytoast/avp-ports-index/blob/main/ports/ets2-vr.md",
-      "media": {
-        "commit": "b78dc8dc4d0e62b1f0f5cb37e2a644e84cfb8bf9",
-        "source": "readme",
-        "icon": {
-          "kind": "layered",
-          "layers": [
-            {
-              "bytes": 109718,
-              "format": "png",
-              "height": 1024,
-              "layer": "back",
-              "sha256": "d2713e3517eac4d5c6128c702b8e8cb1c4420947ee45b481e65effb8580115f0",
-              "url": "https://raw.githubusercontent.com/KiiWiiMeow/EuroTruckSimulator2VR-VisionPro/b78dc8dc4d0e62b1f0f5cb37e2a644e84cfb8bf9/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png",
-              "width": 1024
-            },
-            {
-              "bytes": 365831,
-              "format": "png",
-              "height": 1024,
-              "layer": "middle",
-              "sha256": "99039788e007be6a3bd2ee84dec3a813d1c779326fa16b773123c811bab88137",
-              "url": "https://raw.githubusercontent.com/KiiWiiMeow/EuroTruckSimulator2VR-VisionPro/b78dc8dc4d0e62b1f0f5cb37e2a644e84cfb8bf9/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/Middle.png",
-              "width": 1024
-            },
-            {
-              "bytes": 653609,
-              "format": "png",
-              "height": 1024,
-              "layer": "front",
-              "sha256": "e07f9b7c457eeb2389fc75790b23f78497d5551401faa54ce5b6e381aedf9567",
-              "url": "https://raw.githubusercontent.com/KiiWiiMeow/EuroTruckSimulator2VR-VisionPro/b78dc8dc4d0e62b1f0f5cb37e2a644e84cfb8bf9/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png",
-              "width": 1024
-            }
-          ]
-        },
-        "screenshots": []
       }
     },
     {
@@ -5284,6 +5284,146 @@
       }
     },
     {
+      "id": "phasmophobia-vr",
+      "name": "Phasmophobia VR on Apple Vision Pro",
+      "kind": "port",
+      "game": {
+        "title": "Phasmophobia",
+        "original_platform": "pc",
+        "original_release_year": 2020
+      },
+      "repo_url": "https://github.com/icykona/Phasmophobia-Vision-Pro-Native",
+      "source_ref": null,
+      "source_url": "https://github.com/icykona/Phasmophobia-Vision-Pro-Native/tree/f1651224f9d66be1bd4d7e23bbf8a0b9fd5b5a50",
+      "install_doc_url": "https://github.com/icykona/Phasmophobia-Vision-Pro-Native/blob/f1651224f9d66be1bd4d7e23bbf8a0b9fd5b5a50/AVP-INSTALL.md",
+      "install_guide": "AVP-INSTALL.md",
+      "developer": {
+        "name": null,
+        "github": "icykona",
+        "url": null,
+        "github_verified": true
+      },
+      "credits": [
+        {
+          "name": "icykona",
+          "role": "The visionOS port",
+          "url": "https://github.com/icykona/Phasmophobia-Vision-Pro-Native"
+        },
+        {
+          "name": "gseddon",
+          "role": "Skyrim VR on Apple Vision Pro, the VXRuntime port it builds on",
+          "url": "https://github.com/gseddon/Skyrim-VR-Vision-Pro"
+        },
+        {
+          "name": "Ag3497120",
+          "role": "VeRantyx, the x86-64 to ARM64 recompiler and Windows layer",
+          "url": "https://github.com/Ag3497120/VeRantyx"
+        },
+        {
+          "name": "Supreeeme",
+          "role": "xrizer, OpenVR on OpenXR",
+          "url": "https://github.com/Supreeeme/xrizer"
+        },
+        {
+          "name": "shinyquagsire23",
+          "role": "Klepton, the source of its visionOS OpenXR provider",
+          "url": "https://github.com/shinyquagsire23/Klepton"
+        },
+        {
+          "name": "Kinetic Games",
+          "role": "Original game",
+          "url": null
+        }
+      ],
+      "upstream": [
+        "https://github.com/gseddon/Skyrim-VR-Vision-Pro",
+        "https://github.com/Ag3497120/VeRantyx"
+      ],
+      "self_reported_status": "partially-working",
+      "status_notes": "Experimental, per the developer: lobby, truck, ghost hunts, sound, saves and Sense controllers run on the headset. Singleplayer is tested far more than online, and new areas can pause once for shaders. Needs a paid Apple Developer account. Not tested by the curator.",
+      "owner_verified": {
+        "verified": false,
+        "verified_on": null,
+        "verified_commit": null
+      },
+      "trust_tier": "partially-working",
+      "curator_own": false,
+      "health": {
+        "status": "issues",
+        "failing_since": "2026-12-13T06:34:03Z"
+      },
+      "scanned_commit": "f1651224f9d66be1bd4d7e23bbf8a0b9fd5b5a50",
+      "scanned_at": "2026-12-21T17:59:15Z",
+      "scan_kind": "curator-reviewed",
+      "commits_since_scan": 0,
+      "scan_state": "current",
+      "archived": false,
+      "last_commit_date": "2026-12-16T04:07:39Z",
+      "license": {
+        "kind": "open-source",
+        "spdx": "MIT"
+      },
+      "visionos_min": "26.0",
+      "input": [
+        "game-controller"
+      ],
+      "experiences": [
+        "6dof-immersive"
+      ],
+      "install": [
+        "build"
+      ],
+      "tags": [
+        "phasmophobia",
+        "vr",
+        "6dof",
+        "horror",
+        "co-op",
+        "steam",
+        "unity",
+        "aot-recompilation"
+      ],
+      "description": "The Windows PC version of Phasmophobia in full VR on Apple Vision Pro itself, with no PC or streaming: your Mac recompiles your own Steam copy for Apple silicon once, and the headset runs the ghost hunt with PS VR2 Sense controllers.",
+      "page_url": "https://github.com/edgytoast/avp-ports-index/blob/main/ports/phasmophobia-vr.md",
+      "media": {
+        "commit": "f1651224f9d66be1bd4d7e23bbf8a0b9fd5b5a50",
+        "source": "readme",
+        "icon": {
+          "kind": "layered",
+          "layers": [
+            {
+              "bytes": 6488,
+              "format": "png",
+              "height": 1024,
+              "layer": "back",
+              "sha256": "a92c05a208bf9b7a3fc8056e0adb7f878f7b0463c266c6fa8095dbaf788033c0",
+              "url": "https://raw.githubusercontent.com/icykona/Phasmophobia-Vision-Pro-Native/f1651224f9d66be1bd4d7e23bbf8a0b9fd5b5a50/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png",
+              "width": 1024
+            },
+            {
+              "bytes": 45251,
+              "format": "png",
+              "height": 1024,
+              "layer": "middle",
+              "sha256": "cedf17fd0872211811ffb8c3875bf03cbdf546dc25eebfa3a9e074f5ab455d4f",
+              "url": "https://raw.githubusercontent.com/icykona/Phasmophobia-Vision-Pro-Native/f1651224f9d66be1bd4d7e23bbf8a0b9fd5b5a50/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/Middle.png",
+              "width": 1024
+            },
+            {
+              "bytes": 45062,
+              "format": "png",
+              "height": 1024,
+              "layer": "front",
+              "sha256": "9c16984f53c5f128fa78991df763e0f33ff2cdd07f48dc5caf6210e2e42510e6",
+              "url": "https://raw.githubusercontent.com/icykona/Phasmophobia-Vision-Pro-Native/f1651224f9d66be1bd4d7e23bbf8a0b9fd5b5a50/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png",
+              "width": 1024
+            }
+          ]
+        },
+        "screenshots": []
+      }
+    },
+    {
       "id": "vxpro",
       "name": "VXpro",
       "kind": "port",
@@ -5393,146 +5533,6 @@
               "layer": "front",
               "sha256": "67b6d661e1551fa99004124066a3d57abb06363bd07e9f1999d310f7e64e654f",
               "url": "https://raw.githubusercontent.com/Ag3497120/VXpro/02febbe1ccf5c553182ef5a9f72b16740c596fa2/app/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/front.png",
-              "width": 1024
-            }
-          ]
-        },
-        "screenshots": []
-      }
-    },
-    {
-      "id": "phasmophobia-vr",
-      "name": "Phasmophobia VR on Apple Vision Pro",
-      "kind": "port",
-      "game": {
-        "title": "Phasmophobia",
-        "original_platform": "pc",
-        "original_release_year": 2020
-      },
-      "repo_url": "https://github.com/KiiWiiMeow/PhasmophobiaVR-VisionProNative",
-      "source_ref": null,
-      "source_url": "https://github.com/KiiWiiMeow/PhasmophobiaVR-VisionProNative/tree/3f796810bc653f334901d36e8226c6571ba05bdf",
-      "install_doc_url": "https://github.com/KiiWiiMeow/PhasmophobiaVR-VisionProNative/blob/3f796810bc653f334901d36e8226c6571ba05bdf/AVP-INSTALL.md",
-      "install_guide": "AVP-INSTALL.md",
-      "developer": {
-        "name": null,
-        "github": "KiiWiiMeow",
-        "url": null,
-        "github_verified": true
-      },
-      "credits": [
-        {
-          "name": "KiiWiiMeow",
-          "role": "The visionOS port",
-          "url": "https://github.com/KiiWiiMeow/PhasmophobiaVR-VisionProNative"
-        },
-        {
-          "name": "gseddon",
-          "role": "Skyrim VR on Apple Vision Pro, the VXRuntime port it builds on",
-          "url": "https://github.com/gseddon/Skyrim-VR-Vision-Pro"
-        },
-        {
-          "name": "Ag3497120",
-          "role": "VeRantyx, the x86-64 to ARM64 recompiler and Windows layer",
-          "url": "https://github.com/Ag3497120/VeRantyx"
-        },
-        {
-          "name": "Supreeeme",
-          "role": "xrizer, OpenVR on OpenXR",
-          "url": "https://github.com/Supreeeme/xrizer"
-        },
-        {
-          "name": "shinyquagsire23",
-          "role": "Klepton, the source of its visionOS OpenXR provider",
-          "url": "https://github.com/shinyquagsire23/Klepton"
-        },
-        {
-          "name": "Kinetic Games",
-          "role": "Original game",
-          "url": null
-        }
-      ],
-      "upstream": [
-        "https://github.com/gseddon/Skyrim-VR-Vision-Pro",
-        "https://github.com/Ag3497120/VeRantyx"
-      ],
-      "self_reported_status": "partially-working",
-      "status_notes": "Experimental, per the developer: lobby, truck, ghost hunts, sound, saves and Sense controllers run on the headset. Singleplayer is tested far more than online, and new areas can pause once for shaders. Needs a paid Apple Developer account. Not tested by the curator.",
-      "owner_verified": {
-        "verified": false,
-        "verified_on": null,
-        "verified_commit": null
-      },
-      "trust_tier": "partially-working",
-      "curator_own": false,
-      "health": {
-        "status": "issues",
-        "failing_since": "2026-12-13T06:34:03Z"
-      },
-      "scanned_commit": "3f796810bc653f334901d36e8226c6571ba05bdf",
-      "scanned_at": "2026-12-07T20:01:01Z",
-      "scan_kind": "automated",
-      "commits_since_scan": 0,
-      "scan_state": "current",
-      "archived": false,
-      "last_commit_date": "2026-12-05T18:57:48Z",
-      "license": {
-        "kind": "open-source",
-        "spdx": "MIT"
-      },
-      "visionos_min": "26.0",
-      "input": [
-        "game-controller"
-      ],
-      "experiences": [
-        "6dof-immersive"
-      ],
-      "install": [
-        "build"
-      ],
-      "tags": [
-        "phasmophobia",
-        "vr",
-        "6dof",
-        "horror",
-        "co-op",
-        "steam",
-        "unity",
-        "aot-recompilation"
-      ],
-      "description": "The Windows PC version of Phasmophobia in full VR on Apple Vision Pro itself, with no PC or streaming: your Mac recompiles your own Steam copy for Apple silicon once, and the headset runs the ghost hunt with PS VR2 Sense controllers.",
-      "page_url": "https://github.com/edgytoast/avp-ports-index/blob/main/ports/phasmophobia-vr.md",
-      "media": {
-        "commit": "3f796810bc653f334901d36e8226c6571ba05bdf",
-        "source": "readme",
-        "icon": {
-          "kind": "layered",
-          "layers": [
-            {
-              "bytes": 6488,
-              "format": "png",
-              "height": 1024,
-              "layer": "back",
-              "sha256": "a92c05a208bf9b7a3fc8056e0adb7f878f7b0463c266c6fa8095dbaf788033c0",
-              "url": "https://raw.githubusercontent.com/KiiWiiMeow/PhasmophobiaVR-VisionProNative/3f796810bc653f334901d36e8226c6571ba05bdf/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png",
-              "width": 1024
-            },
-            {
-              "bytes": 45251,
-              "format": "png",
-              "height": 1024,
-              "layer": "middle",
-              "sha256": "cedf17fd0872211811ffb8c3875bf03cbdf546dc25eebfa3a9e074f5ab455d4f",
-              "url": "https://raw.githubusercontent.com/KiiWiiMeow/PhasmophobiaVR-VisionProNative/3f796810bc653f334901d36e8226c6571ba05bdf/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/Middle.png",
-              "width": 1024
-            },
-            {
-              "bytes": 45062,
-              "format": "png",
-              "height": 1024,
-              "layer": "front",
-              "sha256": "9c16984f53c5f128fa78991df763e0f33ff2cdd07f48dc5caf6210e2e42510e6",
-              "url": "https://raw.githubusercontent.com/KiiWiiMeow/PhasmophobiaVR-VisionProNative/3f796810bc653f334901d36e8226c6571ba05bdf/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png",
               "width": 1024
             }
           ]

@@ -381,8 +381,8 @@ embrace:
   source: entry
 ets2-vr:
   choice: null
-  collected_at: '2026-12-07T18:54:27Z'
-  commit: b78dc8dc4d0e62b1f0f5cb37e2a644e84cfb8bf9
+  collected_at: '2026-12-21T17:59:19Z'
+  commit: 16538843c1ab4cd32fc02659f5067fa9a3ddf7cf
   icon:
     kind: layered
     layers:
@@ -391,21 +391,21 @@ ets2-vr:
       height: 1024
       layer: back
       sha256: d2713e3517eac4d5c6128c702b8e8cb1c4420947ee45b481e65effb8580115f0
-      url: https://raw.githubusercontent.com/KiiWiiMeow/EuroTruckSimulator2VR-VisionPro/b78dc8dc4d0e62b1f0f5cb37e2a644e84cfb8bf9/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png
+      url: https://raw.githubusercontent.com/icykona/European-Truck-Simulator-2-Vision-Pro-Native-/16538843c1ab4cd32fc02659f5067fa9a3ddf7cf/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png
       width: 1024
     - bytes: 365831
       format: png
       height: 1024
       layer: middle
       sha256: 99039788e007be6a3bd2ee84dec3a813d1c779326fa16b773123c811bab88137
-      url: https://raw.githubusercontent.com/KiiWiiMeow/EuroTruckSimulator2VR-VisionPro/b78dc8dc4d0e62b1f0f5cb37e2a644e84cfb8bf9/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/Middle.png
+      url: https://raw.githubusercontent.com/icykona/European-Truck-Simulator-2-Vision-Pro-Native-/16538843c1ab4cd32fc02659f5067fa9a3ddf7cf/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/Middle.png
       width: 1024
     - bytes: 653609
       format: png
       height: 1024
       layer: front
       sha256: e07f9b7c457eeb2389fc75790b23f78497d5551401faa54ce5b6e381aedf9567
-      url: https://raw.githubusercontent.com/KiiWiiMeow/EuroTruckSimulator2VR-VisionPro/b78dc8dc4d0e62b1f0f5cb37e2a644e84cfb8bf9/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png
+      url: https://raw.githubusercontent.com/icykona/European-Truck-Simulator-2-Vision-Pro-Native-/16538843c1ab4cd32fc02659f5067fa9a3ddf7cf/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png
       width: 1024
   screenshots: []
   skipped: []
@@ -762,8 +762,8 @@ perfect-dark:
   source: readme
 phasmophobia-vr:
   choice: null
-  collected_at: '2026-12-07T20:01:06Z'
-  commit: 3f796810bc653f334901d36e8226c6571ba05bdf
+  collected_at: '2026-12-21T17:59:19Z'
+  commit: f1651224f9d66be1bd4d7e23bbf8a0b9fd5b5a50
   icon:
     kind: layered
     layers:
@@ -772,21 +772,21 @@ phasmophobia-vr:
       height: 1024
       layer: back
       sha256: a92c05a208bf9b7a3fc8056e0adb7f878f7b0463c266c6fa8095dbaf788033c0
-      url: https://raw.githubusercontent.com/KiiWiiMeow/PhasmophobiaVR-VisionProNative/3f796810bc653f334901d36e8226c6571ba05bdf/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png
+      url: https://raw.githubusercontent.com/icykona/Phasmophobia-Vision-Pro-Native/f1651224f9d66be1bd4d7e23bbf8a0b9fd5b5a50/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png
       width: 1024
     - bytes: 45251
       format: png
       height: 1024
       layer: middle
       sha256: cedf17fd0872211811ffb8c3875bf03cbdf546dc25eebfa3a9e074f5ab455d4f
-      url: https://raw.githubusercontent.com/KiiWiiMeow/PhasmophobiaVR-VisionProNative/3f796810bc653f334901d36e8226c6571ba05bdf/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/Middle.png
+      url: https://raw.githubusercontent.com/icykona/Phasmophobia-Vision-Pro-Native/f1651224f9d66be1bd4d7e23bbf8a0b9fd5b5a50/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/Middle.png
       width: 1024
     - bytes: 45062
       format: png
       height: 1024
       layer: front
       sha256: 9c16984f53c5f128fa78991df763e0f33ff2cdd07f48dc5caf6210e2e42510e6
-      url: https://raw.githubusercontent.com/KiiWiiMeow/PhasmophobiaVR-VisionProNative/3f796810bc653f334901d36e8226c6571ba05bdf/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png
+      url: https://raw.githubusercontent.com/icykona/Phasmophobia-Vision-Pro-Native/f1651224f9d66be1bd4d7e23bbf8a0b9fd5b5a50/VXRuntime/xros/app/Icon/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png
       width: 1024
   screenshots: []
   skipped: []

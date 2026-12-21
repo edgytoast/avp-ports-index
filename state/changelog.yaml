@@ -468,6 +468,28 @@ events:
   kind: port
   logged: '2026-12-21T17:50:25Z'
   name: PAYDAY 2 VR on Apple Vision Pro
+- at: '2026-12-21T17:59:20Z'
+  changes:
+  - field: repo
+    from: https://github.com/KiiWiiMeow/EuroTruckSimulator2VR-VisionPro
+    to: https://github.com/icykona/European-Truck-Simulator-2-Vision-Pro-Native-
+  event: updated
+  game: Euro Truck Simulator 2
+  id: ets2-vr
+  kind: port
+  logged: '2026-12-21T17:59:20Z'
+  name: Euro Truck Simulator 2 VR on Apple Vision Pro
+- at: '2026-12-21T17:59:20Z'
+  changes:
+  - field: repo
+    from: https://github.com/KiiWiiMeow/PhasmophobiaVR-VisionProNative
+    to: https://github.com/icykona/Phasmophobia-Vision-Pro-Native
+  event: updated
+  game: Phasmophobia
+  id: phasmophobia-vr
+  kind: port
+  logged: '2026-12-21T17:59:20Z'
+  name: Phasmophobia VR on Apple Vision Pro
 schema_version: 1
 seen:
   listed:
@@ -572,12 +594,12 @@ seen:
       testflight: false
       verified: false
     ets2-vr:
-      developer: '@KiiWiiMeow'
+      developer: '@icykona'
       game: Euro Truck Simulator 2
       kind: port
       name: Euro Truck Simulator 2 VR on Apple Vision Pro
       prebuilt: false
-      repo: https://github.com/KiiWiiMeow/EuroTruckSimulator2VR-VisionPro
+      repo: https://github.com/icykona/European-Truck-Simulator-2-Vision-Pro-Native-
       status: working
       testflight: false
       verified: false
@@ -712,12 +734,12 @@ seen:
       testflight: false
       verified: false
     phasmophobia-vr:
-      developer: '@KiiWiiMeow'
+      developer: '@icykona'
       game: Phasmophobia
       kind: port
       name: Phasmophobia VR on Apple Vision Pro
       prebuilt: false
-      repo: https://github.com/KiiWiiMeow/PhasmophobiaVR-VisionProNative
+      repo: https://github.com/icykona/Phasmophobia-Vision-Pro-Native
       status: partially-working
       testflight: false
       verified: false
