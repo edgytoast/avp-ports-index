@@ -445,6 +445,13 @@ events:
   kind: port
   logged: '2026-12-21T11:12:42Z'
   name: AVPcraft
+- at: '2026-12-21T16:36:39Z'
+  event: back
+  game: 'Minecraft: Java Edition'
+  id: avp-craft
+  kind: port
+  logged: '2026-12-21T16:36:39Z'
+  name: AVPcraft
 schema_version: 1
 seen:
   listed:
@@ -496,6 +503,16 @@ seen:
       prebuilt: true
       repo: https://github.com/edgytoast/apotris-ios
       status: working
+      testflight: false
+      verified: false
+    avp-craft:
+      developer: Zach Schwendiman
+      game: 'Minecraft: Java Edition'
+      kind: port
+      name: AVPcraft
+      prebuilt: false
+      repo: https://github.com/zschwendi/avp-craft
+      status: partially-working
       testflight: false
       verified: false
     ctrpad:
@@ -868,8 +885,7 @@ seen:
       status: working
       testflight: false
       verified: false
-  removed:
-  - avp-craft
+  removed: []
   unavailable:
     santosvision:
       game: Grand Theft Auto V

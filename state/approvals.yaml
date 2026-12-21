@@ -1,3 +1,31 @@
+avp-craft:
+  files:
+  - approved_at: '2026-12-21T16:36:38Z'
+    bytes: 131664
+    commit: 5614e170a575df330a3975a42b97417e918a4598
+    path: vendor/out/xros/libEGL.framework/libEGL
+    sha256: 2c0b97395e75c38a4e0c491f45fb61d265fcdbe7241e8655f835a18e41fb6bd1
+  - approved_at: '2026-12-21T16:36:38Z'
+    bytes: 12440208
+    commit: 5614e170a575df330a3975a42b97417e918a4598
+    path: vendor/out/xros/libGLESv2.framework/libGLESv2
+    sha256: 4dad972e8ec6e034b2af8b9446abc0c73a3e1f6392faf3be77989439a1c6d483
+  - approved_at: '2026-12-21T16:36:38Z'
+    bytes: 115232
+    commit: 5614e170a575df330a3975a42b97417e918a4598
+    path: vendor/out/xrsim/libEGL.framework/libEGL
+    sha256: 4f0d9a68d33b0d93007db145821e91a5fe0beefbcb5d57f1929155b5da09fdb0
+  - approved_at: '2026-12-21T16:36:39Z'
+    bytes: 12594496
+    commit: 5614e170a575df330a3975a42b97417e918a4598
+    path: vendor/out/xrsim/libGLESv2.framework/libGLESv2
+    sha256: ca755f46b36d226325d0c9f602335dc3bab9aaadfbd35ec42287044638f5748f
+  - approved_at: '2026-12-21T16:36:39Z'
+    bytes: 2983
+    commit: 5614e170a575df330a3975a42b97417e918a4598
+    path: work/natives/scripts/build-svc.sh
+    sha256: 6fbe1c67e62b3e11ff010ef4d5d440254209a672752ff6d47573d96270f05ffe
+  repo_id: 1416290859
 half-life-vr:
   files:
   - approved_at: '2026-10-09T17:02:29Z'

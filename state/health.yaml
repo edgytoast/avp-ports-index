@@ -167,19 +167,14 @@ apotris:
   warnings: []
 avp-craft:
   archived: false
-  commits_since_scan: 1
+  commits_since_scan: 0
   consecutive_failures: 0
   curator_own: false
-  decay_reset_at: '2026-10-29T05:20:24Z'
+  decay_reset_at: '2026-12-21T16:36:33Z'
   failing_since: null
   failures: []
-  flagged_commit: 5614e170a575df330a3975a42b97417e918a4598
-  flagged_files:
-  - vendor/out/xros/libEGL.framework/libEGL
-  - vendor/out/xros/libGLESv2.framework/libGLESv2
-  - vendor/out/xrsim/libEGL.framework/libEGL
-  - vendor/out/xrsim/libGLESv2.framework/libGLESv2
-  - work/natives/scripts/build-svc.sh
+  flagged_commit: null
+  flagged_files: []
   github_verified: true
   health: ok
   last_checked: '2026-12-21T06:36:25Z'
@@ -189,17 +184,18 @@ avp-craft:
     spdx: null
   outreach_issue_url: null
   outreach_opened_at: null
-  rescan_after: '2026-12-21T11:01:25Z'
-  rescan_hold: true
+  relist_pending: false
+  rescan_after: null
+  rescan_hold: false
   routes: []
-  scan_confidence: 95
+  scan_confidence: null
   scan_declines: 0
   scan_errors: 0
-  scan_kind: automated
+  scan_kind: curator-reviewed
   scan_refused: false
-  scan_state: behind
-  scanned_at: '2026-11-02T07:02:36Z'
-  scanned_commit: f2e37d355aa472b360bf88f355c8214f40ab5434
+  scan_state: current
+  scanned_at: '2026-12-21T16:36:37Z'
+  scanned_commit: 5614e170a575df330a3975a42b97417e918a4598
   testflight: null
   warnings: []
 ctrpad:
