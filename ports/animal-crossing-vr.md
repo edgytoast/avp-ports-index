@@ -16,7 +16,7 @@ Then follow the [install guide](https://github.com/edgytoast/animalcrossing-visi
 | Trust | Working · Curator's own port |
 | Status | Working: Plays in Full and Progressive immersion with PS VR2 Sense controllers, bare hands or a gamepad, and in a 3D window with a gamepad. Played on Apple Vision Pro in the Window view; Full and Progressive tested in the visionOS Simulator. |
 | Plays as | 3D shared space, 6DoF immersive, 6DoF progressive |
-| Health | OK |
+| Health | ⚠ May have issues (since 2026-12-21) |
 | Scan | Scanned 2026-12-08 · 0 commits since |
 | Source (scanned) | [edgytoast/animalcrossing-visionos at d174a41d2de1](https://github.com/edgytoast/animalcrossing-visionos/tree/d174a41d2de16048c1741646416cdd86bb910751) |
 | Install guide | [AVP-INSTALL.md at d174a41d2de1](https://github.com/edgytoast/animalcrossing-visionos/blob/d174a41d2de16048c1741646416cdd86bb910751/AVP-INSTALL.md) |

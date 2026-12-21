@@ -17,12 +17,12 @@ Then follow the [install guide](https://github.com/zschwendi/avp-craft/blob/f2e3
 | Status | Partially working: Windowed play needs further testing; immersive mode has remaining bugs. The complete build has not yet been repeated from a clean public checkout. See the install guide for known limits. |
 | Plays as | 2D, 6DoF immersive |
 | Health | OK |
-| Scan | Scanned 2026-11-02 · 0 commits since |
+| Scan | Scanned 2026-11-02 · 1 commit since |
 | Source (scanned) | [zschwendi/avp-craft at f2e37d355aa4](https://github.com/zschwendi/avp-craft/tree/f2e37d355aa472b360bf88f355c8214f40ab5434) |
 | Install guide | [AVP-INSTALL.md at f2e37d355aa4](https://github.com/zschwendi/avp-craft/blob/f2e37d355aa472b360bf88f355c8214f40ab5434/AVP-INSTALL.md) |
 | Repo | [zschwendi/avp-craft](https://github.com/zschwendi/avp-craft) |
-| License | MIT |
-| Last commit | 2026-11-01 |
+| License | Custom license |
+| Last commit | 2026-12-20 |
 | visionOS | 26.0 or later |
 | Input | game controller |
 

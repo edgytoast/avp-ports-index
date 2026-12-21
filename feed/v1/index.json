@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/edgytoast/avp-ports-index/main/schema/feed-v1.schema.json",
   "schema_version": "1.8.0",
   "identifier": "com.trevorbilt.avp-ports-index",
-  "generated_at": "2026-12-20T06:30:28Z",
+  "generated_at": "2026-12-21T06:40:47Z",
   "publisher": {
     "name": "trevorbilt",
     "curator": "Trevor \"Toast\"",
@@ -963,10 +963,10 @@
       "scanned_commit": "ed36506ed2f181c086b39a1126834f3857b48f60",
       "scanned_at": "2026-12-16T06:58:32Z",
       "scan_kind": "automated",
-      "commits_since_scan": 4,
+      "commits_since_scan": 12,
       "scan_state": "behind",
       "archived": false,
-      "last_commit_date": "2026-12-19T18:01:45Z",
+      "last_commit_date": "2026-12-21T06:35:24Z",
       "license": {
         "kind": "open-source",
         "spdx": "CC0-1.0"
@@ -1835,8 +1835,8 @@
       "trust_tier": "working",
       "curator_own": true,
       "health": {
-        "status": "ok",
-        "failing_since": null
+        "status": "issues",
+        "failing_since": "2026-12-21T06:36:25Z"
       },
       "scanned_commit": "d174a41d2de16048c1741646416cdd86bb910751",
       "scanned_at": "2026-12-08T09:21:33Z",
@@ -4757,10 +4757,10 @@
       "scanned_commit": "31aa41b4101a413f69113985120ba095e1c9586f",
       "scanned_at": "2026-11-16T21:12:19Z",
       "scan_kind": "curator-reviewed",
-      "commits_since_scan": 918,
+      "commits_since_scan": 925,
       "scan_state": "behind",
       "archived": false,
-      "last_commit_date": "2026-12-19T12:21:21Z",
+      "last_commit_date": "2026-12-20T20:51:37Z",
       "license": {
         "kind": "open-source",
         "spdx": "MIT"
@@ -4786,6 +4786,241 @@
       "description": "Tears of the Kingdom in a window on Apple Vision Pro, with the game's own ARM64 code running directly on Apple silicon and its graphics rebuilt on Metal. Not an emulator. Needs your own game files and keys.",
       "page_url": "https://github.com/edgytoast/avp-ports-index/blob/main/ports/macnativegames-totk.md",
       "media": null
+    },
+    {
+      "id": "avp-craft",
+      "name": "AVPcraft",
+      "kind": "port",
+      "game": {
+        "title": "Minecraft: Java Edition",
+        "original_platform": null,
+        "original_release_year": null
+      },
+      "repo_url": "https://github.com/zschwendi/avp-craft",
+      "source_ref": null,
+      "source_url": "https://github.com/zschwendi/avp-craft/tree/f2e37d355aa472b360bf88f355c8214f40ab5434",
+      "install_doc_url": "https://github.com/zschwendi/avp-craft/blob/f2e37d355aa472b360bf88f355c8214f40ab5434/AVP-INSTALL.md",
+      "install_guide": "AVP-INSTALL.md",
+      "developer": {
+        "name": "Zach Schwendiman",
+        "github": "zschwendi",
+        "url": null,
+        "github_verified": true
+      },
+      "credits": [
+        {
+          "name": "vivecraft-visionos",
+          "role": "Vision Pro port foundation",
+          "url": "https://github.com/rebelancap/vivecraft-visionos"
+        },
+        {
+          "name": "Vivecraft",
+          "role": "Minecraft VR integration",
+          "url": "https://github.com/Vivecraft/VivecraftMod"
+        },
+        {
+          "name": "Klepton",
+          "role": "Ahead-of-time Java runtime",
+          "url": "https://github.com/shinyquagsire23/Klepton"
+        }
+      ],
+      "upstream": [
+        "https://github.com/rebelancap/vivecraft-visionos",
+        "https://github.com/Vivecraft/VivecraftMod",
+        "https://github.com/shinyquagsire23/Klepton"
+      ],
+      "self_reported_status": "partially-working",
+      "status_notes": "Windowed play needs further testing; immersive mode has remaining bugs. The complete build has not yet been repeated from a clean public checkout. See the install guide for known limits.",
+      "owner_verified": {
+        "verified": false,
+        "verified_on": null,
+        "verified_commit": null
+      },
+      "trust_tier": "partially-working",
+      "curator_own": false,
+      "health": {
+        "status": "ok",
+        "failing_since": null
+      },
+      "scanned_commit": "f2e37d355aa472b360bf88f355c8214f40ab5434",
+      "scanned_at": "2026-11-02T07:02:36Z",
+      "scan_kind": "automated",
+      "commits_since_scan": 1,
+      "scan_state": "behind",
+      "archived": false,
+      "last_commit_date": "2026-12-20T18:48:20Z",
+      "license": {
+        "kind": "custom",
+        "spdx": null
+      },
+      "visionos_min": "26.0",
+      "input": [
+        "game-controller"
+      ],
+      "experiences": [
+        "2d",
+        "6dof-immersive"
+      ],
+      "install": [
+        "build"
+      ],
+      "tags": [],
+      "description": "Minecraft: Java Edition 26.2 compiled ahead of time for Vision Pro, with an AVPcraft launcher, windowed play, Vivecraft immersion and PSVR2 Sense input.",
+      "page_url": "https://github.com/edgytoast/avp-ports-index/blob/main/ports/avp-craft.md",
+      "media": {
+        "commit": "f2e37d355aa472b360bf88f355c8214f40ab5434",
+        "source": "readme",
+        "icon": {
+          "kind": "layered",
+          "layers": [
+            {
+              "bytes": 1122893,
+              "format": "png",
+              "height": 1024,
+              "layer": "back",
+              "sha256": "b11a70223839639427d586b1305e31dafe14a8173fa87706fa3993ecdf20ea50",
+              "url": "https://raw.githubusercontent.com/zschwendi/avp-craft/f2e37d355aa472b360bf88f355c8214f40ab5434/visionos/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png",
+              "width": 1024
+            },
+            {
+              "bytes": 4144,
+              "format": "png",
+              "height": 1024,
+              "layer": "middle",
+              "sha256": "265149d454822c2c808720c61f5a4317c0bfda56fc96598ea7b19b6ea52c5dd1",
+              "url": "https://raw.githubusercontent.com/zschwendi/avp-craft/f2e37d355aa472b360bf88f355c8214f40ab5434/visionos/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/Middle.png",
+              "width": 1024
+            }
+          ]
+        },
+        "screenshots": []
+      }
+    },
+    {
+      "id": "117-vision",
+      "name": "117",
+      "kind": "port",
+      "game": {
+        "title": "Halo: Combat Evolved",
+        "original_platform": null,
+        "original_release_year": null
+      },
+      "repo_url": "https://github.com/zschwendi/117-vision",
+      "source_ref": null,
+      "source_url": "https://github.com/zschwendi/117-vision/tree/ab3dad0f33c6175f391ed5ed27556a8706832b62",
+      "install_doc_url": "https://github.com/zschwendi/117-vision/blob/ab3dad0f33c6175f391ed5ed27556a8706832b62/AVP-INSTALL.md",
+      "install_guide": "AVP-INSTALL.md",
+      "developer": {
+        "name": "Zach Schwendiman",
+        "github": "zschwendi",
+        "url": null,
+        "github_verified": true
+      },
+      "credits": [
+        {
+          "name": "Master Chef",
+          "role": "Executable translation, native runtime, Metal renderer and visionOS port",
+          "url": "https://github.com/mitchaiet/master-chef"
+        }
+      ],
+      "upstream": [
+        "https://github.com/mitchaiet/master-chef"
+      ],
+      "self_reported_status": "partially-working",
+      "status_notes": "Windowed play is stable per the developer. Immersive mode has remaining bugs; tracked input targets on-foot campaign play. Vehicles and turrets use conventional controls.",
+      "owner_verified": {
+        "verified": false,
+        "verified_on": null,
+        "verified_commit": null
+      },
+      "trust_tier": "partially-working",
+      "curator_own": false,
+      "health": {
+        "status": "ok",
+        "failing_since": null
+      },
+      "scanned_commit": "ab3dad0f33c6175f391ed5ed27556a8706832b62",
+      "scanned_at": "2026-10-30T08:19:26Z",
+      "scan_kind": "automated",
+      "commits_since_scan": 1,
+      "scan_state": "behind",
+      "archived": false,
+      "last_commit_date": "2026-12-20T18:48:17Z",
+      "license": {
+        "kind": "custom",
+        "spdx": null
+      },
+      "visionos_min": "26.0",
+      "input": [
+        "game-controller"
+      ],
+      "experiences": [
+        "2d",
+        "6dof-immersive"
+      ],
+      "install": [
+        "build",
+        "sideload"
+      ],
+      "tags": [],
+      "description": "Native Halo: Combat Evolved port based on Master Chef, with windowed and immersive Vision Pro play, PSVR2 Sense tracked aiming and optional iCloud save sync.",
+      "page_url": "https://github.com/edgytoast/avp-ports-index/blob/main/ports/117-vision.md",
+      "media": {
+        "commit": "ab3dad0f33c6175f391ed5ed27556a8706832b62",
+        "source": "readme",
+        "icon": {
+          "kind": "layered",
+          "layers": [
+            {
+              "bytes": 1139365,
+              "format": "png",
+              "height": 1024,
+              "layer": "back",
+              "sha256": "1f62a7f9210cdfc751d4700f63f9124e9f554796e92aefd1e20fee2261ea99d8",
+              "url": "https://raw.githubusercontent.com/zschwendi/117-vision/ab3dad0f33c6175f391ed5ed27556a8706832b62/native/EngineVision/Resources/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/117-plasma-background.png",
+              "width": 1024
+            },
+            {
+              "bytes": 4144,
+              "format": "png",
+              "height": 1024,
+              "layer": "front",
+              "sha256": "f12ddfea20dcca2fa350d75d5ed2ae76a4fffbcdfd2b8f2357558b90072dab9f",
+              "url": "https://raw.githubusercontent.com/zschwendi/117-vision/ab3dad0f33c6175f391ed5ed27556a8706832b62/native/EngineVision/Resources/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/117-plasma-foreground.png",
+              "width": 1024
+            }
+          ]
+        },
+        "screenshots": [
+          {
+            "alt": "Halo gameplay on Vision Pro with a visible hand and PSVR2 Sense controller aiming the assault rifle",
+            "bytes": 722664,
+            "format": "png",
+            "height": 720,
+            "sha256": "0667a42b8c750001c83a0d0d738f14097de6495440ef83be5fc3c6e87fef06d9",
+            "url": "https://raw.githubusercontent.com/zschwendi/117-vision/ab3dad0f33c6175f391ed5ed27556a8706832b62/docs/assets/117-sense-rifle-combat.png",
+            "width": 1280
+          },
+          {
+            "alt": "A visible PSVR2 Sense controller beneath the sniper scope during gameplay",
+            "bytes": 351795,
+            "format": "png",
+            "height": 720,
+            "sha256": "3f226f1c2d551b6176bfecc5bc6ad182c2ca85f5a4688449d687a6c74e4dd114",
+            "url": "https://raw.githubusercontent.com/zschwendi/117-vision/ab3dad0f33c6175f391ed5ed27556a8706832b62/docs/assets/117-sense-sniper-scope.png",
+            "width": 1280
+          },
+          {
+            "alt": "A visible hand and PSVR2 Sense controller during a grenade throwing gesture",
+            "bytes": 498958,
+            "format": "png",
+            "height": 720,
+            "sha256": "412cfb28c1a0a09130dc87fce0203315f06b1465313e0e23daadd9bda1804ce8",
+            "url": "https://raw.githubusercontent.com/zschwendi/117-vision/ab3dad0f33c6175f391ed5ed27556a8706832b62/docs/assets/117-sense-grenade-throw.png",
+            "width": 1280
+          }
+        ]
+      }
     },
     {
       "id": "vxpro",
@@ -5726,241 +5961,6 @@
             "sha256": "95ed31e3215c1af7f28359dc2d893799fa9294a1ba3942747bedba98d1d8e68e",
             "url": "https://raw.githubusercontent.com/zschwendi/dark-eco/f4be973817c26257ff638a1ebd43ede23f96f8a7/docs/media/dark-eco-vision-pro.gif",
             "width": 640
-          }
-        ]
-      }
-    },
-    {
-      "id": "avp-craft",
-      "name": "AVPcraft",
-      "kind": "port",
-      "game": {
-        "title": "Minecraft: Java Edition",
-        "original_platform": null,
-        "original_release_year": null
-      },
-      "repo_url": "https://github.com/zschwendi/avp-craft",
-      "source_ref": null,
-      "source_url": "https://github.com/zschwendi/avp-craft/tree/f2e37d355aa472b360bf88f355c8214f40ab5434",
-      "install_doc_url": "https://github.com/zschwendi/avp-craft/blob/f2e37d355aa472b360bf88f355c8214f40ab5434/AVP-INSTALL.md",
-      "install_guide": "AVP-INSTALL.md",
-      "developer": {
-        "name": "Zach Schwendiman",
-        "github": "zschwendi",
-        "url": null,
-        "github_verified": true
-      },
-      "credits": [
-        {
-          "name": "vivecraft-visionos",
-          "role": "Vision Pro port foundation",
-          "url": "https://github.com/rebelancap/vivecraft-visionos"
-        },
-        {
-          "name": "Vivecraft",
-          "role": "Minecraft VR integration",
-          "url": "https://github.com/Vivecraft/VivecraftMod"
-        },
-        {
-          "name": "Klepton",
-          "role": "Ahead-of-time Java runtime",
-          "url": "https://github.com/shinyquagsire23/Klepton"
-        }
-      ],
-      "upstream": [
-        "https://github.com/rebelancap/vivecraft-visionos",
-        "https://github.com/Vivecraft/VivecraftMod",
-        "https://github.com/shinyquagsire23/Klepton"
-      ],
-      "self_reported_status": "partially-working",
-      "status_notes": "Windowed play needs further testing; immersive mode has remaining bugs. The complete build has not yet been repeated from a clean public checkout. See the install guide for known limits.",
-      "owner_verified": {
-        "verified": false,
-        "verified_on": null,
-        "verified_commit": null
-      },
-      "trust_tier": "partially-working",
-      "curator_own": false,
-      "health": {
-        "status": "ok",
-        "failing_since": null
-      },
-      "scanned_commit": "f2e37d355aa472b360bf88f355c8214f40ab5434",
-      "scanned_at": "2026-11-02T07:02:36Z",
-      "scan_kind": "automated",
-      "commits_since_scan": 0,
-      "scan_state": "current",
-      "archived": false,
-      "last_commit_date": "2026-11-01T09:22:39Z",
-      "license": {
-        "kind": "open-source",
-        "spdx": "MIT"
-      },
-      "visionos_min": "26.0",
-      "input": [
-        "game-controller"
-      ],
-      "experiences": [
-        "2d",
-        "6dof-immersive"
-      ],
-      "install": [
-        "build"
-      ],
-      "tags": [],
-      "description": "Minecraft: Java Edition 26.2 compiled ahead of time for Vision Pro, with an AVPcraft launcher, windowed play, Vivecraft immersion and PSVR2 Sense input.",
-      "page_url": "https://github.com/edgytoast/avp-ports-index/blob/main/ports/avp-craft.md",
-      "media": {
-        "commit": "f2e37d355aa472b360bf88f355c8214f40ab5434",
-        "source": "readme",
-        "icon": {
-          "kind": "layered",
-          "layers": [
-            {
-              "bytes": 1122893,
-              "format": "png",
-              "height": 1024,
-              "layer": "back",
-              "sha256": "b11a70223839639427d586b1305e31dafe14a8173fa87706fa3993ecdf20ea50",
-              "url": "https://raw.githubusercontent.com/zschwendi/avp-craft/f2e37d355aa472b360bf88f355c8214f40ab5434/visionos/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png",
-              "width": 1024
-            },
-            {
-              "bytes": 4144,
-              "format": "png",
-              "height": 1024,
-              "layer": "middle",
-              "sha256": "265149d454822c2c808720c61f5a4317c0bfda56fc96598ea7b19b6ea52c5dd1",
-              "url": "https://raw.githubusercontent.com/zschwendi/avp-craft/f2e37d355aa472b360bf88f355c8214f40ab5434/visionos/Assets.xcassets/AppIcon.solidimagestack/Middle.solidimagestacklayer/Content.imageset/Middle.png",
-              "width": 1024
-            }
-          ]
-        },
-        "screenshots": []
-      }
-    },
-    {
-      "id": "117-vision",
-      "name": "117",
-      "kind": "port",
-      "game": {
-        "title": "Halo: Combat Evolved",
-        "original_platform": null,
-        "original_release_year": null
-      },
-      "repo_url": "https://github.com/zschwendi/117-vision",
-      "source_ref": null,
-      "source_url": "https://github.com/zschwendi/117-vision/tree/ab3dad0f33c6175f391ed5ed27556a8706832b62",
-      "install_doc_url": "https://github.com/zschwendi/117-vision/blob/ab3dad0f33c6175f391ed5ed27556a8706832b62/AVP-INSTALL.md",
-      "install_guide": "AVP-INSTALL.md",
-      "developer": {
-        "name": "Zach Schwendiman",
-        "github": "zschwendi",
-        "url": null,
-        "github_verified": true
-      },
-      "credits": [
-        {
-          "name": "Master Chef",
-          "role": "Executable translation, native runtime, Metal renderer and visionOS port",
-          "url": "https://github.com/mitchaiet/master-chef"
-        }
-      ],
-      "upstream": [
-        "https://github.com/mitchaiet/master-chef"
-      ],
-      "self_reported_status": "partially-working",
-      "status_notes": "Windowed play is stable per the developer. Immersive mode has remaining bugs; tracked input targets on-foot campaign play. Vehicles and turrets use conventional controls.",
-      "owner_verified": {
-        "verified": false,
-        "verified_on": null,
-        "verified_commit": null
-      },
-      "trust_tier": "partially-working",
-      "curator_own": false,
-      "health": {
-        "status": "ok",
-        "failing_since": null
-      },
-      "scanned_commit": "ab3dad0f33c6175f391ed5ed27556a8706832b62",
-      "scanned_at": "2026-10-30T08:19:26Z",
-      "scan_kind": "automated",
-      "commits_since_scan": 0,
-      "scan_state": "current",
-      "archived": false,
-      "last_commit_date": "2026-10-30T05:17:18Z",
-      "license": {
-        "kind": "open-source",
-        "spdx": "MIT"
-      },
-      "visionos_min": "26.0",
-      "input": [
-        "game-controller"
-      ],
-      "experiences": [
-        "2d",
-        "6dof-immersive"
-      ],
-      "install": [
-        "build",
-        "sideload"
-      ],
-      "tags": [],
-      "description": "Native Halo: Combat Evolved port based on Master Chef, with windowed and immersive Vision Pro play, PSVR2 Sense tracked aiming and optional iCloud save sync.",
-      "page_url": "https://github.com/edgytoast/avp-ports-index/blob/main/ports/117-vision.md",
-      "media": {
-        "commit": "ab3dad0f33c6175f391ed5ed27556a8706832b62",
-        "source": "readme",
-        "icon": {
-          "kind": "layered",
-          "layers": [
-            {
-              "bytes": 1139365,
-              "format": "png",
-              "height": 1024,
-              "layer": "back",
-              "sha256": "1f62a7f9210cdfc751d4700f63f9124e9f554796e92aefd1e20fee2261ea99d8",
-              "url": "https://raw.githubusercontent.com/zschwendi/117-vision/ab3dad0f33c6175f391ed5ed27556a8706832b62/native/EngineVision/Resources/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/117-plasma-background.png",
-              "width": 1024
-            },
-            {
-              "bytes": 4144,
-              "format": "png",
-              "height": 1024,
-              "layer": "front",
-              "sha256": "f12ddfea20dcca2fa350d75d5ed2ae76a4fffbcdfd2b8f2357558b90072dab9f",
-              "url": "https://raw.githubusercontent.com/zschwendi/117-vision/ab3dad0f33c6175f391ed5ed27556a8706832b62/native/EngineVision/Resources/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/117-plasma-foreground.png",
-              "width": 1024
-            }
-          ]
-        },
-        "screenshots": [
-          {
-            "alt": "Halo gameplay on Vision Pro with a visible hand and PSVR2 Sense controller aiming the assault rifle",
-            "bytes": 722664,
-            "format": "png",
-            "height": 720,
-            "sha256": "0667a42b8c750001c83a0d0d738f14097de6495440ef83be5fc3c6e87fef06d9",
-            "url": "https://raw.githubusercontent.com/zschwendi/117-vision/ab3dad0f33c6175f391ed5ed27556a8706832b62/docs/assets/117-sense-rifle-combat.png",
-            "width": 1280
-          },
-          {
-            "alt": "A visible PSVR2 Sense controller beneath the sniper scope during gameplay",
-            "bytes": 351795,
-            "format": "png",
-            "height": 720,
-            "sha256": "3f226f1c2d551b6176bfecc5bc6ad182c2ca85f5a4688449d687a6c74e4dd114",
-            "url": "https://raw.githubusercontent.com/zschwendi/117-vision/ab3dad0f33c6175f391ed5ed27556a8706832b62/docs/assets/117-sense-sniper-scope.png",
-            "width": 1280
-          },
-          {
-            "alt": "A visible hand and PSVR2 Sense controller during a grenade throwing gesture",
-            "bytes": 498958,
-            "format": "png",
-            "height": 720,
-            "sha256": "412cfb28c1a0a09130dc87fce0203315f06b1465313e0e23daadd9bda1804ce8",
-            "url": "https://raw.githubusercontent.com/zschwendi/117-vision/ab3dad0f33c6175f391ed5ed27556a8706832b62/docs/assets/117-sense-grenade-throw.png",
-            "width": 1280
           }
         ]
       }
