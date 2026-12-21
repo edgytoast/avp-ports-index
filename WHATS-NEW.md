@@ -9,6 +9,7 @@ Want a heads-up instead of checking? Each week with news also goes out as a [rel
 
 ## December 2026
 
+- **Dec 21.** AVPcraft (*Minecraft: Java Edition*) came off the index.
 - **Dec 7.** *Phasmophobia* joined the index: [Phasmophobia VR on Apple Vision Pro](ports/phasmophobia-vr.md) by @KiiWiiMeow.
 - **Dec 7.** *Euro Truck Simulator 2* joined the index: [Euro Truck Simulator 2 VR on Apple Vision Pro](ports/ets2-vr.md) by @KiiWiiMeow.
 - **Dec 4.** [WiiCompiled Vision](ports/wiicompiled-vr.md) (*Mario Kart Wii*): now listed from [iChris4/Wiicompiled_VR](https://github.com/iChris4/Wiicompiled_VR).
@@ -67,7 +68,7 @@ Want a heads-up instead of checking? Each week with news also goes out as a [rel
 - **Oct 29.** *The Legend of Zelda: The Wind Waker* joined the index: [Wind Waker VR](ports/wind-waker-vr.md) by Trevorbilt.
 - **Oct 29.** *Halo: Combat Evolved* joined the index: [117](ports/117-vision.md) by Zach Schwendiman.
 - **Oct 29.** *Jak and Daxter* joined the index: [Dark Eco](ports/dark-eco.md) by Zach Schwendiman.
-- **Oct 29.** *Minecraft: Java Edition* joined the index: [AVPcraft](ports/avp-craft.md) by Zach Schwendiman.
+- **Oct 29.** *Minecraft: Java Edition* joined the index: AVPcraft by Zach Schwendiman.
 - **Oct 29.** *Grand Theft Auto V* joined the index: V by Zach Schwendiman.
 - **Oct 12.** *Half-Life: Alyx* joined the index: [Glovebox](ports/half-life-alyx.md) by @glovebox-vr.
 - **Oct 10.** *Animal Crossing* joined the index: [Animal Crossing VR](ports/animal-crossing-vr.md) by Trevorbilt.

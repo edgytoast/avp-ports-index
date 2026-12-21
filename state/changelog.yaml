@@ -438,6 +438,13 @@ events:
   kind: port
   logged: '2026-12-07T20:01:07Z'
   name: Phasmophobia VR on Apple Vision Pro
+- at: '2026-12-21T11:12:42Z'
+  event: removed
+  game: 'Minecraft: Java Edition'
+  id: avp-craft
+  kind: port
+  logged: '2026-12-21T11:12:42Z'
+  name: AVPcraft
 schema_version: 1
 seen:
   listed:
@@ -489,16 +496,6 @@ seen:
       prebuilt: true
       repo: https://github.com/edgytoast/apotris-ios
       status: working
-      testflight: false
-      verified: false
-    avp-craft:
-      developer: Zach Schwendiman
-      game: 'Minecraft: Java Edition'
-      kind: port
-      name: AVPcraft
-      prebuilt: false
-      repo: https://github.com/zschwendi/avp-craft
-      status: partially-working
       testflight: false
       verified: false
     ctrpad:
@@ -871,7 +868,8 @@ seen:
       status: working
       testflight: false
       verified: false
-  removed: []
+  removed:
+  - avp-craft
   unavailable:
     santosvision:
       game: Grand Theft Auto V
