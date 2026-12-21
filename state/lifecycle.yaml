@@ -78,6 +78,16 @@ dark-eco:
   status: listed
   submitted_by: zschwendi
   submitted_by_id: 139005358
+daytona-vision:
+  by: merge
+  changed_at: '2026-12-21T17:04:34Z'
+  listed_at: '2026-12-21T17:04:34Z'
+  owner_approved: true
+  repo: https://github.com/edgytoast/daytona-vision
+  repo_id: 1458042216
+  status: listed
+  submitted_by: edgytoast
+  submitted_by_id: 146565462
 embrace:
   by: merge
   changed_at: '2026-11-22T08:30:19Z'

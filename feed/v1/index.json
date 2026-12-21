@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/edgytoast/avp-ports-index/main/schema/feed-v1.schema.json",
   "schema_version": "1.8.0",
   "identifier": "com.trevorbilt.avp-ports-index",
-  "generated_at": "2026-12-21T16:44:02Z",
+  "generated_at": "2026-12-21T17:04:37Z",
   "publisher": {
     "name": "trevorbilt",
     "curator": "Trevor \"Toast\"",
@@ -879,6 +879,128 @@
             "width": 480
           }
         ]
+      }
+    },
+    {
+      "id": "daytona-vision",
+      "name": "Daytona Vision",
+      "kind": "port",
+      "game": {
+        "title": "Daytona USA",
+        "original_platform": "other",
+        "original_release_year": 1994
+      },
+      "repo_url": "https://github.com/edgytoast/daytona-vision",
+      "source_ref": null,
+      "source_url": "https://github.com/edgytoast/daytona-vision/tree/0c0ccbb37f7f2f9d71009f12f54016e81adb9b85",
+      "install_doc_url": "https://github.com/edgytoast/daytona-vision/blob/0c0ccbb37f7f2f9d71009f12f54016e81adb9b85/AVP-INSTALL.md",
+      "install_guide": "AVP-INSTALL.md",
+      "developer": {
+        "name": null,
+        "github": "djfumberger",
+        "url": null,
+        "github_verified": false
+      },
+      "credits": [
+        {
+          "name": "djfumberger",
+          "role": "Daytona Vision, the visionOS port",
+          "url": "https://github.com/djfumberger/daytona-vision"
+        },
+        {
+          "name": "Trevorbilt",
+          "role": "Install guide and AVP Ports Index listing",
+          "url": "https://trevorbilt.com"
+        },
+        {
+          "name": "Ben Templeman and contributors",
+          "role": "daytona-arcade-recomp, the game it runs",
+          "url": "https://github.com/alphanu1/daytona-arcade-recomp"
+        },
+        {
+          "name": "SEGA",
+          "role": "Original game",
+          "url": null
+        }
+      ],
+      "upstream": [
+        "https://github.com/djfumberger/daytona-vision",
+        "https://github.com/alphanu1/daytona-arcade-recomp"
+      ],
+      "self_reported_status": "working",
+      "status_notes": "Shown playing on Apple Vision Pro in the README's video. Not tested by the curator. Needs Xcode 27 and your own MAME ROM set (Revision A or Deluxe '93).",
+      "owner_verified": {
+        "verified": false,
+        "verified_on": null,
+        "verified_commit": null
+      },
+      "trust_tier": "working",
+      "curator_own": false,
+      "health": {
+        "status": "ok",
+        "failing_since": null
+      },
+      "scanned_commit": "0c0ccbb37f7f2f9d71009f12f54016e81adb9b85",
+      "scanned_at": "2026-12-21T17:04:34Z",
+      "scan_kind": "automated",
+      "commits_since_scan": 0,
+      "scan_state": "current",
+      "archived": false,
+      "last_commit_date": "2026-12-21T16:37:55Z",
+      "license": {
+        "kind": "open-source",
+        "spdx": "GPL-3.0"
+      },
+      "visionos_min": null,
+      "input": [
+        "hand-tracking",
+        "game-controller"
+      ],
+      "experiences": [
+        "2d",
+        "3d-immersive"
+      ],
+      "install": [
+        "build"
+      ],
+      "tags": [
+        "daytona-usa",
+        "sega",
+        "arcade",
+        "racing",
+        "recompilation",
+        "hand-tracking",
+        "cabinet"
+      ],
+      "description": "The Daytona USA arcade game in a full-size sit-down cab in your room on Apple Vision Pro: steer the wheel with your hands, pinch for gas and brake, dim the lights into an arcade room, or play in a flat window. Bring your own ROM set. Listed from a copy with an install guide.",
+      "page_url": "https://github.com/edgytoast/avp-ports-index/blob/main/ports/daytona-vision.md",
+      "media": {
+        "commit": "0c0ccbb37f7f2f9d71009f12f54016e81adb9b85",
+        "source": "readme",
+        "icon": {
+          "kind": "layered",
+          "layers": [
+            {
+              "bytes": 162616,
+              "format": "png",
+              "height": 1024,
+              "layer": "back",
+              "sha256": "b5daa8d6569e999bb9a409002fa4db61e0cfc491a955a100c9c52580d9a1b38f",
+              "url": "https://raw.githubusercontent.com/edgytoast/daytona-vision/0c0ccbb37f7f2f9d71009f12f54016e81adb9b85/DaytonaVision/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png",
+              "width": 1024
+            },
+            {
+              "bytes": 135512,
+              "format": "png",
+              "height": 1024,
+              "layer": "front",
+              "sha256": "bc5dedeb804d77c3750fa8fb91bd65509181043e0c1d83a7e2b16343c141b87f",
+              "url": "https://raw.githubusercontent.com/edgytoast/daytona-vision/0c0ccbb37f7f2f9d71009f12f54016e81adb9b85/DaytonaVision/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png",
+              "width": 1024
+            }
+          ]
+        },
+        "screenshots": []
       }
     },
     {

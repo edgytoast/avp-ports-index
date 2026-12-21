@@ -263,6 +263,38 @@ dark-eco:
   scanned_commit: f4be973817c26257ff638a1ebd43ede23f96f8a7
   testflight: null
   warnings: []
+daytona-vision:
+  archived: false
+  commits_since_scan: 0
+  consecutive_failures: 0
+  curator_own: false
+  decay_reset_at: '2026-12-21T17:04:34Z'
+  failing_since: null
+  failures: []
+  flagged_commit: null
+  flagged_files: []
+  github_verified: false
+  health: ok
+  last_checked: null
+  last_commit_date: '2026-12-21T16:37:55Z'
+  license:
+    kind: open-source
+    spdx: GPL-3.0
+  outreach_issue_url: null
+  outreach_opened_at: null
+  relist_pending: false
+  rescan_after: null
+  rescan_hold: false
+  routes: []
+  scan_confidence: 96
+  scan_declines: 0
+  scan_errors: 0
+  scan_kind: automated
+  scan_refused: false
+  scan_state: current
+  scanned_at: '2026-12-21T17:04:34Z'
+  scanned_commit: 0c0ccbb37f7f2f9d71009f12f54016e81adb9b85
+  warnings: []
 embrace:
   archived: false
   commits_since_scan: 0

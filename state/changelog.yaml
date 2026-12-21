@@ -452,6 +452,14 @@ events:
   kind: port
   logged: '2026-12-21T16:36:39Z'
   name: AVPcraft
+- at: '2026-12-21T17:04:34Z'
+  developer: '@djfumberger'
+  event: added
+  game: Daytona USA
+  id: daytona-vision
+  kind: port
+  logged: '2026-12-21T17:04:37Z'
+  name: Daytona Vision
 schema_version: 1
 seen:
   listed:
@@ -533,6 +541,16 @@ seen:
       prebuilt: true
       repo: https://github.com/zschwendi/dark-eco
       status: partially-working
+      testflight: false
+      verified: false
+    daytona-vision:
+      developer: '@djfumberger'
+      game: Daytona USA
+      kind: port
+      name: Daytona Vision
+      prebuilt: false
+      repo: https://github.com/edgytoast/daytona-vision
+      status: working
       testflight: false
       verified: false
     embrace:

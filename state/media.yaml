@@ -319,6 +319,30 @@ dark-eco:
     width: 640
   skipped: []
   source: readme
+daytona-vision:
+  choice: null
+  collected_at: '2026-12-21T17:04:37Z'
+  commit: 0c0ccbb37f7f2f9d71009f12f54016e81adb9b85
+  icon:
+    kind: layered
+    layers:
+    - bytes: 162616
+      format: png
+      height: 1024
+      layer: back
+      sha256: b5daa8d6569e999bb9a409002fa4db61e0cfc491a955a100c9c52580d9a1b38f
+      url: https://raw.githubusercontent.com/edgytoast/daytona-vision/0c0ccbb37f7f2f9d71009f12f54016e81adb9b85/DaytonaVision/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png
+      width: 1024
+    - bytes: 135512
+      format: png
+      height: 1024
+      layer: front
+      sha256: bc5dedeb804d77c3750fa8fb91bd65509181043e0c1d83a7e2b16343c141b87f
+      url: https://raw.githubusercontent.com/edgytoast/daytona-vision/0c0ccbb37f7f2f9d71009f12f54016e81adb9b85/DaytonaVision/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png
+      width: 1024
+  screenshots: []
+  skipped: []
+  source: readme
 embrace:
   choice: da6757638878cd29
   collected_at: '2026-12-03T06:47:40Z'

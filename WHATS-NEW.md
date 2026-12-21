@@ -9,6 +9,7 @@ Want a heads-up instead of checking? Each week with news also goes out as a [rel
 
 ## December 2026
 
+- **Dec 21.** *Daytona USA* joined the index: [Daytona Vision](ports/daytona-vision.md) by @djfumberger.
 - **Dec 21.** [AVPcraft](ports/avp-craft.md) (*Minecraft: Java Edition*) is back on the list.
 - **Dec 21.** AVPcraft (*Minecraft: Java Edition*) came off the index.
 - **Dec 7.** *Phasmophobia* joined the index: [Phasmophobia VR on Apple Vision Pro](ports/phasmophobia-vr.md) by @KiiWiiMeow.
