@@ -1,0 +1,113 @@
+{
+ "taken": "2026-12-21",
+ "window_days": 14,
+ "referrers": [
+  {
+   "referrer": "reddit.com",
+   "count": 15,
+   "uniques": 14
+  },
+  {
+   "referrer": "github.com",
+   "count": 10,
+   "uniques": 7
+  },
+  {
+   "referrer": "Google",
+   "count": 5,
+   "uniques": 1
+  },
+  {
+   "referrer": "DuckDuckGo",
+   "count": 2,
+   "uniques": 2
+  },
+  {
+   "referrer": "com.reddit.frontpage",
+   "count": 2,
+   "uniques": 2
+  },
+  {
+   "referrer": "substack.com",
+   "count": 2,
+   "uniques": 2
+  },
+  {
+   "referrer": "Bing",
+   "count": 1,
+   "uniques": 1
+  },
+  {
+   "referrer": "chatgpt.com",
+   "count": 1,
+   "uniques": 1
+  },
+  {
+   "referrer": "lastweekinavp.substack.com",
+   "count": 1,
+   "uniques": 1
+  }
+ ],
+ "paths": [
+  {
+   "path": "/edgytoast/avp-ports-index",
+   "title": "Overview",
+   "count": 178,
+   "uniques": 82
+  },
+  {
+   "path": "/edgytoast/avp-ports-index/blob/main/ports/vxpro.md",
+   "title": "/blob/main/ports/vxpro.md",
+   "count": 31,
+   "uniques": 24
+  },
+  {
+   "path": "/edgytoast/avp-ports-index/blob/main/ports/primedgun.md",
+   "title": "/blob/main/ports/primedgun.md",
+   "count": 17,
+   "uniques": 17
+  },
+  {
+   "path": "/edgytoast/avp-ports-index/blob/main/ports/sheikahvision.md",
+   "title": "/blob/main/ports/sheikahvision.md",
+   "count": 16,
+   "uniques": 16
+  },
+  {
+   "path": "/edgytoast/avp-ports-index/blob/main/ports/quakeavp.md",
+   "title": "/blob/main/ports/quakeavp.md",
+   "count": 6,
+   "uniques": 6
+  },
+  {
+   "path": "/edgytoast/avp-ports-index/tree/main",
+   "title": "/tree/main",
+   "count": 6,
+   "uniques": 2
+  },
+  {
+   "path": "/edgytoast/avp-ports-index/blob/main/ports/parasite-avp.md",
+   "title": "/blob/main/ports/parasite-avp.md",
+   "count": 5,
+   "uniques": 5
+  },
+  {
+   "path": "/edgytoast/avp-ports-index/blob/main/ports/visr.md",
+   "title": "/blob/main/ports/visr.md",
+   "count": 5,
+   "uniques": 5
+  },
+  {
+   "path": "/edgytoast/avp-ports-index/blob/main/ports/galaxyvision.md",
+   "title": "/blob/main/ports/galaxyvision.md",
+   "count": 5,
+   "uniques": 4
+  },
+  {
+   "path": "/edgytoast/avp-ports-index/blob/main/ports/half-life-vr.md",
+   "title": "/blob/main/ports/half-life-vr.md",
+   "count": 5,
+   "uniques": 4
+  }
+ ]
+}
