@@ -17,13 +17,13 @@
     spdx: null
   outreach_issue_url: null
   outreach_opened_at: null
-  rescan_after: '2026-12-21T08:47:14Z'
+  rescan_after: '2026-12-21T10:54:43Z'
   rescan_hold: false
   routes:
   - S1-11d
   scan_confidence: 100
   scan_declines: 0
-  scan_errors: 1
+  scan_errors: 2
   scan_kind: automated
   scan_refused: false
   scan_state: behind
