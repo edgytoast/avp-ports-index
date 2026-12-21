@@ -29,7 +29,6 @@ credits:
     url: https://github.com/iChris4/MetroidPrimePortVR
   - name: Odrannnn
     role: Echoes Unbound, the native port this builds on
-    url: https://github.com/Odrannnn/MetroidPrime2Port
   - name: PrimeDecomp
     role: The Metroid Prime 2 decompilation the game is built from
   - name: Aurora
@@ -44,6 +43,5 @@ credits:
   - name: Nintendo and Retro Studios
     role: Original game
 upstream:
-  - https://github.com/Odrannnn/MetroidPrime2Port
   - https://github.com/iChris4/MetroidPrimePortVR
   - https://github.com/Nobbie248/PrimedGun
