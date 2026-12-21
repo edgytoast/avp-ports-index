@@ -1,0 +1,41 @@
+schema_version: 1
+id: payday2-vr
+name: PAYDAY 2 VR on Apple Vision Pro
+game:
+  title: PAYDAY 2
+  original_platform: pc
+  original_release_year: 2013
+repo: https://github.com/icykona/Payday-2-Vision-Pro-Native
+developer:
+  github: icykona
+status: working
+status_notes: "The developer reports full VR play in Crime.Net Offline with an AI crew: menus, safehouse, heists, Sense controllers, saves and audio. Online multiplayer doesn't work. Needs a paid Apple Developer account. Not tested by the curator."
+visionos_min: "26.0"
+input: [game-controller]
+experiences: [6dof-immersive]
+install: [build]
+description: >-
+  The Windows PC version of PAYDAY 2 VR on Apple Vision Pro itself, with no PC or streaming: your Mac recompiles your own
+  Steam copy for Apple silicon once, and the headset runs solo heists with an AI crew on PS VR2 Sense controllers.
+tags: [payday-2, vr, 6dof, shooter, heist, steam, aot-recompilation]
+credits:
+  - name: icykona
+    role: The visionOS port
+    url: https://github.com/icykona/Payday-2-Vision-Pro-Native
+  - name: gseddon
+    role: Skyrim VR on Apple Vision Pro, the VXRuntime port it builds on
+    url: https://github.com/gseddon/Skyrim-VR-Vision-Pro
+  - name: Ag3497120
+    role: VeRantyx, the x86-64 to ARM64 recompiler and Windows layer
+    url: https://github.com/Ag3497120/VeRantyx
+  - name: Supreeeme
+    role: xrizer, OpenVR on OpenXR
+    url: https://github.com/Supreeeme/xrizer
+  - name: shinyquagsire23
+    role: Klepton, the source of its visionOS OpenXR provider
+    url: https://github.com/shinyquagsire23/Klepton
+  - name: OVERKILL Software / Starbreeze
+    role: Original game
+upstream:
+  - https://github.com/gseddon/Skyrim-VR-Vision-Pro
+  - https://github.com/Ag3497120/VeRantyx
