@@ -21,7 +21,7 @@ Hi! I run the [AVP Ports Index](https://github.com/edgytoast/avp-ports-index), a
 This adds `AVP-INSTALL.md`, a short Vision Pro install guide that ${placeholder_one}. It's the only file the index needs from your repo, and it gives players a smooth, consistent onboarding experience across indexed games.
 
 * Your draft listing: ${index_pr_link}. It goes live after this merges${placeholder_two}.
-* The index hosts nothing and you stay in control. If a listed repo later fails a basic check (the install guide disappearing, say), a bot opens an issue here.
+* The index hosts nothing and you stay in control. If a listed repo later fails a basic check (the install guide disappearing, say), ${failure_notice}.
 * Please edit anything that's off, or close this if you'd rather not be listed.
 
 ${placeholder_three}
@@ -35,6 +35,7 @@ Trevor (Trevorbilt)
 
 - placeholder_one: either "points to ${file_name}, given that existing guide has the necessary rigor." or "is drafted with AI, from your README and build scripts, to walk users through the installation process."
 - placeholder_two (optional): extra steps taken or pending, e.g. " because I've already approved the prebuilt app after confirming it has no game code." or " and I've had a chance to check the prebuilt app." Generally avoid blocking steps. Claude may decide on Toast's behalf whether a blocking item like a prebuilt app can be cleared.
+- failure_notice: "a bot opens an issue here" if the repo has issues turned on, or "the index flags it on its own health tracking issue" if they're turned off. Check with `gh api repos/${owner}/${repo} --jq .has_issues`.
 - placeholder_three (omit if empty): "Notes from writing it:" bullets. Rule: each bullet names something the guide does that the README doesn't, and the file it came from. Grounding example (Half-Life, the merged PR):
   * `scripts/push-assets.sh` reads `DEVICE_NAME` and `BUILD_BUNDLE_ID` from `scripts/build-signing.conf`, which the README doesn't mention; the guide adds copying it from `build-signing.conf.example` first.
   * On a fresh checkout, `build_xash_libxash.sh` needs `VisionPort/setup.sh` to have fetched xash3d-fwgs first, and it uses `llvm-objcopy` (`brew install llvm`); the guide runs `setup.sh` first and lists LLVM.
