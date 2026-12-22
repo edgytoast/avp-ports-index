@@ -1,0 +1,32 @@
+schema_version: 1
+id: mario64mr-vision
+name: Mario 64 MR Vision
+game:
+  title: "Super Mario 64"
+  original_platform: n64
+  original_release_year: 1996
+repo: https://github.com/zlinoliver/mario64mr-vision
+developer:
+  github: zlinoliver
+status: working
+status_notes: "The developer plays it on an M5 Vision Pro with a PlayStation VR2 Sense controller. Other controllers, the level Restart button and loading a save after a star haven't been tried on a headset yet. Not tested by the curator."
+visionos_min: "26.0"
+input: [game-controller, hand-tracking]
+experiences: [2d, 3d-immersive, 3d-tabletop]
+install: [build]
+description: >-
+  Super Mario 64 in a window in your room on Apple Vision Pro: play the whole game with a controller, then reach in,
+  pull Mario out and set him down on your real floor or table, where he runs five floor courses or ones you build.
+  Built from your own US ROM; a native port of Mario 64 MR.
+tags: [super-mario-64, mario, nintendo, n64, platformer, mixed-reality, decompilation, hand-tracking]
+credits:
+  - name: zlinoliver
+    role: Mario 64 MR Vision, the visionOS port
+    url: https://github.com/zlinoliver/mario64mr-vision
+  - name: Lucas Martinic
+    role: Mario 64 MR, the game, room-carry and diorama design it runs
+    url: https://github.com/lucas-martinic/mario64mr
+  - name: Nintendo
+    role: Original game
+upstream:
+  - https://github.com/lucas-martinic/mario64mr
