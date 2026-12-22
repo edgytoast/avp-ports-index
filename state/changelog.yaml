@@ -506,6 +506,14 @@ events:
   kind: port
   logged: '2026-12-22T02:32:45Z'
   name: Mario 64 MR Vision
+- at: '2026-12-22T18:13:48Z'
+  developer: '@paulstraw'
+  event: added
+  game: World of Warcraft
+  id: slashplayed
+  kind: port
+  logged: '2026-12-22T18:13:53Z'
+  name: Slashplayed
 schema_version: 1
 seen:
   listed:
@@ -876,6 +884,16 @@ seen:
       name: Skyrim VR on Apple Vision Pro
       prebuilt: false
       repo: https://github.com/gseddon/Skyrim-VR-Vision-Pro
+      status: working
+      testflight: false
+      verified: false
+    slashplayed:
+      developer: '@paulstraw'
+      game: World of Warcraft
+      kind: port
+      name: Slashplayed
+      prebuilt: true
+      repo: https://github.com/paulstraw/slashplayed
       status: working
       testflight: false
       verified: false

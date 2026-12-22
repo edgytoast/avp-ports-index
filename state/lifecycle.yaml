@@ -379,6 +379,16 @@ skyrim-vr:
   status: listed
   submitted_by: edgytoast
   submitted_by_id: 146565462
+slashplayed:
+  by: merge
+  changed_at: '2026-12-22T18:13:48Z'
+  listed_at: '2026-12-22T18:13:48Z'
+  owner_approved: false
+  repo: https://github.com/paulstraw/slashplayed
+  repo_id: 1441241709
+  status: listed
+  submitted_by: edgytoast
+  submitted_by_id: 146565462
 sm64coopdx:
   by: merge
   changed_at: '2026-11-14T21:28:00Z'

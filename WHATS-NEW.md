@@ -9,6 +9,7 @@ Want a heads-up instead of checking? Each week with news also goes out as a [rel
 
 ## December 2026
 
+- **Dec 22.** *World of Warcraft* joined the index: [Slashplayed](ports/slashplayed.md) by @paulstraw.
 - **Dec 22.** *Super Mario 64* joined the index: [Mario 64 MR Vision](ports/mario64mr-vision.md) by @zlinoliver.
 - **Dec 22.** *Metroid Prime 2: Echoes* joined the index: [PrimedGun Echoes](ports/primedgun-echoes.md) by @iChris4.
 - **Dec 21.** [Phasmophobia VR on Apple Vision Pro](ports/phasmophobia-vr.md) (*Phasmophobia*): now listed from [icykona/Phasmophobia-Vision-Pro-Native](https://github.com/icykona/Phasmophobia-Vision-Pro-Native).

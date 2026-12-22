@@ -1259,6 +1259,38 @@ skyrim-vr:
   scanned_commit: c036b4e4b3580c5ee5442540f0d14b912153c584
   testflight: null
   warnings: []
+slashplayed:
+  archived: false
+  commits_since_scan: 0
+  consecutive_failures: 0
+  curator_own: false
+  decay_reset_at: '2026-12-22T18:13:48Z'
+  failing_since: null
+  failures: []
+  flagged_commit: null
+  flagged_files: []
+  github_verified: true
+  health: ok
+  last_checked: null
+  last_commit_date: '2026-12-22T03:13:24Z'
+  license:
+    kind: open-source
+    spdx: MIT
+  outreach_issue_url: null
+  outreach_opened_at: null
+  relist_pending: false
+  rescan_after: null
+  rescan_hold: false
+  routes: []
+  scan_confidence: 92
+  scan_declines: 0
+  scan_errors: 0
+  scan_kind: automated
+  scan_refused: false
+  scan_state: current
+  scanned_at: '2026-12-22T18:13:48Z'
+  scanned_commit: b8c3734e52e3e3b151ba77cffb30d090f566aa74
+  warnings: []
 sm64coopdx:
   archived: false
   commits_since_scan: 0
