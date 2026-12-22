@@ -10,7 +10,7 @@ install_guide: README.md#get-started
 developer:
   github: paulstraw
 status: working
-status_notes: "Unofficial: Blizzard doesn't support it, and the developer warns accounts could be actioned. Keeps your Battle.net login on the headset; optional Apple ID sign-in uses a third-party server. Needs a WoW subscription, hardware keyboard, LocalDevVPN, visionOS 27."
+status_notes: "Unofficial: Blizzard doesn't support it, and the developer warns accounts could be actioned. Keeps your Battle.net login on the headset; optional Apple ID sign-in uses a third-party server. Needs a WoW subscription, hardware keyboard, loopback VPN (e.g. WireGuard), visionOS 27."
 visionos_min: "27.0"
 input: [keyboard-mouse]
 experiences: [2d]
