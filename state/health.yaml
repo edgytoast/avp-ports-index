@@ -658,7 +658,7 @@ macnativegames-totk:
   warnings: []
 mario64mr-vision:
   archived: false
-  commits_since_scan: 1
+  commits_since_scan: 0
   consecutive_failures: 0
   curator_own: false
   decay_reset_at: '2026-12-22T02:32:42Z'
@@ -683,10 +683,12 @@ mario64mr-vision:
   scan_declines: 0
   scan_errors: 0
   scan_kind: automated
+  scan_provider_errors: 0
   scan_refused: false
-  scan_state: behind
-  scanned_at: '2026-12-22T02:32:41Z'
-  scanned_commit: a9741449eee5d36218a777007923ca82f711abc3
+  scan_state: current
+  scan_unchanged_flags: 0
+  scanned_at: '2026-12-22T02:47:38Z'
+  scanned_commit: 1cd5e8bf08640e5e6ac30e7262abebfb6abd6bb8
   warnings: []
 mountain-64:
   archived: false
