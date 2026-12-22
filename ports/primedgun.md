@@ -6,10 +6,10 @@ Port by [@iChris4](https://github.com/iChris4)
 Start with this command, which gets exactly the code that was scanned:
 
 ```
-git clone https://github.com/iChris4/MetroidPrimePortVR && cd MetroidPrimePortVR && git checkout c3632a9a364d5534921a1b3bca98ae91be66d44f && git submodule update --init --recursive
+git clone https://github.com/iChris4/MetroidPrimePortVR && cd MetroidPrimePortVR && git checkout 65f4499668044b162866eeb6db9252672ab4a79f && git submodule update --init --recursive
 ```
 
-Then follow the [install guide](https://github.com/iChris4/MetroidPrimePortVR/blob/c3632a9a364d5534921a1b3bca98ae91be66d44f/AVP-INSTALL.md) from its build steps. Skip only its step that clones or downloads this repo, which would fetch newer code that may not have been scanned; keep every other step, including dependency downloads.
+Then follow the [install guide](https://github.com/iChris4/MetroidPrimePortVR/blob/65f4499668044b162866eeb6db9252672ab4a79f/AVP-INSTALL.md) from its build steps. Skip only its step that clones or downloads this repo, which would fetch newer code that may not have been scanned; keep every other step, including dependency downloads.
 
 | | |
 | --- | --- |
@@ -17,9 +17,9 @@ Then follow the [install guide](https://github.com/iChris4/MetroidPrimePortVR/bl
 | Status | Working: Played on a headset with PS VR2 Sense controllers \(the Frigate and beyond\) and a DualSense, per the developers. Stereo comfort, frame pacing and Joy-Con hand tracking are not yet checked there. Needs a paid developer account. Not tested by the curator. |
 | Plays as | 6DoF immersive |
 | Health | OK |
-| Scan | Scanned 2026-12-21 · 2 commits since |
-| Source (scanned) | [iChris4/MetroidPrimePortVR at c3632a9a364d](https://github.com/iChris4/MetroidPrimePortVR/tree/c3632a9a364d5534921a1b3bca98ae91be66d44f) |
-| Install guide | [AVP-INSTALL.md at c3632a9a364d](https://github.com/iChris4/MetroidPrimePortVR/blob/c3632a9a364d5534921a1b3bca98ae91be66d44f/AVP-INSTALL.md) |
+| Scan | Scanned 2026-12-22 · 0 commits since |
+| Source (scanned) | [iChris4/MetroidPrimePortVR at 65f449966804](https://github.com/iChris4/MetroidPrimePortVR/tree/65f4499668044b162866eeb6db9252672ab4a79f) |
+| Install guide | [AVP-INSTALL.md at 65f449966804](https://github.com/iChris4/MetroidPrimePortVR/blob/65f4499668044b162866eeb6db9252672ab4a79f/AVP-INSTALL.md) |
 | Repo | [iChris4/MetroidPrimePortVR](https://github.com/iChris4/MetroidPrimePortVR) |
 | License | CC0-1.0 |
 | Last commit | 2026-12-21 |

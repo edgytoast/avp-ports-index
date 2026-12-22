@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/edgytoast/avp-ports-index/main/schema/feed-v1.schema.json",
   "schema_version": "1.8.0",
   "identifier": "com.trevorbilt.avp-ports-index",
-  "generated_at": "2026-12-22T06:34:00Z",
+  "generated_at": "2026-12-22T06:53:28Z",
   "publisher": {
     "name": "trevorbilt",
     "curator": "Trevor \"Toast\"",
@@ -1261,8 +1261,8 @@
       },
       "repo_url": "https://github.com/iChris4/MetroidPrimePortVR",
       "source_ref": null,
-      "source_url": "https://github.com/iChris4/MetroidPrimePortVR/tree/c3632a9a364d5534921a1b3bca98ae91be66d44f",
-      "install_doc_url": "https://github.com/iChris4/MetroidPrimePortVR/blob/c3632a9a364d5534921a1b3bca98ae91be66d44f/AVP-INSTALL.md",
+      "source_url": "https://github.com/iChris4/MetroidPrimePortVR/tree/65f4499668044b162866eeb6db9252672ab4a79f",
+      "install_doc_url": "https://github.com/iChris4/MetroidPrimePortVR/blob/65f4499668044b162866eeb6db9252672ab4a79f/AVP-INSTALL.md",
       "install_guide": "AVP-INSTALL.md",
       "developer": {
         "name": null,
@@ -1329,11 +1329,11 @@
         "status": "ok",
         "failing_since": null
       },
-      "scanned_commit": "c3632a9a364d5534921a1b3bca98ae91be66d44f",
-      "scanned_at": "2026-12-21T11:23:11Z",
+      "scanned_commit": "65f4499668044b162866eeb6db9252672ab4a79f",
+      "scanned_at": "2026-12-22T06:53:27Z",
       "scan_kind": "automated",
-      "commits_since_scan": 2,
-      "scan_state": "behind",
+      "commits_since_scan": 0,
+      "scan_state": "current",
       "archived": false,
       "last_commit_date": "2026-12-21T14:13:29Z",
       "license": {
