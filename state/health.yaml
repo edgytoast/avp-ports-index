@@ -926,6 +926,38 @@ primedgun:
   scanned_commit: c3632a9a364d5534921a1b3bca98ae91be66d44f
   testflight: null
   warnings: []
+primedgun-echoes:
+  archived: false
+  commits_since_scan: 0
+  consecutive_failures: 0
+  curator_own: false
+  decay_reset_at: '2026-12-22T01:51:46Z'
+  failing_since: null
+  failures: []
+  flagged_commit: null
+  flagged_files: []
+  github_verified: true
+  health: ok
+  last_checked: null
+  last_commit_date: '2026-12-22T01:39:42Z'
+  license:
+    kind: open-source
+    spdx: CC0-1.0
+  outreach_issue_url: null
+  outreach_opened_at: null
+  relist_pending: false
+  rescan_after: null
+  rescan_hold: false
+  routes: []
+  scan_confidence: 92
+  scan_declines: 0
+  scan_errors: 0
+  scan_kind: automated
+  scan_refused: false
+  scan_state: current
+  scanned_at: '2026-12-22T01:51:46Z'
+  scanned_commit: 4e59cd13d22ca2d89361580e76fa635fc20142ff
+  warnings: []
 quakeavp:
   archived: false
   commits_since_scan: 0

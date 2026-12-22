@@ -278,6 +278,16 @@ primedgun:
   status: listed
   submitted_by: edgytoast
   submitted_by_id: 146565462
+primedgun-echoes:
+  by: merge
+  changed_at: '2026-12-22T01:51:46Z'
+  listed_at: '2026-12-22T01:51:46Z'
+  owner_approved: false
+  repo: https://github.com/iChris4/MetroidPrime2PortVR
+  repo_id: 1437686351
+  status: listed
+  submitted_by: edgytoast
+  submitted_by_id: 146565462
 quakeavp:
   by: merge
   changed_at: '2026-11-17T21:10:14Z'

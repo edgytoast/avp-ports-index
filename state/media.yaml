@@ -901,6 +901,30 @@ primedgun:
   screenshots: []
   skipped: []
   source: readme
+primedgun-echoes:
+  choice: null
+  collected_at: '2026-12-22T01:51:49Z'
+  commit: 4e59cd13d22ca2d89361580e76fa635fc20142ff
+  icon:
+    kind: layered
+    layers:
+    - bytes: 618993
+      format: png
+      height: 1024
+      layer: back
+      sha256: ac2f6d8f05ed48a5aa6156646a428b9313497a6d597bb07ea60be85e758b85b2
+      url: https://raw.githubusercontent.com/iChris4/MetroidPrime2PortVR/4e59cd13d22ca2d89361580e76fa635fc20142ff/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png
+      width: 1024
+    - bytes: 535162
+      format: png
+      height: 1024
+      layer: front
+      sha256: 50591663bb6f817722ee5ce02b57e0f1c10b318ae3eb2d0e3baf247709584fd4
+      url: https://raw.githubusercontent.com/iChris4/MetroidPrime2PortVR/4e59cd13d22ca2d89361580e76fa635fc20142ff/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png
+      width: 1024
+  screenshots: []
+  skipped: []
+  source: readme
 quakeavp:
   choice: de172951a687c788
   collected_at: '2026-11-17T21:10:18Z'

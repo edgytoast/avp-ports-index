@@ -490,6 +490,14 @@ events:
   kind: port
   logged: '2026-12-21T17:59:20Z'
   name: Phasmophobia VR on Apple Vision Pro
+- at: '2026-12-22T01:51:46Z'
+  developer: '@iChris4'
+  event: added
+  game: 'Metroid Prime 2: Echoes'
+  id: primedgun-echoes
+  kind: port
+  logged: '2026-12-22T01:51:50Z'
+  name: PrimedGun Echoes
 schema_version: 1
 seen:
   listed:
@@ -770,6 +778,16 @@ seen:
       name: PrimedGun 2.0
       prebuilt: false
       repo: https://github.com/iChris4/MetroidPrimePortVR
+      status: working
+      testflight: false
+      verified: false
+    primedgun-echoes:
+      developer: '@iChris4'
+      game: 'Metroid Prime 2: Echoes'
+      kind: port
+      name: PrimedGun Echoes
+      prebuilt: false
+      repo: https://github.com/iChris4/MetroidPrime2PortVR
       status: working
       testflight: false
       verified: false
