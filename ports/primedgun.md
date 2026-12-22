@@ -17,7 +17,7 @@ Then follow the [install guide](https://github.com/iChris4/MetroidPrimePortVR/bl
 | Status | Working: Played on a headset with PS VR2 Sense controllers \(the Frigate and beyond\) and a DualSense, per the developers. Stereo comfort, frame pacing and Joy-Con hand tracking are not yet checked there. Needs a paid developer account. Not tested by the curator. |
 | Plays as | 6DoF immersive |
 | Health | OK |
-| Scan | Scanned 2026-12-21 · 0 commits since |
+| Scan | Scanned 2026-12-21 · 2 commits since |
 | Source (scanned) | [iChris4/MetroidPrimePortVR at c3632a9a364d](https://github.com/iChris4/MetroidPrimePortVR/tree/c3632a9a364d5534921a1b3bca98ae91be66d44f) |
 | Install guide | [AVP-INSTALL.md at c3632a9a364d](https://github.com/iChris4/MetroidPrimePortVR/blob/c3632a9a364d5534921a1b3bca98ae91be66d44f/AVP-INSTALL.md) |
 | Repo | [iChris4/MetroidPrimePortVR](https://github.com/iChris4/MetroidPrimePortVR) |

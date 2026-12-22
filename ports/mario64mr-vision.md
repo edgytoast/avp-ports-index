@@ -31,9 +31,9 @@ Super Mario 64 in a window in your room on Apple Vision Pro: play the whole game
 
 ## Screenshots
 
-From the port's README at a9741449eee5.
+From the port's README at 1cd5e8bf0864.
 
-<img src="https://raw.githubusercontent.com/zlinoliver/mario64mr-vision/a9741449eee5d36218a777007923ca82f711abc3/media/demo.gif" alt="Reaching into the game window on Apple Vision Pro, picking Mario up and setting him down on a real floor, where he runs around" width="400">
+<img src="https://raw.githubusercontent.com/zlinoliver/mario64mr-vision/1cd5e8bf08640e5e6ac30e7262abebfb6abd6bb8/media/demo.gif" alt="Reaching into the game window on Apple Vision Pro, picking Mario up and setting him down on a real floor, where he runs around" width="400">
 
 ## Credits
 

@@ -633,8 +633,8 @@ macnativegames-totk:
   source: readme
 mario64mr-vision:
   choice: null
-  collected_at: '2026-12-22T02:32:45Z'
-  commit: a9741449eee5d36218a777007923ca82f711abc3
+  collected_at: '2026-12-22T06:34:00Z'
+  commit: 1cd5e8bf08640e5e6ac30e7262abebfb6abd6bb8
   icon: null
   screenshots:
   - alt: Reaching into the game window on Apple Vision Pro, picking Mario up and setting him down on a real floor, where he runs around
@@ -642,7 +642,7 @@ mario64mr-vision:
     format: gif
     height: 450
     sha256: 848f8a34178edb7539f148591fcf7deba17dd5a38597f2fbc65ba4ae1e26b7ff
-    url: https://raw.githubusercontent.com/zlinoliver/mario64mr-vision/a9741449eee5d36218a777007923ca82f711abc3/media/demo.gif
+    url: https://raw.githubusercontent.com/zlinoliver/mario64mr-vision/1cd5e8bf08640e5e6ac30e7262abebfb6abd6bb8/media/demo.gif
     width: 600
   skipped: []
   source: readme
