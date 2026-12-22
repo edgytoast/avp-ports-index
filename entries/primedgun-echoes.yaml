@@ -1,0 +1,47 @@
+schema_version: 1
+id: primedgun-echoes
+name: PrimedGun Echoes
+kind: port
+game:
+  title: "Metroid Prime 2: Echoes"
+  original_platform: gamecube
+  original_release_year: 2004
+repo: https://github.com/iChris4/MetroidPrime2PortVR
+developer:
+  github: iChris4
+status: working
+status_notes: "Builds, installs and starts on the headset at 90 fps; played there with PS VR2 Sense controllers, per the developer. Stereo gameplay, frame pacing, comfort and Joy-Con hand tracking not yet checked on a headset. Beta. Needs a paid developer account. Not tested by the curator."
+visionos_min: "26.0"
+input: [game-controller, hand-tracking]
+experiences: [6dof-immersive]
+install: [build]
+description: >-
+  Metroid Prime 2: Echoes in native VR, built from the PrimeDecomp Echoes decompilation with no
+  emulator: PrimedGun's 6DoF arm cannon on a Sense controller or Joy-Con, room-scale movement, and
+  look to lock-on with a gamepad. By iChris4, on Odrannnn's Echoes Unbound. Bring your own disc image.
+tags: [metroid, metroid-prime, gamecube, decompilation, vr, first-person, shooter]
+credits:
+  - name: iChris4
+    role: PrimedGun Echoes, including the Apple Vision Pro build
+    url: https://github.com/iChris4/MetroidPrime2PortVR
+  - name: Nobbie and iChris4
+    role: PrimedGun's VR experience and controls
+    url: https://github.com/iChris4/MetroidPrimePortVR
+  - name: Odrannnn
+    role: Echoes Unbound, the native port this builds on
+  - name: PrimeDecomp
+    role: The Metroid Prime 2 decompilation the game is built from
+  - name: Aurora
+    role: GameCube graphics layer
+    url: https://github.com/encounter/aurora
+  - name: Dawn
+    role: WebGPU implementation under Aurora
+    url: https://dawn.googlesource.com/dawn
+  - name: Wiicompiled VR
+    role: OpenXR and visionOS layer
+    url: https://github.com/iChris4/Wiicompiled_VR
+  - name: Nintendo and Retro Studios
+    role: Original game
+upstream:
+  - https://github.com/iChris4/MetroidPrimePortVR
+  - https://github.com/Nobbie248/PrimedGun
