@@ -1,0 +1,43 @@
+schema_version: 1
+id: nightfire
+name: NightFire
+game:
+  title: "007: NightFire"
+  original_platform: xbox
+  original_release_year: 2002
+repo: https://github.com/rebelancap/nightfire-recomp-ios
+developer:
+  github: rebelancap
+status: working
+status_notes: "3D mode needs a game controller. The developer tested with the USA disc; the European disc is accepted but not tested, and neither is split-screen multiplayer. Works only with the original Xbox version."
+visionos_min: "26.5"
+input: [game-controller]
+experiences: [2d, 3d-immersive]
+install: [build, sideload]
+description: >-
+  007: NightFire on Apple Vision Pro: the original Xbox version, statically recompiled to run
+  natively. A resizable window, or a stereoscopic 3D screen that stays put in your room, on foot and
+  behind the wheel. Bring your own original Xbox disc of the game.
+tags: [james-bond, fps, first-person, driving, xbox, static-recompilation, stereo-3d]
+media:
+  screenshots:
+    - docs/screenshots/vision-pro-the-exchange.jpg
+  icon: app/ios/icon/source.png
+credits:
+  - name: rebelancap
+    role: The iOS and visionOS port
+    url: https://github.com/rebelancap/nightfire-recomp-ios
+  - name: TGP482
+    role: The Windows port, recompiler and renderer it builds on
+    url: https://github.com/TGP482/007Nightfire-XBERecomp
+  - name: hk21x
+    role: Achievements, Unlock All Codes and controller-style work
+    url: https://github.com/hk21x/nightfire-recomp
+  - name: MoltenVK
+    role: Vulkan on Metal
+    url: https://github.com/KhronosGroup/MoltenVK
+  - name: Eurocom and Electronic Arts
+    role: Original game
+upstream:
+  - https://github.com/TGP482/007Nightfire-XBERecomp
+  - https://github.com/TGP482/XboxXBE-Recomp
