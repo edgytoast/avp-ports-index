@@ -260,7 +260,7 @@ Owner and bot fields cannot appear in entry files. This includes `owner_verified
 
 - **Location:** exactly `AVP-INSTALL.md` (case-sensitive) at the root of the linked repo by default, or the file the entry's `install_guide` names (decision 68), fetched with `GET /repos/{o}/{r}/contents/<path>?ref=<sha>`, at the same commit SHA whose tree the other checks read (the linked HEAD in the gate and health check, `linked_commit` before a rescan). An `#anchor` that no heading slugs to (GitHub's rules) is a warning, never a failure.
 - **Size:** at most 256 KB, and not empty (at least one line that isn't whitespace).
-- **Content:** free-form, with no required headings or front matter. It tells a player what they need (Mac, Xcode, headset, accounts), that they must supply their own game files and any keys, as a requirement only, how to build, and how to install on Apple Vision Pro, including signing and renewal. It never says how to obtain, dump, extract, decrypt or convert game files or keys, and names no tool for doing so: stating the requirement makes it explicit that this is the player's to do legally. The skill's template (§10.8) suggests a layout.
+- **Content:** free-form, with no required headings or front matter. It tells a player what they need (Mac, Xcode, headset, accounts), that they must supply their own game files and any keys, as a requirement only, how to build, and how to install on Apple Vision Pro, including signing and renewal. It never says how to obtain, dump, extract, decrypt or convert game files or keys: stating the requirement makes it explicit that this is the player's to do legally. A tool the port's own build or setup needs (`nsz`, for example) is listed as a dependency like any other, even if it also handles game files. The skill's template (§10.8) suggests a layout.
 - **Why `AVP-INSTALL.md`:** adding the file is how an owner acknowledges the index's requirement for clear install instructions. It passes automatically (S1-07). An owner whose README or docs already have complete instructions can set `install_guide` instead; then S1-07b routes the entry to the curator, who reads the guide against the bar above before it's listed.
 - **Reviewed once:** the curator's read happens on the entry PR that sets or changes `install_guide`; once merged, later edits to the guide in the port's repo don't route again (owner's call, 2026-11-16).
 
@@ -1082,7 +1082,7 @@ You are preparing the user's port repo so it passes the index's automated checks
 - Edit any file outside `entries/` in the index.
 - Add verification, health, scan or date fields.
 - Link to downloads of game files.
-- Say how to obtain, dump, extract, decrypt or convert game files or keys, or name tools for it. The guide states them as requirements only.
+- Say how to obtain, dump, extract, decrypt or convert game files or keys. The guide states them as requirements only. A tool the port's own build or setup needs (`nsz`, for example) is listed as a dependency like any other, even if it also handles game files.
 ```
 
 ---

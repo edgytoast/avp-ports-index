@@ -14,7 +14,7 @@
 
 You need to supply your own game files, legally obtained from a copy you own. This repository contains none.
 
-<!-- State what's required; never say how to obtain, dump, extract, decrypt or convert game files or keys, and name no tool for it. -->
+<!-- State what's required; never say how to obtain, dump, extract, decrypt or convert game files or keys. A tool the port's own build or setup needs is listed as a dependency like any other, even if it also handles game files. -->
 
 - <What's required: the game, region and version, the file format, and any keys from the same device, each as a requirement>
 - <Where to put them, with exact file or folder names>
