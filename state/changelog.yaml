@@ -498,6 +498,14 @@ events:
   kind: port
   logged: '2026-12-22T01:51:50Z'
   name: PrimedGun Echoes
+- at: '2026-12-22T02:32:42Z'
+  developer: '@zlinoliver'
+  event: added
+  game: Super Mario 64
+  id: mario64mr-vision
+  kind: port
+  logged: '2026-12-22T02:32:45Z'
+  name: Mario 64 MR Vision
 schema_version: 1
 seen:
   listed:
@@ -699,6 +707,16 @@ seen:
       prebuilt: false
       repo: https://github.com/ly05010419/MacNativeGames
       status: partially-working
+      testflight: false
+      verified: false
+    mario64mr-vision:
+      developer: '@zlinoliver'
+      game: Super Mario 64
+      kind: port
+      name: Mario 64 MR Vision
+      prebuilt: false
+      repo: https://github.com/zlinoliver/mario64mr-vision
+      status: working
       testflight: false
       verified: false
     mountain-64:

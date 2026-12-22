@@ -198,6 +198,16 @@ macnativegames-totk:
   status: listed
   submitted_by: edgytoast
   submitted_by_id: 146565462
+mario64mr-vision:
+  by: merge
+  changed_at: '2026-12-22T02:32:42Z'
+  listed_at: '2026-12-22T02:32:42Z'
+  owner_approved: false
+  repo: https://github.com/zlinoliver/mario64mr-vision
+  repo_id: 1480962052
+  status: listed
+  submitted_by: edgytoast
+  submitted_by_id: 146565462
 mountain-64:
   by: merge
   changed_at: '2026-11-16T21:17:34Z'

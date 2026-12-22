@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/edgytoast/avp-ports-index/main/schema/feed-v1.schema.json",
   "schema_version": "1.8.0",
   "identifier": "com.trevorbilt.avp-ports-index",
-  "generated_at": "2026-12-22T01:51:50Z",
+  "generated_at": "2026-12-22T02:32:45Z",
   "publisher": {
     "name": "trevorbilt",
     "curator": "Trevor \"Toast\"",
@@ -877,6 +877,112 @@
             "sha256": "34bc8b13b7bfd86c2d6328e7b84902618299899d1982533fe5785b3680661ef4",
             "url": "https://raw.githubusercontent.com/Ywach404/QuakeAVP/d953ffee02c39307e1f56e0f622830ec489ca7d3/docs/media/phaseout-occlusion.gif",
             "width": 480
+          }
+        ]
+      }
+    },
+    {
+      "id": "mario64mr-vision",
+      "name": "Mario 64 MR Vision",
+      "kind": "port",
+      "game": {
+        "title": "Super Mario 64",
+        "original_platform": "n64",
+        "original_release_year": 1996
+      },
+      "repo_url": "https://github.com/zlinoliver/mario64mr-vision",
+      "source_ref": null,
+      "source_url": "https://github.com/zlinoliver/mario64mr-vision/tree/a9741449eee5d36218a777007923ca82f711abc3",
+      "install_doc_url": "https://github.com/zlinoliver/mario64mr-vision/blob/a9741449eee5d36218a777007923ca82f711abc3/AVP-INSTALL.md",
+      "install_guide": "AVP-INSTALL.md",
+      "developer": {
+        "name": null,
+        "github": "zlinoliver",
+        "url": null,
+        "github_verified": true
+      },
+      "credits": [
+        {
+          "name": "zlinoliver",
+          "role": "Mario 64 MR Vision, the visionOS port",
+          "url": "https://github.com/zlinoliver/mario64mr-vision"
+        },
+        {
+          "name": "Lucas Martinic",
+          "role": "Mario 64 MR, the game, room-carry and diorama design it runs",
+          "url": "https://github.com/lucas-martinic/mario64mr"
+        },
+        {
+          "name": "Nintendo",
+          "role": "Original game",
+          "url": null
+        }
+      ],
+      "upstream": [
+        "https://github.com/lucas-martinic/mario64mr"
+      ],
+      "self_reported_status": "working",
+      "status_notes": "The developer plays it on an M5 Vision Pro with a PlayStation VR2 Sense controller. Other controllers, the level Restart button and loading a save after a star haven't been tried on a headset yet. Not tested by the curator.",
+      "owner_verified": {
+        "verified": false,
+        "verified_on": null,
+        "verified_commit": null
+      },
+      "trust_tier": "working",
+      "curator_own": false,
+      "health": {
+        "status": "ok",
+        "failing_since": null
+      },
+      "scanned_commit": "a9741449eee5d36218a777007923ca82f711abc3",
+      "scanned_at": "2026-12-22T02:32:41Z",
+      "scan_kind": "automated",
+      "commits_since_scan": 1,
+      "scan_state": "behind",
+      "archived": false,
+      "last_commit_date": "2026-12-22T02:14:50Z",
+      "license": {
+        "kind": "custom",
+        "spdx": null
+      },
+      "visionos_min": "26.0",
+      "input": [
+        "game-controller",
+        "hand-tracking"
+      ],
+      "experiences": [
+        "2d",
+        "3d-immersive",
+        "3d-tabletop"
+      ],
+      "install": [
+        "build"
+      ],
+      "tags": [
+        "super-mario-64",
+        "mario",
+        "nintendo",
+        "n64",
+        "platformer",
+        "mixed-reality",
+        "decompilation",
+        "hand-tracking"
+      ],
+      "description": "Super Mario 64 in a window in your room on Apple Vision Pro: play the whole game with a controller, then reach in, pull Mario out and set him down on your real floor or table, where he runs five floor courses or ones you build. Built from your own US ROM; a native port of Mario 64 MR.",
+      "page_url": "https://github.com/edgytoast/avp-ports-index/blob/main/ports/mario64mr-vision.md",
+      "media": {
+        "commit": "a9741449eee5d36218a777007923ca82f711abc3",
+        "source": "readme",
+        "icon": null,
+        "screenshots": [
+          {
+            "alt": "Reaching into the game window on Apple Vision Pro, picking Mario up and setting him down on a real floor, where he runs around",
+            "bytes": 7281314,
+            "format": "gif",
+            "height": 450,
+            "sha256": "848f8a34178edb7539f148591fcf7deba17dd5a38597f2fbc65ba4ae1e26b7ff",
+            "url": "https://raw.githubusercontent.com/zlinoliver/mario64mr-vision/a9741449eee5d36218a777007923ca82f711abc3/media/demo.gif",
+            "width": 600
           }
         ]
       }

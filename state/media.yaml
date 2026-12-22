@@ -631,6 +631,21 @@ macnativegames-totk:
   - reason: not this repo's file or a GitHub attachment
     src: https://api.star-history.com/chart?repos=ly05010419/MacNativeGames&type=date&legend=bottom-right
   source: readme
+mario64mr-vision:
+  choice: null
+  collected_at: '2026-12-22T02:32:45Z'
+  commit: a9741449eee5d36218a777007923ca82f711abc3
+  icon: null
+  screenshots:
+  - alt: Reaching into the game window on Apple Vision Pro, picking Mario up and setting him down on a real floor, where he runs around
+    bytes: 7281314
+    format: gif
+    height: 450
+    sha256: 848f8a34178edb7539f148591fcf7deba17dd5a38597f2fbc65ba4ae1e26b7ff
+    url: https://raw.githubusercontent.com/zlinoliver/mario64mr-vision/a9741449eee5d36218a777007923ca82f711abc3/media/demo.gif
+    width: 600
+  skipped: []
+  source: readme
 mountain-64:
   choice: e3b26766f743ea45
   collected_at: '2026-11-16T21:17:38Z'
