@@ -22,4 +22,4 @@ You are preparing the user's port repo so it passes the index's automated checks
 - Edit any file outside `entries/` in the index.
 - Add verification, health, scan or date fields.
 - Link to downloads of game files.
-- Say how to obtain, dump, extract, decrypt or convert game files or keys, or name tools for it. The guide states them as requirements only.
+- Say how to obtain, dump, extract, decrypt or convert game files or keys. The guide states them as requirements only. A tool the port's own build or setup needs (`nsz`, for example) is listed as a dependency like any other, even if it also handles game files.
