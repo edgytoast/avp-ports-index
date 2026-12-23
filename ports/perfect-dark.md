@@ -17,13 +17,13 @@ Then follow the [install guide](https://github.com/edgytoast/perfect-dark-ios/bl
 | Status | Working |
 | Plays as | 2D, 3D immersive |
 | Health | OK |
-| Scan | Scanned 2026-11-29 · 0 commits since |
+| Scan | Scanned 2026-11-29 · 2 commits since |
 | Source (scanned) | [edgytoast/perfect-dark-ios at 1447b0d20ea3](https://github.com/edgytoast/perfect-dark-ios/tree/1447b0d20ea35a16feeb10b3b466fefd645b18cf) |
 | Install guide | [AVP-INSTALL.md at 1447b0d20ea3](https://github.com/edgytoast/perfect-dark-ios/blob/1447b0d20ea35a16feeb10b3b466fefd645b18cf/AVP-INSTALL.md) |
 | Prebuilt app | The developer publishes an app you can sideload; see their repo. The index's safety check covers the source code, not the app. |
 | Repo | [edgytoast/perfect-dark-ios](https://github.com/edgytoast/perfect-dark-ios) |
 | License | Custom license |
-| Last commit | 2026-11-28 |
+| Last commit | 2026-12-22 |
 | visionOS | 26.0 or later |
 | Input | game controller |
 | Tags | fps, first-person, n64, decompilation, stereo-3d, dabs-mod, xbla |

@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/edgytoast/avp-ports-index/main/schema/feed-v1.schema.json",
   "schema_version": "1.8.0",
   "identifier": "com.trevorbilt.avp-ports-index",
-  "generated_at": "2026-12-23T03:00:49Z",
+  "generated_at": "2026-12-23T06:34:35Z",
   "publisher": {
     "name": "trevorbilt",
     "curator": "Trevor \"Toast\"",
@@ -979,6 +979,442 @@
       "media": null
     },
     {
+      "id": "primedgun-echoes",
+      "name": "PrimedGun Echoes",
+      "kind": "port",
+      "game": {
+        "title": "Metroid Prime 2: Echoes",
+        "original_platform": "gamecube",
+        "original_release_year": 2004
+      },
+      "repo_url": "https://github.com/iChris4/MetroidPrime2PortVR",
+      "source_ref": null,
+      "source_url": "https://github.com/iChris4/MetroidPrime2PortVR/tree/4e59cd13d22ca2d89361580e76fa635fc20142ff",
+      "install_doc_url": "https://github.com/iChris4/MetroidPrime2PortVR/blob/4e59cd13d22ca2d89361580e76fa635fc20142ff/AVP-INSTALL.md",
+      "install_guide": "AVP-INSTALL.md",
+      "developer": {
+        "name": null,
+        "github": "iChris4",
+        "url": null,
+        "github_verified": true
+      },
+      "credits": [
+        {
+          "name": "iChris4",
+          "role": "PrimedGun Echoes, including the Apple Vision Pro build",
+          "url": "https://github.com/iChris4/MetroidPrime2PortVR"
+        },
+        {
+          "name": "Nobbie and iChris4",
+          "role": "PrimedGun's VR experience and controls",
+          "url": "https://github.com/iChris4/MetroidPrimePortVR"
+        },
+        {
+          "name": "Odrannnn",
+          "role": "Echoes Unbound, the native port this builds on",
+          "url": null
+        },
+        {
+          "name": "PrimeDecomp",
+          "role": "The Metroid Prime 2 decompilation the game is built from",
+          "url": null
+        },
+        {
+          "name": "Aurora",
+          "role": "GameCube graphics layer",
+          "url": "https://github.com/encounter/aurora"
+        },
+        {
+          "name": "Dawn",
+          "role": "WebGPU implementation under Aurora",
+          "url": "https://dawn.googlesource.com/dawn"
+        },
+        {
+          "name": "Wiicompiled VR",
+          "role": "OpenXR and visionOS layer",
+          "url": "https://github.com/iChris4/Wiicompiled_VR"
+        },
+        {
+          "name": "Nintendo and Retro Studios",
+          "role": "Original game",
+          "url": null
+        }
+      ],
+      "upstream": [
+        "https://github.com/iChris4/MetroidPrimePortVR",
+        "https://github.com/Nobbie248/PrimedGun"
+      ],
+      "self_reported_status": "working",
+      "status_notes": "Builds, installs and starts on the headset at 90 fps; played there with PS VR2 Sense controllers, per the developer. Stereo gameplay, frame pacing, comfort and Joy-Con hand tracking not yet checked on a headset. Beta. Needs a paid developer account. Not tested by the curator.",
+      "owner_verified": {
+        "verified": false,
+        "verified_on": null,
+        "verified_commit": null
+      },
+      "trust_tier": "working",
+      "curator_own": false,
+      "health": {
+        "status": "ok",
+        "failing_since": null
+      },
+      "scanned_commit": "4e59cd13d22ca2d89361580e76fa635fc20142ff",
+      "scanned_at": "2026-12-22T01:51:46Z",
+      "scan_kind": "automated",
+      "commits_since_scan": 8,
+      "scan_state": "behind",
+      "archived": false,
+      "last_commit_date": "2026-12-22T21:13:56Z",
+      "license": {
+        "kind": "open-source",
+        "spdx": "CC0-1.0"
+      },
+      "visionos_min": "26.0",
+      "input": [
+        "game-controller",
+        "hand-tracking"
+      ],
+      "experiences": [
+        "6dof-immersive"
+      ],
+      "install": [
+        "build"
+      ],
+      "tags": [
+        "metroid",
+        "metroid-prime",
+        "gamecube",
+        "decompilation",
+        "vr",
+        "first-person",
+        "shooter"
+      ],
+      "description": "Metroid Prime 2: Echoes in native VR, built from the PrimeDecomp Echoes decompilation with no emulator: PrimedGun's 6DoF arm cannon on a Sense controller or Joy-Con, room-scale movement, and look to lock-on with a gamepad. By iChris4, on Odrannnn's Echoes Unbound. Bring your own disc image.",
+      "page_url": "https://github.com/edgytoast/avp-ports-index/blob/main/ports/primedgun-echoes.md",
+      "media": {
+        "commit": "4e59cd13d22ca2d89361580e76fa635fc20142ff",
+        "source": "readme",
+        "icon": {
+          "kind": "layered",
+          "layers": [
+            {
+              "bytes": 618993,
+              "format": "png",
+              "height": 1024,
+              "layer": "back",
+              "sha256": "ac2f6d8f05ed48a5aa6156646a428b9313497a6d597bb07ea60be85e758b85b2",
+              "url": "https://raw.githubusercontent.com/iChris4/MetroidPrime2PortVR/4e59cd13d22ca2d89361580e76fa635fc20142ff/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png",
+              "width": 1024
+            },
+            {
+              "bytes": 535162,
+              "format": "png",
+              "height": 1024,
+              "layer": "front",
+              "sha256": "50591663bb6f817722ee5ce02b57e0f1c10b318ae3eb2d0e3baf247709584fd4",
+              "url": "https://raw.githubusercontent.com/iChris4/MetroidPrime2PortVR/4e59cd13d22ca2d89361580e76fa635fc20142ff/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png",
+              "width": 1024
+            }
+          ]
+        },
+        "screenshots": []
+      }
+    },
+    {
+      "id": "primedgun",
+      "name": "PrimedGun 2.0",
+      "kind": "port",
+      "game": {
+        "title": "Metroid Prime",
+        "original_platform": "gamecube",
+        "original_release_year": 2002
+      },
+      "repo_url": "https://github.com/iChris4/MetroidPrimePortVR",
+      "source_ref": null,
+      "source_url": "https://github.com/iChris4/MetroidPrimePortVR/tree/65f4499668044b162866eeb6db9252672ab4a79f",
+      "install_doc_url": "https://github.com/iChris4/MetroidPrimePortVR/blob/65f4499668044b162866eeb6db9252672ab4a79f/AVP-INSTALL.md",
+      "install_guide": "AVP-INSTALL.md",
+      "developer": {
+        "name": null,
+        "github": "iChris4",
+        "url": null,
+        "github_verified": true
+      },
+      "credits": [
+        {
+          "name": "Nobbie and iChris4",
+          "role": "PrimedGun 2.0, including the Apple Vision Pro build",
+          "url": "https://github.com/iChris4/MetroidPrimePortVR"
+        },
+        {
+          "name": "Nobbie",
+          "role": "The original PrimedGun",
+          "url": "https://github.com/Nobbie248/PrimedGun"
+        },
+        {
+          "name": "PrimeDecomp",
+          "role": "The Metroid Prime decompilation the game is built from",
+          "url": null
+        },
+        {
+          "name": "Odran's MetroidPrimePort",
+          "role": "Native port the engine builds on",
+          "url": null
+        },
+        {
+          "name": "Aurora",
+          "role": "GameCube graphics layer",
+          "url": "https://github.com/encounter/aurora"
+        },
+        {
+          "name": "Dawn",
+          "role": "WebGPU implementation under Aurora",
+          "url": "https://dawn.googlesource.com/dawn"
+        },
+        {
+          "name": "Wiicompiled VR",
+          "role": "OpenXR and visionOS layer",
+          "url": "https://github.com/iChris4/Wiicompiled_VR"
+        },
+        {
+          "name": "Nintendo and Retro Studios",
+          "role": "Original game",
+          "url": null
+        }
+      ],
+      "upstream": [
+        "https://github.com/Nobbie248/PrimedGun",
+        "https://github.com/iChris4/Wiicompiled_VR"
+      ],
+      "self_reported_status": "working",
+      "status_notes": "Played on a headset with PS VR2 Sense controllers (the Frigate and beyond) and a DualSense, per the developers. Stereo comfort, frame pacing and Joy-Con hand tracking are not yet checked there. Needs a paid developer account. Not tested by the curator.",
+      "owner_verified": {
+        "verified": false,
+        "verified_on": null,
+        "verified_commit": null
+      },
+      "trust_tier": "working",
+      "curator_own": false,
+      "health": {
+        "status": "ok",
+        "failing_since": null
+      },
+      "scanned_commit": "65f4499668044b162866eeb6db9252672ab4a79f",
+      "scanned_at": "2026-12-22T06:53:27Z",
+      "scan_kind": "automated",
+      "commits_since_scan": 6,
+      "scan_state": "behind",
+      "archived": false,
+      "last_commit_date": "2026-12-22T21:13:52Z",
+      "license": {
+        "kind": "open-source",
+        "spdx": "CC0-1.0"
+      },
+      "visionos_min": "26.0",
+      "input": [
+        "game-controller",
+        "hand-tracking"
+      ],
+      "experiences": [
+        "6dof-immersive"
+      ],
+      "install": [
+        "build"
+      ],
+      "tags": [
+        "metroid",
+        "metroid-prime",
+        "gamecube",
+        "decompilation",
+        "vr",
+        "first-person",
+        "shooter"
+      ],
+      "description": "Metroid Prime in native VR, built from the PrimeDecomp decompilation with no emulator: a 6DoF arm cannon that follows your Sense controller or Joy-Con, room-scale movement, and randomizer and Archipelago support. By Nobbie and iChris4. Bring your own disc image.",
+      "page_url": "https://github.com/edgytoast/avp-ports-index/blob/main/ports/primedgun.md",
+      "media": {
+        "commit": "65f4499668044b162866eeb6db9252672ab4a79f",
+        "source": "readme",
+        "icon": {
+          "kind": "layered",
+          "layers": [
+            {
+              "bytes": 594089,
+              "format": "png",
+              "height": 1024,
+              "layer": "back",
+              "sha256": "f3012a4c682e1c2dc1f5d30098dc6073092b994b2b2fa0ced8199da0339706ad",
+              "url": "https://raw.githubusercontent.com/iChris4/MetroidPrimePortVR/65f4499668044b162866eeb6db9252672ab4a79f/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png",
+              "width": 1024
+            },
+            {
+              "bytes": 535162,
+              "format": "png",
+              "height": 1024,
+              "layer": "front",
+              "sha256": "50591663bb6f817722ee5ce02b57e0f1c10b318ae3eb2d0e3baf247709584fd4",
+              "url": "https://raw.githubusercontent.com/iChris4/MetroidPrimePortVR/65f4499668044b162866eeb6db9252672ab4a79f/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png",
+              "width": 1024
+            }
+          ]
+        },
+        "screenshots": []
+      }
+    },
+    {
+      "id": "perfect-dark",
+      "name": "Perfect Dark",
+      "kind": "port",
+      "game": {
+        "title": "Perfect Dark",
+        "original_platform": "n64",
+        "original_release_year": 2000
+      },
+      "repo_url": "https://github.com/edgytoast/perfect-dark-ios",
+      "source_ref": null,
+      "source_url": "https://github.com/edgytoast/perfect-dark-ios/tree/1447b0d20ea35a16feeb10b3b466fefd645b18cf",
+      "install_doc_url": "https://github.com/edgytoast/perfect-dark-ios/blob/1447b0d20ea35a16feeb10b3b466fefd645b18cf/AVP-INSTALL.md",
+      "install_guide": "AVP-INSTALL.md",
+      "developer": {
+        "name": null,
+        "github": "rebelancap",
+        "url": null,
+        "github_verified": false
+      },
+      "credits": [
+        {
+          "name": "rebelancap",
+          "role": "The iOS and visionOS port",
+          "url": "https://github.com/rebelancap/perfect-dark-ios"
+        },
+        {
+          "name": "Trevorbilt",
+          "role": "Install guide and AVP Ports Index listing",
+          "url": "https://trevorbilt.com"
+        },
+        {
+          "name": "DabDavis",
+          "role": "Dab's Mod, the fork this port is built on",
+          "url": "https://github.com/DabDavis/perfect-dark-dabs-mod"
+        },
+        {
+          "name": "Perfect Dark PC port",
+          "role": "Platform layer, Fast3D renderer and CLI",
+          "url": "https://github.com/perfect-dark-pc-port/perfect_dark"
+        },
+        {
+          "name": "n64decomp",
+          "role": "Perfect Dark decompilation",
+          "url": "https://github.com/n64decomp/perfect_dark"
+        },
+        {
+          "name": "ANGLE",
+          "role": "OpenGL ES on Metal",
+          "url": "https://chromium.googlesource.com/angle/angle"
+        },
+        {
+          "name": "SDL2",
+          "role": "Windowing, input and audio",
+          "url": "https://libsdl.org"
+        },
+        {
+          "name": "Rare / Microsoft",
+          "role": "Original game",
+          "url": null
+        }
+      ],
+      "upstream": [
+        "https://github.com/rebelancap/perfect-dark-ios",
+        "https://github.com/DabDavis/perfect-dark-dabs-mod",
+        "https://github.com/perfect-dark-pc-port/perfect_dark",
+        "https://github.com/n64decomp/perfect_dark"
+      ],
+      "self_reported_status": "working",
+      "status_notes": null,
+      "owner_verified": {
+        "verified": false,
+        "verified_on": null,
+        "verified_commit": null
+      },
+      "trust_tier": "working",
+      "curator_own": false,
+      "health": {
+        "status": "ok",
+        "failing_since": null
+      },
+      "scanned_commit": "1447b0d20ea35a16feeb10b3b466fefd645b18cf",
+      "scanned_at": "2026-11-29T06:52:37Z",
+      "scan_kind": "automated",
+      "commits_since_scan": 2,
+      "scan_state": "behind",
+      "archived": false,
+      "last_commit_date": "2026-12-22T06:34:48Z",
+      "license": {
+        "kind": "custom",
+        "spdx": null
+      },
+      "visionos_min": "26.0",
+      "input": [
+        "game-controller"
+      ],
+      "experiences": [
+        "2d",
+        "3d-immersive"
+      ],
+      "install": [
+        "build",
+        "sideload"
+      ],
+      "tags": [
+        "fps",
+        "first-person",
+        "n64",
+        "decompilation",
+        "stereo-3d",
+        "dabs-mod",
+        "xbla"
+      ],
+      "description": "Perfect Dark on Apple Vision Pro: the decompilation through the PC port and Dab's Mod, on Metal. A 2D window or a stereoscopic 3D screen in your room, with optional Xbox 360 (XBLA) art and GoldenEye 007 (GE Plus) from your own copies. Bring your own ROM. Listed from a copy with an install guide.",
+      "page_url": "https://github.com/edgytoast/avp-ports-index/blob/main/ports/perfect-dark.md",
+      "media": {
+        "commit": "1447b0d20ea35a16feeb10b3b466fefd645b18cf",
+        "source": "readme",
+        "icon": {
+          "kind": "layered",
+          "layers": [
+            {
+              "bytes": 6489,
+              "format": "png",
+              "height": 1024,
+              "layer": "back",
+              "sha256": "cd35d58f304b8d8fad68411d5b2fb0f210d656a61d07c87f3b62086981ec2bec",
+              "url": "https://raw.githubusercontent.com/edgytoast/perfect-dark-ios/1447b0d20ea35a16feeb10b3b466fefd645b18cf/app/ios/Assets-visionos.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/img.png",
+              "width": 1024
+            },
+            {
+              "bytes": 176421,
+              "format": "png",
+              "height": 1024,
+              "layer": "front",
+              "sha256": "caf8c14e1c24936f3fd449db79e5758953d72d13f60bbb9d91c6644c3c514bc8",
+              "url": "https://raw.githubusercontent.com/edgytoast/perfect-dark-ios/1447b0d20ea35a16feeb10b3b466fefd645b18cf/app/ios/Assets-visionos.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/img.png",
+              "width": 1024
+            }
+          ]
+        },
+        "screenshots": [
+          {
+            "alt": "Perfect Dark on Apple Vision Pro — Air Base, XBLA art",
+            "bytes": 312480,
+            "format": "jpeg",
+            "height": 1080,
+            "sha256": "da78a15556401ef1bccf64c8b37581ac48699681b8922b9ccb86b96ee23724bd",
+            "url": "https://raw.githubusercontent.com/edgytoast/perfect-dark-ios/1447b0d20ea35a16feeb10b3b466fefd645b18cf/docs/screenshots/vision-pro-airbase-xbla.jpg",
+            "width": 1920
+          }
+        ]
+      }
+    },
+    {
       "id": "slashplayed",
       "name": "Slashplayed",
       "kind": "port",
@@ -1187,147 +1623,6 @@
       }
     },
     {
-      "id": "primedgun-echoes",
-      "name": "PrimedGun Echoes",
-      "kind": "port",
-      "game": {
-        "title": "Metroid Prime 2: Echoes",
-        "original_platform": "gamecube",
-        "original_release_year": 2004
-      },
-      "repo_url": "https://github.com/iChris4/MetroidPrime2PortVR",
-      "source_ref": null,
-      "source_url": "https://github.com/iChris4/MetroidPrime2PortVR/tree/4e59cd13d22ca2d89361580e76fa635fc20142ff",
-      "install_doc_url": "https://github.com/iChris4/MetroidPrime2PortVR/blob/4e59cd13d22ca2d89361580e76fa635fc20142ff/AVP-INSTALL.md",
-      "install_guide": "AVP-INSTALL.md",
-      "developer": {
-        "name": null,
-        "github": "iChris4",
-        "url": null,
-        "github_verified": true
-      },
-      "credits": [
-        {
-          "name": "iChris4",
-          "role": "PrimedGun Echoes, including the Apple Vision Pro build",
-          "url": "https://github.com/iChris4/MetroidPrime2PortVR"
-        },
-        {
-          "name": "Nobbie and iChris4",
-          "role": "PrimedGun's VR experience and controls",
-          "url": "https://github.com/iChris4/MetroidPrimePortVR"
-        },
-        {
-          "name": "Odrannnn",
-          "role": "Echoes Unbound, the native port this builds on",
-          "url": null
-        },
-        {
-          "name": "PrimeDecomp",
-          "role": "The Metroid Prime 2 decompilation the game is built from",
-          "url": null
-        },
-        {
-          "name": "Aurora",
-          "role": "GameCube graphics layer",
-          "url": "https://github.com/encounter/aurora"
-        },
-        {
-          "name": "Dawn",
-          "role": "WebGPU implementation under Aurora",
-          "url": "https://dawn.googlesource.com/dawn"
-        },
-        {
-          "name": "Wiicompiled VR",
-          "role": "OpenXR and visionOS layer",
-          "url": "https://github.com/iChris4/Wiicompiled_VR"
-        },
-        {
-          "name": "Nintendo and Retro Studios",
-          "role": "Original game",
-          "url": null
-        }
-      ],
-      "upstream": [
-        "https://github.com/iChris4/MetroidPrimePortVR",
-        "https://github.com/Nobbie248/PrimedGun"
-      ],
-      "self_reported_status": "working",
-      "status_notes": "Builds, installs and starts on the headset at 90 fps; played there with PS VR2 Sense controllers, per the developer. Stereo gameplay, frame pacing, comfort and Joy-Con hand tracking not yet checked on a headset. Beta. Needs a paid developer account. Not tested by the curator.",
-      "owner_verified": {
-        "verified": false,
-        "verified_on": null,
-        "verified_commit": null
-      },
-      "trust_tier": "working",
-      "curator_own": false,
-      "health": {
-        "status": "ok",
-        "failing_since": null
-      },
-      "scanned_commit": "4e59cd13d22ca2d89361580e76fa635fc20142ff",
-      "scanned_at": "2026-12-22T01:51:46Z",
-      "scan_kind": "automated",
-      "commits_since_scan": 0,
-      "scan_state": "current",
-      "archived": false,
-      "last_commit_date": "2026-12-22T01:39:42Z",
-      "license": {
-        "kind": "open-source",
-        "spdx": "CC0-1.0"
-      },
-      "visionos_min": "26.0",
-      "input": [
-        "game-controller",
-        "hand-tracking"
-      ],
-      "experiences": [
-        "6dof-immersive"
-      ],
-      "install": [
-        "build"
-      ],
-      "tags": [
-        "metroid",
-        "metroid-prime",
-        "gamecube",
-        "decompilation",
-        "vr",
-        "first-person",
-        "shooter"
-      ],
-      "description": "Metroid Prime 2: Echoes in native VR, built from the PrimeDecomp Echoes decompilation with no emulator: PrimedGun's 6DoF arm cannon on a Sense controller or Joy-Con, room-scale movement, and look to lock-on with a gamepad. By iChris4, on Odrannnn's Echoes Unbound. Bring your own disc image.",
-      "page_url": "https://github.com/edgytoast/avp-ports-index/blob/main/ports/primedgun-echoes.md",
-      "media": {
-        "commit": "4e59cd13d22ca2d89361580e76fa635fc20142ff",
-        "source": "readme",
-        "icon": {
-          "kind": "layered",
-          "layers": [
-            {
-              "bytes": 618993,
-              "format": "png",
-              "height": 1024,
-              "layer": "back",
-              "sha256": "ac2f6d8f05ed48a5aa6156646a428b9313497a6d597bb07ea60be85e758b85b2",
-              "url": "https://raw.githubusercontent.com/iChris4/MetroidPrime2PortVR/4e59cd13d22ca2d89361580e76fa635fc20142ff/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png",
-              "width": 1024
-            },
-            {
-              "bytes": 535162,
-              "format": "png",
-              "height": 1024,
-              "layer": "front",
-              "sha256": "50591663bb6f817722ee5ce02b57e0f1c10b318ae3eb2d0e3baf247709584fd4",
-              "url": "https://raw.githubusercontent.com/iChris4/MetroidPrime2PortVR/4e59cd13d22ca2d89361580e76fa635fc20142ff/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png",
-              "width": 1024
-            }
-          ]
-        },
-        "screenshots": []
-      }
-    },
-    {
       "id": "daytona-vision",
       "name": "Daytona Vision",
       "kind": "port",
@@ -1442,147 +1737,6 @@
               "layer": "front",
               "sha256": "bc5dedeb804d77c3750fa8fb91bd65509181043e0c1d83a7e2b16343c141b87f",
               "url": "https://raw.githubusercontent.com/edgytoast/daytona-vision/0c0ccbb37f7f2f9d71009f12f54016e81adb9b85/DaytonaVision/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png",
-              "width": 1024
-            }
-          ]
-        },
-        "screenshots": []
-      }
-    },
-    {
-      "id": "primedgun",
-      "name": "PrimedGun 2.0",
-      "kind": "port",
-      "game": {
-        "title": "Metroid Prime",
-        "original_platform": "gamecube",
-        "original_release_year": 2002
-      },
-      "repo_url": "https://github.com/iChris4/MetroidPrimePortVR",
-      "source_ref": null,
-      "source_url": "https://github.com/iChris4/MetroidPrimePortVR/tree/65f4499668044b162866eeb6db9252672ab4a79f",
-      "install_doc_url": "https://github.com/iChris4/MetroidPrimePortVR/blob/65f4499668044b162866eeb6db9252672ab4a79f/AVP-INSTALL.md",
-      "install_guide": "AVP-INSTALL.md",
-      "developer": {
-        "name": null,
-        "github": "iChris4",
-        "url": null,
-        "github_verified": true
-      },
-      "credits": [
-        {
-          "name": "Nobbie and iChris4",
-          "role": "PrimedGun 2.0, including the Apple Vision Pro build",
-          "url": "https://github.com/iChris4/MetroidPrimePortVR"
-        },
-        {
-          "name": "Nobbie",
-          "role": "The original PrimedGun",
-          "url": "https://github.com/Nobbie248/PrimedGun"
-        },
-        {
-          "name": "PrimeDecomp",
-          "role": "The Metroid Prime decompilation the game is built from",
-          "url": null
-        },
-        {
-          "name": "Odran's MetroidPrimePort",
-          "role": "Native port the engine builds on",
-          "url": null
-        },
-        {
-          "name": "Aurora",
-          "role": "GameCube graphics layer",
-          "url": "https://github.com/encounter/aurora"
-        },
-        {
-          "name": "Dawn",
-          "role": "WebGPU implementation under Aurora",
-          "url": "https://dawn.googlesource.com/dawn"
-        },
-        {
-          "name": "Wiicompiled VR",
-          "role": "OpenXR and visionOS layer",
-          "url": "https://github.com/iChris4/Wiicompiled_VR"
-        },
-        {
-          "name": "Nintendo and Retro Studios",
-          "role": "Original game",
-          "url": null
-        }
-      ],
-      "upstream": [
-        "https://github.com/Nobbie248/PrimedGun",
-        "https://github.com/iChris4/Wiicompiled_VR"
-      ],
-      "self_reported_status": "working",
-      "status_notes": "Played on a headset with PS VR2 Sense controllers (the Frigate and beyond) and a DualSense, per the developers. Stereo comfort, frame pacing and Joy-Con hand tracking are not yet checked there. Needs a paid developer account. Not tested by the curator.",
-      "owner_verified": {
-        "verified": false,
-        "verified_on": null,
-        "verified_commit": null
-      },
-      "trust_tier": "working",
-      "curator_own": false,
-      "health": {
-        "status": "ok",
-        "failing_since": null
-      },
-      "scanned_commit": "65f4499668044b162866eeb6db9252672ab4a79f",
-      "scanned_at": "2026-12-22T06:53:27Z",
-      "scan_kind": "automated",
-      "commits_since_scan": 0,
-      "scan_state": "current",
-      "archived": false,
-      "last_commit_date": "2026-12-21T14:13:29Z",
-      "license": {
-        "kind": "open-source",
-        "spdx": "CC0-1.0"
-      },
-      "visionos_min": "26.0",
-      "input": [
-        "game-controller",
-        "hand-tracking"
-      ],
-      "experiences": [
-        "6dof-immersive"
-      ],
-      "install": [
-        "build"
-      ],
-      "tags": [
-        "metroid",
-        "metroid-prime",
-        "gamecube",
-        "decompilation",
-        "vr",
-        "first-person",
-        "shooter"
-      ],
-      "description": "Metroid Prime in native VR, built from the PrimeDecomp decompilation with no emulator: a 6DoF arm cannon that follows your Sense controller or Joy-Con, room-scale movement, and randomizer and Archipelago support. By Nobbie and iChris4. Bring your own disc image.",
-      "page_url": "https://github.com/edgytoast/avp-ports-index/blob/main/ports/primedgun.md",
-      "media": {
-        "commit": "65f4499668044b162866eeb6db9252672ab4a79f",
-        "source": "readme",
-        "icon": {
-          "kind": "layered",
-          "layers": [
-            {
-              "bytes": 594089,
-              "format": "png",
-              "height": 1024,
-              "layer": "back",
-              "sha256": "f3012a4c682e1c2dc1f5d30098dc6073092b994b2b2fa0ced8199da0339706ad",
-              "url": "https://raw.githubusercontent.com/iChris4/MetroidPrimePortVR/65f4499668044b162866eeb6db9252672ab4a79f/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png",
-              "width": 1024
-            },
-            {
-              "bytes": 535162,
-              "format": "png",
-              "height": 1024,
-              "layer": "front",
-              "sha256": "50591663bb6f817722ee5ce02b57e0f1c10b318ae3eb2d0e3baf247709584fd4",
-              "url": "https://raw.githubusercontent.com/iChris4/MetroidPrimePortVR/65f4499668044b162866eeb6db9252672ab4a79f/visionos/App/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png",
               "width": 1024
             }
           ]
@@ -3279,160 +3433,6 @@
             "sha256": "8c4c7ab51ac2ebbcf803f82e366e226a59ce8af0fcfef6b6517cf5e6747e8668",
             "url": "https://raw.githubusercontent.com/iChris4/Wiicompiled_VR/df362e054fc73c6647e9251f0d8bb39b5038ff20/docs/images/wiicompiled-vr-logo.png",
             "width": 4190
-          }
-        ]
-      }
-    },
-    {
-      "id": "perfect-dark",
-      "name": "Perfect Dark",
-      "kind": "port",
-      "game": {
-        "title": "Perfect Dark",
-        "original_platform": "n64",
-        "original_release_year": 2000
-      },
-      "repo_url": "https://github.com/edgytoast/perfect-dark-ios",
-      "source_ref": null,
-      "source_url": "https://github.com/edgytoast/perfect-dark-ios/tree/1447b0d20ea35a16feeb10b3b466fefd645b18cf",
-      "install_doc_url": "https://github.com/edgytoast/perfect-dark-ios/blob/1447b0d20ea35a16feeb10b3b466fefd645b18cf/AVP-INSTALL.md",
-      "install_guide": "AVP-INSTALL.md",
-      "developer": {
-        "name": null,
-        "github": "rebelancap",
-        "url": null,
-        "github_verified": false
-      },
-      "credits": [
-        {
-          "name": "rebelancap",
-          "role": "The iOS and visionOS port",
-          "url": "https://github.com/rebelancap/perfect-dark-ios"
-        },
-        {
-          "name": "Trevorbilt",
-          "role": "Install guide and AVP Ports Index listing",
-          "url": "https://trevorbilt.com"
-        },
-        {
-          "name": "DabDavis",
-          "role": "Dab's Mod, the fork this port is built on",
-          "url": "https://github.com/DabDavis/perfect-dark-dabs-mod"
-        },
-        {
-          "name": "Perfect Dark PC port",
-          "role": "Platform layer, Fast3D renderer and CLI",
-          "url": "https://github.com/perfect-dark-pc-port/perfect_dark"
-        },
-        {
-          "name": "n64decomp",
-          "role": "Perfect Dark decompilation",
-          "url": "https://github.com/n64decomp/perfect_dark"
-        },
-        {
-          "name": "ANGLE",
-          "role": "OpenGL ES on Metal",
-          "url": "https://chromium.googlesource.com/angle/angle"
-        },
-        {
-          "name": "SDL2",
-          "role": "Windowing, input and audio",
-          "url": "https://libsdl.org"
-        },
-        {
-          "name": "Rare / Microsoft",
-          "role": "Original game",
-          "url": null
-        }
-      ],
-      "upstream": [
-        "https://github.com/rebelancap/perfect-dark-ios",
-        "https://github.com/DabDavis/perfect-dark-dabs-mod",
-        "https://github.com/perfect-dark-pc-port/perfect_dark",
-        "https://github.com/n64decomp/perfect_dark"
-      ],
-      "self_reported_status": "working",
-      "status_notes": null,
-      "owner_verified": {
-        "verified": false,
-        "verified_on": null,
-        "verified_commit": null
-      },
-      "trust_tier": "working",
-      "curator_own": false,
-      "health": {
-        "status": "ok",
-        "failing_since": null
-      },
-      "scanned_commit": "1447b0d20ea35a16feeb10b3b466fefd645b18cf",
-      "scanned_at": "2026-11-29T06:52:37Z",
-      "scan_kind": "automated",
-      "commits_since_scan": 0,
-      "scan_state": "current",
-      "archived": false,
-      "last_commit_date": "2026-11-28T06:34:02Z",
-      "license": {
-        "kind": "custom",
-        "spdx": null
-      },
-      "visionos_min": "26.0",
-      "input": [
-        "game-controller"
-      ],
-      "experiences": [
-        "2d",
-        "3d-immersive"
-      ],
-      "install": [
-        "build",
-        "sideload"
-      ],
-      "tags": [
-        "fps",
-        "first-person",
-        "n64",
-        "decompilation",
-        "stereo-3d",
-        "dabs-mod",
-        "xbla"
-      ],
-      "description": "Perfect Dark on Apple Vision Pro: the decompilation through the PC port and Dab's Mod, on Metal. A 2D window or a stereoscopic 3D screen in your room, with optional Xbox 360 (XBLA) art and GoldenEye 007 (GE Plus) from your own copies. Bring your own ROM. Listed from a copy with an install guide.",
-      "page_url": "https://github.com/edgytoast/avp-ports-index/blob/main/ports/perfect-dark.md",
-      "media": {
-        "commit": "1447b0d20ea35a16feeb10b3b466fefd645b18cf",
-        "source": "readme",
-        "icon": {
-          "kind": "layered",
-          "layers": [
-            {
-              "bytes": 6489,
-              "format": "png",
-              "height": 1024,
-              "layer": "back",
-              "sha256": "cd35d58f304b8d8fad68411d5b2fb0f210d656a61d07c87f3b62086981ec2bec",
-              "url": "https://raw.githubusercontent.com/edgytoast/perfect-dark-ios/1447b0d20ea35a16feeb10b3b466fefd645b18cf/app/ios/Assets-visionos.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/img.png",
-              "width": 1024
-            },
-            {
-              "bytes": 176421,
-              "format": "png",
-              "height": 1024,
-              "layer": "front",
-              "sha256": "caf8c14e1c24936f3fd449db79e5758953d72d13f60bbb9d91c6644c3c514bc8",
-              "url": "https://raw.githubusercontent.com/edgytoast/perfect-dark-ios/1447b0d20ea35a16feeb10b3b466fefd645b18cf/app/ios/Assets-visionos.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/img.png",
-              "width": 1024
-            }
-          ]
-        },
-        "screenshots": [
-          {
-            "alt": "Perfect Dark on Apple Vision Pro — Air Base, XBLA art",
-            "bytes": 312480,
-            "format": "jpeg",
-            "height": 1080,
-            "sha256": "da78a15556401ef1bccf64c8b37581ac48699681b8922b9ccb86b96ee23724bd",
-            "url": "https://raw.githubusercontent.com/edgytoast/perfect-dark-ios/1447b0d20ea35a16feeb10b3b466fefd645b18cf/docs/screenshots/vision-pro-airbase-xbla.jpg",
-            "width": 1920
           }
         ]
       }
@@ -5464,10 +5464,10 @@
       "scanned_commit": "31aa41b4101a413f69113985120ba095e1c9586f",
       "scanned_at": "2026-11-16T21:12:19Z",
       "scan_kind": "curator-reviewed",
-      "commits_since_scan": 993,
+      "commits_since_scan": 1046,
       "scan_state": "behind",
       "archived": false,
-      "last_commit_date": "2026-12-21T22:01:44Z",
+      "last_commit_date": "2026-12-23T03:46:15Z",
       "license": {
         "kind": "open-source",
         "spdx": "MIT"
