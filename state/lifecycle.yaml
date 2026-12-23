@@ -208,6 +208,16 @@ mario64mr-vision:
   status: listed
   submitted_by: edgytoast
   submitted_by_id: 146565462
+mario64mr-visionos:
+  by: merge
+  changed_at: '2026-12-23T03:00:46Z'
+  listed_at: '2026-12-23T03:00:46Z'
+  owner_approved: false
+  repo: https://github.com/mikedinicola/mario64mr
+  repo_id: 1454831894
+  status: listed
+  submitted_by: edgytoast
+  submitted_by_id: 146565462
 mountain-64:
   by: merge
   changed_at: '2026-11-16T21:17:34Z'

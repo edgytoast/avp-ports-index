@@ -514,6 +514,14 @@ events:
   kind: port
   logged: '2026-12-22T18:13:53Z'
   name: Slashplayed
+- at: '2026-12-23T03:00:46Z'
+  developer: '@mikedinicola'
+  event: added
+  game: Super Mario 64
+  id: mario64mr-visionos
+  kind: port
+  logged: '2026-12-23T03:00:49Z'
+  name: Mario 64 MR for Apple Vision Pro
 schema_version: 1
 seen:
   listed:
@@ -724,6 +732,16 @@ seen:
       name: Mario 64 MR Vision
       prebuilt: false
       repo: https://github.com/zlinoliver/mario64mr-vision
+      status: working
+      testflight: false
+      verified: false
+    mario64mr-visionos:
+      developer: '@mikedinicola'
+      game: Super Mario 64
+      kind: port
+      name: Mario 64 MR for Apple Vision Pro
+      prebuilt: false
+      repo: https://github.com/mikedinicola/mario64mr
       status: working
       testflight: false
       verified: false

@@ -646,6 +646,16 @@ mario64mr-vision:
     width: 600
   skipped: []
   source: readme
+mario64mr-visionos:
+  choice: null
+  collected_at: '2026-12-23T03:00:49Z'
+  commit: 144d3981dcf62a6b2a0322abd3480c0ee6fd4c57
+  icon: null
+  screenshots: []
+  skipped:
+  - reason: smaller than 480x270
+    src: https://raw.githubusercontent.com/mikedinicola/mario64mr/144d3981dcf62a6b2a0322abd3480c0ee6fd4c57/media/mario-out-of-the-game.gif
+  source: readme
 mountain-64:
   choice: e3b26766f743ea45
   collected_at: '2026-11-16T21:17:38Z'

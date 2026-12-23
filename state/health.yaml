@@ -691,6 +691,38 @@ mario64mr-vision:
   scanned_commit: 1cd5e8bf08640e5e6ac30e7262abebfb6abd6bb8
   testflight: null
   warnings: []
+mario64mr-visionos:
+  archived: false
+  commits_since_scan: 0
+  consecutive_failures: 0
+  curator_own: false
+  decay_reset_at: '2026-12-23T03:00:46Z'
+  failing_since: null
+  failures: []
+  flagged_commit: null
+  flagged_files: []
+  github_verified: true
+  health: ok
+  last_checked: null
+  last_commit_date: '2026-12-23T02:41:28Z'
+  license:
+    kind: custom
+    spdx: null
+  outreach_issue_url: null
+  outreach_opened_at: null
+  relist_pending: false
+  rescan_after: null
+  rescan_hold: false
+  routes: []
+  scan_confidence: 88
+  scan_declines: 0
+  scan_errors: 0
+  scan_kind: automated
+  scan_refused: false
+  scan_state: current
+  scanned_at: '2026-12-23T03:00:46Z'
+  scanned_commit: 144d3981dcf62a6b2a0322abd3480c0ee6fd4c57
+  warnings: []
 mountain-64:
   archived: false
   commits_since_scan: 0
