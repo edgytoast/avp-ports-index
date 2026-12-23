@@ -829,7 +829,7 @@ payday2-vr:
   warnings: []
 perfect-dark:
   archived: false
-  commits_since_scan: 2
+  commits_since_scan: 0
   consecutive_failures: 0
   curator_own: false
   decay_reset_at: '2026-11-14T18:28:51Z'
@@ -849,15 +849,16 @@ perfect-dark:
   rescan_after: null
   rescan_hold: false
   routes: []
-  scan_confidence: 95
+  scan_confidence: 88
   scan_declines: 0
   scan_errors: 0
   scan_kind: automated
   scan_provider_errors: 0
   scan_refused: false
-  scan_state: behind
-  scanned_at: '2026-11-29T06:52:37Z'
-  scanned_commit: 1447b0d20ea35a16feeb10b3b466fefd645b18cf
+  scan_state: current
+  scan_unchanged_flags: 0
+  scanned_at: '2026-12-23T06:46:32Z'
+  scanned_commit: 56f4349f9ca710b74d4a5766b1b8e520a4a90e83
   testflight: null
   warnings: []
 phasmophobia-vr:
