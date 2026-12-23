@@ -1,0 +1,35 @@
+schema_version: 1
+id: mario64mr-visionos
+name: Mario 64 MR for Apple Vision Pro
+game:
+  title: "Super Mario 64"
+  original_platform: n64
+  original_release_year: 1996
+repo: https://github.com/mikedinicola/mario64mr
+developer:
+  github: mikedinicola
+status: working
+status_notes: "A work in progress, in the developer's words. They say it runs perfectly on an M2 Vision Pro. Flying and swimming characters aren't playable yet. Not tested by the curator."
+visionos_min: "26.0"
+input: [game-controller, hand-tracking, keyboard-mouse]
+experiences: [2d, 3d-immersive, 3d-tabletop]
+install: [build]
+description: >-
+  A second Vision Pro take on Mario 64 MR: play Super Mario 64 in a window or as a diorama on your table, carry Mario
+  into your room, play as anyone from a Goomba to Bowser, or fill a table with up to 128 Marios. Takes texture packs.
+  Built from your own US ROM.
+tags: [super-mario-64, mario, nintendo, n64, platformer, mixed-reality, decompilation, hand-tracking]
+credits:
+  - name: mikedinicola
+    role: The Apple Vision Pro version
+    url: https://github.com/mikedinicola/mario64mr
+  - name: Lucas Martinic
+    role: Mario 64 MR, the project this is forked from
+    url: https://github.com/lucas-martinic/mario64mr
+  - name: zlinoliver
+    role: Mario 64 MR Vision, the source of its frame interpolation and pinch smoothing
+    url: https://github.com/zlinoliver/mario64mr-vision
+  - name: Nintendo
+    role: Original game
+upstream:
+  - https://github.com/lucas-martinic/mario64mr
