@@ -1100,6 +1100,38 @@ quakeavp:
   scanned_commit: d953ffee02c39307e1f56e0f622830ec489ca7d3
   testflight: null
   warnings: []
+retroarch-visionos:
+  archived: false
+  commits_since_scan: 0
+  consecutive_failures: 0
+  curator_own: false
+  decay_reset_at: '2026-12-24T14:23:14Z'
+  failing_since: null
+  failures: []
+  flagged_commit: null
+  flagged_files: []
+  github_verified: false
+  health: ok
+  last_checked: null
+  last_commit_date: '2026-12-24T14:11:37Z'
+  license:
+    kind: open-source
+    spdx: GPL-3.0
+  outreach_issue_url: null
+  outreach_opened_at: null
+  relist_pending: false
+  rescan_after: null
+  rescan_hold: false
+  routes: []
+  scan_confidence: 95
+  scan_declines: 0
+  scan_errors: 0
+  scan_kind: automated
+  scan_refused: false
+  scan_state: current
+  scanned_at: '2026-12-24T14:23:14Z'
+  scanned_commit: 052478b5e84712d617d400c8bbdcd2d6281cadb2
+  warnings: []
 revc-visionos:
   archived: false
   commits_since_scan: 0

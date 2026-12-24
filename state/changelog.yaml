@@ -530,6 +530,14 @@ events:
   kind: emulator
   logged: '2026-12-24T01:37:13Z'
   name: nxnative
+- at: '2026-12-24T14:23:14Z'
+  developer: '@rebelancap'
+  event: added
+  game: NES, SNES, N64, PlayStation and more
+  id: retroarch-visionos
+  kind: emulator
+  logged: '2026-12-24T14:23:20Z'
+  name: RetroArch for Apple Vision Pro
 schema_version: 1
 seen:
   listed:
@@ -861,6 +869,16 @@ seen:
       prebuilt: false
       repo: https://github.com/Ywach404/QuakeAVP
       status: developer-verified
+      testflight: false
+      verified: false
+    retroarch-visionos:
+      developer: '@rebelancap'
+      game: NES, SNES, N64, PlayStation and more
+      kind: emulator
+      name: RetroArch for Apple Vision Pro
+      prebuilt: true
+      repo: https://github.com/edgytoast/RetroArch-visionos
+      status: working
       testflight: false
       verified: false
     revc-visionos:

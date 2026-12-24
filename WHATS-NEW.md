@@ -9,6 +9,7 @@ Want a heads-up instead of checking? Each week with news also goes out as a [rel
 
 ## December 2026
 
+- **Dec 24.** New emulator: [RetroArch for Apple Vision Pro](ports/retroarch-visionos.md) by @rebelancap, for NES, SNES, N64, PlayStation and more.
 - **Dec 24.** New emulator: [nxnative](ports/nxnative.md) by @KateWilkins, for Nintendo Switch and Switch 2 games.
 - **Dec 23.** *Super Mario 64* joined the index: [Mario 64 MR for Apple Vision Pro](ports/mario64mr-visionos.md) by @mikedinicola.
 - **Dec 22.** *World of Warcraft* joined the index: [Slashplayed](ports/slashplayed.md) by @paulstraw.
