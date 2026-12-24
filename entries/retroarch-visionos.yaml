@@ -19,7 +19,6 @@ description: >-
   A native visionOS build of RetroArch with 13 cores, from NES and SNES to N64, PlayStation, DS,
   Sega systems, DOS and arcade. Its 3D mode turns NES games into dioramas in your room in the style
   of 3dSen, with Sense controllers as the Zapper. Bring your own games, BIOS files and profiles.
-  Listed from a copy with an install guide.
 tags: [emulator, retroarch, nes, snes, n64, ps1, stereo-3d]
 media:
   screenshots:
