@@ -16,7 +16,7 @@ Then follow the [install guide](https://github.com/icykona/Payday-2-Vision-Pro-N
 | Trust | Working |
 | Status | Working: The developer reports full VR play in Crime.Net Offline with an AI crew: menus, safehouse, heists, Sense controllers, saves and audio. Online multiplayer doesn't work. Needs a paid Apple Developer account. Not tested by the curator. |
 | Plays as | 6DoF immersive |
-| Health | OK |
+| Health | ⚠ May have issues (since 2026-12-24) |
 | Scan | Scanned 2026-12-21 · 0 commits since |
 | Source (scanned) | [icykona/Payday-2-Vision-Pro-Native at 6cd05c780d23](https://github.com/icykona/Payday-2-Vision-Pro-Native/tree/6cd05c780d238b56c88090a7e0f8858e3836c5cf) |
 | Install guide | [AVP-INSTALL.md at 6cd05c780d23](https://github.com/icykona/Payday-2-Vision-Pro-Native/blob/6cd05c780d238b56c88090a7e0f8858e3836c5cf/AVP-INSTALL.md) |

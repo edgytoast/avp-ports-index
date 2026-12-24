@@ -16,7 +16,7 @@ Then follow the [install guide](https://github.com/icykona/Phasmophobia-Vision-P
 | Trust | Partially working |
 | Status | Partially working: Experimental, per the developer: lobby, truck, ghost hunts, sound, saves and Sense controllers run on the headset. Singleplayer is tested far more than online, and new areas can pause once for shaders. Needs a paid Apple Developer account. Not tested by the curator. |
 | Plays as | 6DoF immersive |
-| Health | OK |
+| Health | ⚠ May have issues (since 2026-12-24) |
 | Scan | Reviewed by the curator 2026-12-21 · 0 commits since |
 | Source (scanned) | [icykona/Phasmophobia-Vision-Pro-Native at f1651224f9d6](https://github.com/icykona/Phasmophobia-Vision-Pro-Native/tree/f1651224f9d66be1bd4d7e23bbf8a0b9fd5b5a50) |
 | Install guide | [AVP-INSTALL.md at f1651224f9d6](https://github.com/icykona/Phasmophobia-Vision-Pro-Native/blob/f1651224f9d66be1bd4d7e23bbf8a0b9fd5b5a50/AVP-INSTALL.md) |

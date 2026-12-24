@@ -16,7 +16,7 @@ Then follow the [install guide](https://github.com/icykona/European-Truck-Simula
 | Trust | Working |
 | Status | Working: The developer reports it plays well: career, in-cab driving, Route Advisor, saves, sound and Sense controllers, smooth on Ultra with cab mirrors off. Built for game v1.62.2.1. Needs a paid Apple Developer account. Not tested by the curator. |
 | Plays as | 6DoF immersive |
-| Health | OK |
+| Health | ⚠ May have issues (since 2026-12-24) |
 | Scan | Reviewed by the curator 2026-12-21 · 0 commits since |
 | Source (scanned) | [icykona/European-Truck-Simulator-2-Vision-Pro-Native- at 16538843c1ab](https://github.com/icykona/European-Truck-Simulator-2-Vision-Pro-Native-/tree/16538843c1ab4cd32fc02659f5067fa9a3ddf7cf) |
 | Install guide | [AVP-INSTALL.md at 16538843c1ab](https://github.com/icykona/European-Truck-Simulator-2-Vision-Pro-Native-/blob/16538843c1ab4cd32fc02659f5067fa9a3ddf7cf/AVP-INSTALL.md) |
