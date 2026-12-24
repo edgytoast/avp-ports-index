@@ -6,10 +6,10 @@ Port by [@paulstraw](https://github.com/paulstraw)
 Start with this command, which gets exactly the code that was scanned:
 
 ```
-git clone https://github.com/paulstraw/slashplayed && cd slashplayed && git checkout bae5d64c2181e920275b3ed68f0599bbb8d1e348 && git submodule update --init --recursive
+git clone https://github.com/paulstraw/slashplayed && cd slashplayed && git checkout b80f11665eac00d31f179a6eddd089fab6d3be2a && git submodule update --init --recursive
 ```
 
-Then follow the [install guide](https://github.com/paulstraw/slashplayed/blob/bae5d64c2181e920275b3ed68f0599bbb8d1e348/README.md#get-started) from its build steps. Skip only its step that clones or downloads this repo, which would fetch newer code that may not have been scanned; keep every other step, including dependency downloads.
+Then follow the [install guide](https://github.com/paulstraw/slashplayed/blob/b80f11665eac00d31f179a6eddd089fab6d3be2a/README.md#get-started) from its build steps. Skip only its step that clones or downloads this repo, which would fetch newer code that may not have been scanned; keep every other step, including dependency downloads.
 
 | | |
 | --- | --- |
@@ -17,9 +17,9 @@ Then follow the [install guide](https://github.com/paulstraw/slashplayed/blob/ba
 | Status | Working: Unofficial: Blizzard doesn't support it, and the developer warns accounts could be actioned. Keeps your Battle.net login on the headset; optional Apple ID sign-in uses a third-party server. Needs a WoW subscription, hardware keyboard, loopback VPN \(e.g. WireGuard\), visionOS 27. |
 | Plays as | 2D |
 | Health | OK |
-| Scan | Scanned 2026-12-24 · 1 commit since |
-| Source (scanned) | [paulstraw/slashplayed at bae5d64c2181](https://github.com/paulstraw/slashplayed/tree/bae5d64c2181e920275b3ed68f0599bbb8d1e348) |
-| Install guide | [README.md\#get-started at bae5d64c2181](https://github.com/paulstraw/slashplayed/blob/bae5d64c2181e920275b3ed68f0599bbb8d1e348/README.md#get-started) |
+| Scan | Scanned 2026-12-24 · 0 commits since |
+| Source (scanned) | [paulstraw/slashplayed at b80f11665eac](https://github.com/paulstraw/slashplayed/tree/b80f11665eac00d31f179a6eddd089fab6d3be2a) |
+| Install guide | [README.md\#get-started at b80f11665eac](https://github.com/paulstraw/slashplayed/blob/b80f11665eac00d31f179a6eddd089fab6d3be2a/README.md#get-started) |
 | Prebuilt app | The developer publishes an app you can sideload; see their repo. The index's safety check covers the source code, not the app. |
 | Repo | [paulstraw/slashplayed](https://github.com/paulstraw/slashplayed) |
 | License | MIT |

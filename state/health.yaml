@@ -1332,7 +1332,7 @@ skyrim-vr:
   warnings: []
 slashplayed:
   archived: false
-  commits_since_scan: 1
+  commits_since_scan: 0
   consecutive_failures: 0
   curator_own: false
   decay_reset_at: '2026-12-22T18:13:48Z'
@@ -1354,16 +1354,16 @@ slashplayed:
   rescan_hold: false
   routes:
   - S1-11d
-  scan_confidence: 94
+  scan_confidence: 88
   scan_declines: 0
   scan_errors: 0
   scan_kind: automated
   scan_provider_errors: 0
   scan_refused: false
-  scan_state: behind
+  scan_state: current
   scan_unchanged_flags: 0
-  scanned_at: '2026-12-24T07:24:08Z'
-  scanned_commit: bae5d64c2181e920275b3ed68f0599bbb8d1e348
+  scanned_at: '2026-12-24T07:35:38Z'
+  scanned_commit: b80f11665eac00d31f179a6eddd089fab6d3be2a
   testflight: null
   warnings: []
 sm64coopdx:
