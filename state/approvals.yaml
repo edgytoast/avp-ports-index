@@ -103,6 +103,29 @@ macnativegames-totk:
     path: windows_games/ra2/scripts/ios/build_deps.sh
     sha256: b5fdb72f5695666e0171b07f3efc6db77beec56a7d748832caa921e35d53263f
   repo_id: 1423689866
+nxnative:
+  files:
+  - approved_at: '2026-12-24T01:37:06Z'
+    bytes: 4827192
+    commit: 859a51149b6baed0140a606d11ada39b439bfb38
+    path: dm/tools/nx_extract_bin/nx_extract
+    sha256: 672398fc8da386658ac3c092ca5ba3d25d8883b4ae57c6cba46f898ec84b658c
+  - approved_at: '2026-12-24T01:37:07Z'
+    bytes: 9205480
+    commit: 859a51149b6baed0140a606d11ada39b439bfb38
+    path: dm/gfx/tools/dmsh_xlate_bin/dmsh_xlate
+    sha256: 09fa1c085b7591204d66213f8a69b964d840b21e71ef319f4d08f9ebd157f6bc
+  - approved_at: '2026-12-24T01:37:07Z'
+    bytes: 6408296
+    commit: 859a51149b6baed0140a606d11ada39b439bfb38
+    path: dm/gfx/tools/spirv_cross_bin/spirv-cross
+    sha256: 65302cea117c41f798aa5a894416ff3bc90ff684fd9aa6050460287441aa5d1e
+  - approved_at: '2026-12-24T01:37:07Z'
+    bytes: 32597
+    commit: 859a51149b6baed0140a606d11ada39b439bfb38
+    path: dm/ios/Sources/PrewarmUpload.swift
+    sha256: 189fb3907a7165f4235f75b00aa6bf182dff8442bdb176c030fbd2820ae9201f
+  repo_id: 1491273660
 phasmophobia-vr:
   files:
   - approved_at: '2026-12-21T17:59:16Z'

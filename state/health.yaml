@@ -759,6 +759,38 @@ mountain-64:
     status: open
     url: https://testflight.apple.com/join/bGjuRjfg
   warnings: []
+nxnative:
+  archived: false
+  commits_since_scan: 57
+  consecutive_failures: 0
+  curator_own: false
+  decay_reset_at: '2026-12-24T01:37:07Z'
+  failing_since: null
+  failures: []
+  flagged_commit: null
+  flagged_files: []
+  github_verified: true
+  health: ok
+  last_checked: null
+  last_commit_date: '2026-12-23T17:22:00Z'
+  license:
+    kind: open-source
+    spdx: MIT
+  outreach_issue_url: null
+  outreach_opened_at: null
+  relist_pending: false
+  rescan_after: null
+  rescan_hold: false
+  routes: []
+  scan_confidence: null
+  scan_declines: 0
+  scan_errors: 0
+  scan_kind: curator-reviewed
+  scan_refused: false
+  scan_state: behind
+  scanned_at: '2026-12-24T01:37:04Z'
+  scanned_commit: 859a51149b6baed0140a606d11ada39b439bfb38
+  warnings: []
 parasite-avp:
   archived: false
   commits_since_scan: 0

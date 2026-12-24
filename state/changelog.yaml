@@ -522,6 +522,14 @@ events:
   kind: port
   logged: '2026-12-23T03:00:49Z'
   name: Mario 64 MR for Apple Vision Pro
+- at: '2026-12-24T01:37:07Z'
+  developer: '@KateWilkins'
+  event: added
+  game: Nintendo Switch and Switch 2 games
+  id: nxnative
+  kind: emulator
+  logged: '2026-12-24T01:37:13Z'
+  name: nxnative
 schema_version: 1
 seen:
   listed:
@@ -754,6 +762,16 @@ seen:
       repo: https://github.com/LowRiderXR/mountain64-visionos-app
       status: working
       testflight: true
+      verified: false
+    nxnative:
+      developer: '@KateWilkins'
+      game: Nintendo Switch and Switch 2 games
+      kind: emulator
+      name: nxnative
+      prebuilt: false
+      repo: https://github.com/KateWilkins/nxnative
+      status: partially-working
+      testflight: false
       verified: false
     parasite-avp:
       developer: A. Cervantez
