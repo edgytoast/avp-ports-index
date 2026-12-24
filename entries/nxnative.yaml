@@ -1,0 +1,32 @@
+schema_version: 1
+id: nxnative
+name: nxnative
+kind: emulator
+game:
+  title: "Nintendo Switch and Switch 2 games"
+  original_platform: other
+  original_release_year: 2017
+repo: https://github.com/KateWilkins/nxnative
+developer:
+  github: KateWilkins
+status: partially-working
+status_notes: "Runs on the developer's headset, per their r/VisionPro post. How well it plays varies by game, and most listed games were tested on a Mac or iPhone. Each game is built as its own app and needs your own game files. Not tested by the curator."
+visionos_min: "27.0"
+input: [game-controller, hand-tracking]
+experiences: [2d, 3d-shared-space-stereo]
+install: [build]
+description: >-
+  Turns Nintendo Switch and Switch 2 games you own into native Apple Vision Pro apps, each in a
+  window you can curve, with an optional stereo 3D portal. It isn't an emulator: the game's own
+  code runs on the Apple chip. Bring your own games.
+tags: [switch, switch-2, stereo-3d, curved-screen]
+media: false
+credits:
+  - name: Kate Wilkins
+    role: The Apple Vision Pro fork
+    url: https://github.com/KateWilkins/nxnative
+  - name: seedds
+    role: nxnative, the original project
+    url: https://github.com/seedds/nxnative
+upstream:
+  - https://github.com/seedds/nxnative
