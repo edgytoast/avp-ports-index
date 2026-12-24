@@ -1354,7 +1354,7 @@ slashplayed:
   rescan_hold: false
   routes:
   - S1-11d
-  scan_confidence: 92
+  scan_confidence: 94
   scan_declines: 0
   scan_errors: 0
   scan_kind: automated
@@ -1362,8 +1362,8 @@ slashplayed:
   scan_refused: false
   scan_state: behind
   scan_unchanged_flags: 0
-  scanned_at: '2026-12-24T06:53:46Z'
-  scanned_commit: 1b3d72ed0f6ea981b63e0bc36b2ffd0586247767
+  scanned_at: '2026-12-24T07:24:08Z'
+  scanned_commit: bae5d64c2181e920275b3ed68f0599bbb8d1e348
   testflight: null
   warnings: []
 sm64coopdx:

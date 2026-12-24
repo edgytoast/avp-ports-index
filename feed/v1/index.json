@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/edgytoast/avp-ports-index/main/schema/feed-v1.schema.json",
   "schema_version": "1.8.0",
   "identifier": "com.trevorbilt.avp-ports-index",
-  "generated_at": "2026-12-24T06:54:50Z",
+  "generated_at": "2026-12-24T07:24:09Z",
   "publisher": {
     "name": "trevorbilt",
     "curator": "Trevor \"Toast\"",
@@ -892,8 +892,8 @@
       },
       "repo_url": "https://github.com/paulstraw/slashplayed",
       "source_ref": null,
-      "source_url": "https://github.com/paulstraw/slashplayed/tree/1b3d72ed0f6ea981b63e0bc36b2ffd0586247767",
-      "install_doc_url": "https://github.com/paulstraw/slashplayed/blob/1b3d72ed0f6ea981b63e0bc36b2ffd0586247767/README.md#get-started",
+      "source_url": "https://github.com/paulstraw/slashplayed/tree/bae5d64c2181e920275b3ed68f0599bbb8d1e348",
+      "install_doc_url": "https://github.com/paulstraw/slashplayed/blob/bae5d64c2181e920275b3ed68f0599bbb8d1e348/README.md#get-started",
       "install_guide": "README.md#get-started",
       "developer": {
         "name": null,
@@ -927,8 +927,8 @@
         "status": "ok",
         "failing_since": null
       },
-      "scanned_commit": "1b3d72ed0f6ea981b63e0bc36b2ffd0586247767",
-      "scanned_at": "2026-12-24T06:53:46Z",
+      "scanned_commit": "bae5d64c2181e920275b3ed68f0599bbb8d1e348",
+      "scanned_at": "2026-12-24T07:24:08Z",
       "scan_kind": "automated",
       "commits_since_scan": 1,
       "scan_state": "behind",
