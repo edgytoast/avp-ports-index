@@ -1000,7 +1000,7 @@ portal-2-vr:
   warnings: []
 primedgun:
   archived: false
-  commits_since_scan: 3
+  commits_since_scan: 0
   consecutive_failures: 0
   curator_own: false
   decay_reset_at: '2026-11-28T05:00:25Z'
@@ -1028,10 +1028,10 @@ primedgun:
   scan_kind: automated
   scan_provider_errors: 0
   scan_refused: false
-  scan_state: behind
+  scan_state: current
   scan_unchanged_flags: 0
-  scanned_at: '2026-12-24T06:54:49Z'
-  scanned_commit: 45c42c0bc2e9c080fde01b0210965b047e4a537a
+  scanned_at: '2026-12-25T06:54:00Z'
+  scanned_commit: 8d097ccd9639992b1ca9028acef8af604db2de5a
   testflight: null
   warnings: []
 primedgun-echoes:
