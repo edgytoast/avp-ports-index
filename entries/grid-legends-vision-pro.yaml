@@ -1,0 +1,32 @@
+schema_version: 1
+id: grid-legends-vision-pro
+name: GridLegendsVisionPro
+game:
+  title: "GRID Legends"
+  original_platform: pc
+  original_release_year: 2022
+repo: https://github.com/kristenadd/grid-legends-vision-pro
+developer:
+  github: kristenadd
+status: working
+status_notes: "Menus and full races played on a headset with an Xbox controller, per the developer. 1280x720 at 60 fps on the Low preset; higher presets can run out of memory. Needs a paid developer account and about 40 GB free on the headset. Not tested by the curator."
+visionos_min: "26.0"
+input: [game-controller]
+experiences: [2d]
+install: [build]
+description: >-
+  GRID Legends' Mac App Store edition in a floating window on Apple Vision Pro, running the game's
+  own Apple-silicon code on the headset with no streaming or emulation. Built on VXpro; your Mac
+  prepares and installs your own copy. Play with a game controller, with rumble.
+tags: [grid-legends, racing, driving, mac-app-store, codemasters, feral-interactive]
+credits:
+  - name: kristenadd
+    role: GridLegendsVisionPro, the visionOS port
+    url: https://github.com/kristenadd/grid-legends-vision-pro
+  - name: Ag3497120
+    role: VXpro, the visionOS layer it builds on
+    url: https://github.com/Ag3497120/VXpro
+  - name: Codemasters, Electronic Arts and Feral Interactive
+    role: Original game and its Mac edition
+upstream:
+  - https://github.com/Ag3497120/VXpro
