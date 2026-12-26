@@ -1,0 +1,39 @@
+schema_version: 1
+id: fzerogx-recomp
+name: F-Zero GX Recomp
+kind: port
+game:
+  title: "F-Zero GX"
+  original_platform: gamecube
+  original_release_year: 2003
+repo: https://github.com/ethannicholas/fzerogx-recomp
+developer:
+  github: ethannicholas
+status: working
+status_notes: "Played on a headset and complete from start to finish, with sound and music, per the developer. Needs your own bundle ID and an Apple developer account (paid recommended: it uses Extended Virtual Addressing). Not tested by the curator."
+visionos_min: "26.0"
+input: [game-controller]
+experiences: [6dof-immersive]
+install: [build]
+description: >-
+  F-Zero GX as a static recompilation to native code, no emulator: races all around you in stereo
+  at full speed, a chase or cockpit view, menus on a screen in front of you. Plays standalone in a
+  full immersive space with a gamepad or PS VR2 Sense controllers. Bring your own disc image.
+tags: [f-zero, f-zero-gx, gamecube, recompilation, racing, vr]
+credits:
+  - name: Ethan Nicholas
+    role: fzerogx-recomp and gcn-recomp, including the Apple Vision Pro build
+    url: https://github.com/ethannicholas/fzerogx-recomp
+  - name: gcn-recomp
+    role: The GameCube recompiler, runtime and visionOS frontend
+    url: https://github.com/ethannicholas/gcn-recomp
+  - name: decomp-toolkit
+    role: The function layout in analysis/
+    url: https://github.com/encounter/decomp-toolkit
+  - name: ANGLE
+    role: OpenGL ES on Metal
+    url: https://chromium.googlesource.com/angle/angle
+  - name: Nintendo, Sega and Amusement Vision
+    role: Original game
+upstream:
+  - https://github.com/ethannicholas/gcn-recomp
