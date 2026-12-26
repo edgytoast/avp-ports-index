@@ -22,10 +22,9 @@ credits:
   - {name: LiquidAzir, role: "animal-crossing-vr, the VR mod this port is built on", url: "https://github.com/LiquidAzir/animal-crossing-vr"}
   - {name: ACreTeam, role: "Animal Crossing decompilation", url: "https://github.com/ACreTeam/ac-decomp"}
   - {name: flyngmt, role: "ACGC-PC-Port, the native PC port", url: "https://github.com/flyngmt/ACGC-PC-Port"}
-  - {name: zwaetschge, role: "ACGC-Android-Port, the 64-bit base", url: "https://github.com/zwaetschge/ACGC-Android-Port"}
+  - {name: zwaetschge, role: "ACGC-Android-Port, the 64-bit base"}
   - {name: iChris4, role: "WiiCompiled Vision, source of the visionOS OpenXR provider", url: "https://github.com/iChris4/Wiicompiled_VR"}
 upstream:
   - https://github.com/LiquidAzir/animal-crossing-vr
-  - https://github.com/zwaetschge/ACGC-Android-Port
   - https://github.com/flyngmt/ACGC-PC-Port
   - https://github.com/ACreTeam/ac-decomp
