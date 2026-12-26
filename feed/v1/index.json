@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/edgytoast/avp-ports-index/main/schema/feed-v1.schema.json",
   "schema_version": "1.8.0",
   "identifier": "com.trevorbilt.avp-ports-index",
-  "generated_at": "2026-12-26T06:32:10Z",
+  "generated_at": "2026-12-26T06:45:38Z",
   "publisher": {
     "name": "trevorbilt",
     "curator": "Trevor \"Toast\"",
@@ -1174,8 +1174,8 @@
       },
       "repo_url": "https://github.com/edgytoast/perfect-dark-ios",
       "source_ref": null,
-      "source_url": "https://github.com/edgytoast/perfect-dark-ios/tree/56f4349f9ca710b74d4a5766b1b8e520a4a90e83",
-      "install_doc_url": "https://github.com/edgytoast/perfect-dark-ios/blob/56f4349f9ca710b74d4a5766b1b8e520a4a90e83/AVP-INSTALL.md",
+      "source_url": "https://github.com/edgytoast/perfect-dark-ios/tree/42f1253c1755705b8400ed7f60cd66512131df4d",
+      "install_doc_url": "https://github.com/edgytoast/perfect-dark-ios/blob/42f1253c1755705b8400ed7f60cd66512131df4d/AVP-INSTALL.md",
       "install_guide": "AVP-INSTALL.md",
       "developer": {
         "name": null,
@@ -1244,11 +1244,11 @@
         "status": "ok",
         "failing_since": null
       },
-      "scanned_commit": "56f4349f9ca710b74d4a5766b1b8e520a4a90e83",
-      "scanned_at": "2026-12-23T06:46:32Z",
+      "scanned_commit": "42f1253c1755705b8400ed7f60cd66512131df4d",
+      "scanned_at": "2026-12-26T06:45:37Z",
       "scan_kind": "automated",
-      "commits_since_scan": 2,
-      "scan_state": "behind",
+      "commits_since_scan": 0,
+      "scan_state": "current",
       "archived": false,
       "last_commit_date": "2026-12-25T06:35:54Z",
       "license": {

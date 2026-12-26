@@ -865,7 +865,7 @@ payday2-vr:
   warnings: []
 perfect-dark:
   archived: false
-  commits_since_scan: 2
+  commits_since_scan: 0
   consecutive_failures: 0
   curator_own: false
   decay_reset_at: '2026-11-14T18:28:51Z'
@@ -885,16 +885,16 @@ perfect-dark:
   rescan_after: null
   rescan_hold: false
   routes: []
-  scan_confidence: 88
+  scan_confidence: 92
   scan_declines: 0
   scan_errors: 0
   scan_kind: automated
   scan_provider_errors: 0
   scan_refused: false
-  scan_state: behind
+  scan_state: current
   scan_unchanged_flags: 0
-  scanned_at: '2026-12-23T06:46:32Z'
-  scanned_commit: 56f4349f9ca710b74d4a5766b1b8e520a4a90e83
+  scanned_at: '2026-12-26T06:45:37Z'
+  scanned_commit: 42f1253c1755705b8400ed7f60cd66512131df4d
   testflight: null
   warnings:
   - S1-10
