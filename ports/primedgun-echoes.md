@@ -17,12 +17,12 @@ Then follow the [install guide](https://github.com/iChris4/MetroidPrime2PortVR/b
 | Status | Working: Builds, installs and starts on the headset at 90 fps; played there with PS VR2 Sense controllers, per the developer. Stereo gameplay, frame pacing, comfort and Joy-Con hand tracking not yet checked on a headset. Beta. Needs a paid developer account. Not tested by the curator. |
 | Plays as | 6DoF immersive |
 | Health | OK |
-| Scan | Scanned 2026-12-22 · 21 commits since |
+| Scan | Scanned 2026-12-22 · 23 commits since |
 | Source (scanned) | [iChris4/MetroidPrime2PortVR at 4e59cd13d22c](https://github.com/iChris4/MetroidPrime2PortVR/tree/4e59cd13d22ca2d89361580e76fa635fc20142ff) |
 | Install guide | [AVP-INSTALL.md at 4e59cd13d22c](https://github.com/iChris4/MetroidPrime2PortVR/blob/4e59cd13d22ca2d89361580e76fa635fc20142ff/AVP-INSTALL.md) |
 | Repo | [iChris4/MetroidPrime2PortVR](https://github.com/iChris4/MetroidPrime2PortVR) |
 | License | CC0-1.0 |
-| Last commit | 2026-12-24 |
+| Last commit | 2026-12-25 |
 | visionOS | 26.0 or later |
 | Input | game controller, hand tracking |
 | Tags | metroid, metroid-prime, gamecube, decompilation, vr, first-person, shooter |

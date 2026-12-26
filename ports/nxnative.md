@@ -17,12 +17,12 @@ Then follow the [install guide](https://github.com/KateWilkins/nxnative/blob/859
 | Status | Partially working: Runs on the developer's headset, per their r/VisionPro post. How well it plays varies by game, and most listed games were tested on a Mac or iPhone. Each game is built as its own app and needs your own game files. Not tested by the curator. |
 | Plays as | 2D, 3D shared space (stereo) |
 | Health | OK |
-| Scan | Reviewed by the curator 2026-12-24 · 99 commits since |
+| Scan | Reviewed by the curator 2026-12-24 · 158 commits since |
 | Source (scanned) | [KateWilkins/nxnative at 859a51149b6b](https://github.com/KateWilkins/nxnative/tree/859a51149b6baed0140a606d11ada39b439bfb38) |
 | Install guide | [AVP-INSTALL.md at 859a51149b6b](https://github.com/KateWilkins/nxnative/blob/859a51149b6baed0140a606d11ada39b439bfb38/AVP-INSTALL.md) |
 | Repo | [KateWilkins/nxnative](https://github.com/KateWilkins/nxnative) |
 | License | MIT |
-| Last commit | 2026-12-24 |
+| Last commit | 2026-12-25 |
 | visionOS | 27.0 or later |
 | Input | game controller, hand tracking |
 | Tags | switch, switch-2, stereo-3d, curved-screen |
