@@ -1,0 +1,43 @@
+schema_version: 1
+id: ptvisionpro
+name: PTVisionPro
+kind: port
+game:
+  title: "P.T."
+  original_platform: other
+  original_release_year: 2014
+repo: https://github.com/escojoncio/PTVisionPro
+developer:
+  github: escojoncio
+status: working
+status_notes: "Playable start to end, per the developer; the code is AI-written. Konami pulled P.T. from sale, so a takedown is possible. The app reuses LiveContainer's bundle ID; signing another app under it replaces one. Not tested by the curator."
+visionos_min: "26.0"
+input: [game-controller, hand-tracking]
+experiences: [6dof-immersive]
+install: [build, sideload]
+description: >-
+  P.T. in full immersive VR: a native build of the reconstructed P.T. engine through MoltenVK, with
+  a head-tracked flashlight, game-side foveation, native HDR, hand-pointer menus and presets for the
+  M2 and M5 headsets. Build it or sideload the prebuilt app. Bring your own US PS4 game files.
+tags: [pt, silent-hills, horror, ps4, first-person, vr, reconstruction]
+credits:
+  - name: escojoncio
+    role: PTVisionPro, the visionOS port
+    url: https://github.com/escojoncio/PTVisionPro
+  - name: buberlo
+    role: pt-ipad, the iPad port it starts from
+    url: https://github.com/buberlo/pt-ipad
+  - name: LoreanXavier
+    role: pt-pc, the reconstructed engine and its VR mode
+    url: https://github.com/LoreanXavier/pt-pc
+  - name: MoltenVK
+    role: Vulkan on Metal
+    url: https://github.com/KhronosGroup/MoltenVK
+  - name: whisper.cpp
+    role: On-device speech for the game's radio
+    url: https://github.com/ggml-org/whisper.cpp
+  - name: Kojima Productions and Konami
+    role: Original game
+upstream:
+  - https://github.com/buberlo/pt-ipad
+  - https://github.com/LoreanXavier/pt-pc
