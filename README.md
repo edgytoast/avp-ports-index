@@ -146,7 +146,7 @@ Apps for Apple Vision Pro from the curator of this index.
 
 | | |
 | --- | --- |
-| <a href="https://apps.apple.com/app/apple-store/id6755368606?pt=127797875&ct=gh-index&mt=8"><img src="https://trevorbilt.com/assets/loose-papers-icon-DJ006cPT.png" alt="Loose Papers icon" width="64"></a> | **[Loose Papers](https://apps.apple.com/app/apple-store/id6755368606?pt=127797875&ct=gh-index&mt=8)**<br>A reader for your own books and comics \(PDF, EPUB, CBR and CBZ\), with page turns that follow your hand. |
+| <a href="https://apps.apple.com/app/apple-store/id6755368606?pt=127797875&ct=gh-index&mt=8"><img src="https://trevorbilt.com/assets/loose-papers-icon-DJ006cPT.png" alt="Loose Papers icon" width="64"></a> | **[Loose Papers](https://apps.apple.com/app/apple-store/id6755368606?pt=127797875&ct=gh-index&mt=8)**<br>A reader for your own books and comics \(PDF, EPUB, CBR and CBZ\), with page turns that follow your hand. It's free to download, and your first three hours of reading are free. |
 | <a href="https://apps.apple.com/app/apple-store/id6757321188?pt=127797875&ct=gh-index&mt=8"><img src="https://trevorbilt.com/assets/papas-icon-DUIo8ARw.png" alt="Papa's Ball &amp; Tee icon" width="64"></a> | **[Papa's Ball &amp; Tee](https://apps.apple.com/app/apple-store/id6757321188?pt=127797875&ct=gh-index&mt=8)**<br>A small balancing game that rests in your space, for a quick challenge you never quite master. |
 
 ---
