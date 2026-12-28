@@ -5,7 +5,7 @@ game:
   title: "GRID Legends"
   original_platform: pc
   original_release_year: 2022
-repo: https://github.com/kristenadd/grid-legends-vision-pro
+repo: https://github.com/edgytoast/grid-legends-vision-pro
 developer:
   github: kristenadd
 status: working
@@ -23,10 +23,14 @@ credits:
   - name: kristenadd
     role: GridLegendsVisionPro, the visionOS port
     url: https://github.com/kristenadd/grid-legends-vision-pro
+  - name: Trevorbilt
+    role: Install guide and AVP Ports Index listing
+    url: https://trevorbilt.com
   - name: Ag3497120
     role: VXpro, the visionOS layer it builds on
     url: https://github.com/Ag3497120/VXpro
   - name: Codemasters, Electronic Arts and Feral Interactive
     role: Original game and its Mac edition
 upstream:
+  - https://github.com/kristenadd/grid-legends-vision-pro
   - https://github.com/Ag3497120/VXpro
