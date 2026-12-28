@@ -1,0 +1,38 @@
+schema_version: 1
+id: dusklight
+name: Dusklight
+game:
+  title: "The Legend of Zelda: Twilight Princess"
+  original_platform: gamecube
+  original_release_year: 2006
+repo: https://github.com/KateWilkins/dusklight
+developer:
+  github: KateWilkins
+  name: "Kate Wilkins"
+status: developer-verified
+status_notes: "Runs on Apple Vision Pro in 2D, in a per-eye 3D window, and in a head-tracked 3D Portal. Needs a game controller."
+visionos_min: "26.0"
+input: [game-controller]
+experiences: [2d, 3d-shared-space-stereo, 3d-shared-space]
+description: >-
+  Twilight Princess on Apple Vision Pro as a native visionOS app built on TwilitRealm's Dusklight
+  reimplementation. Play in a 2D window, in a per-eye stereo 3D window, or through a head-tracked
+  3D Portal in mixed immersion. Bring your own GameCube or Wii disc image.
+tags: [zelda, twilight-princess, gamecube, wii, stereo-3d, portal, decompilation]
+credits:
+  - name: Twilit Realm
+    role: Dusklight, the Twilight Princess reimplementation this fork is built on
+    url: https://github.com/TwilitRealm/dusklight
+  - name: zeldaret
+    role: Twilight Princess decompilation
+    url: https://github.com/zeldaret/tp
+  - name: encounter
+    role: Aurora, the GameCube and Wii graphics, input and disc layer
+    url: https://github.com/encounter/aurora
+  - name: Kate Wilkins
+    role: The Apple Vision Pro fork
+    url: https://github.com/KateWilkins/dusklight
+upstream:
+  - https://github.com/TwilitRealm/dusklight
+  - https://github.com/zeldaret/tp
+  - https://github.com/encounter/aurora
