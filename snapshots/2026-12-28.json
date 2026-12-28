@@ -1,0 +1,103 @@
+{
+ "taken": "2026-12-28",
+ "window_days": 14,
+ "referrers": [
+  {
+   "referrer": "reddit.com",
+   "count": 47,
+   "uniques": 29
+  },
+  {
+   "referrer": "github.com",
+   "count": 14,
+   "uniques": 10
+  },
+  {
+   "referrer": "Google",
+   "count": 11,
+   "uniques": 5
+  },
+  {
+   "referrer": "com.reddit.frontpage",
+   "count": 6,
+   "uniques": 3
+  },
+  {
+   "referrer": "old.reddit.com",
+   "count": 3,
+   "uniques": 1
+  },
+  {
+   "referrer": "chatgpt.com",
+   "count": 2,
+   "uniques": 2
+  },
+  {
+   "referrer": "Bing",
+   "count": 1,
+   "uniques": 1
+  }
+ ],
+ "paths": [
+  {
+   "path": "/edgytoast/avp-ports-index",
+   "title": "Overview",
+   "count": 233,
+   "uniques": 108
+  },
+  {
+   "path": "/edgytoast/avp-ports-index/blob/main/ports/daytona-vision.md",
+   "title": "/blob/main/ports/daytona-vision.md",
+   "count": 37,
+   "uniques": 37
+  },
+  {
+   "path": "/edgytoast/avp-ports-index/blob/main/ports/primedgun-echoes.md",
+   "title": "/blob/main/ports/primedgun-echoes.md",
+   "count": 20,
+   "uniques": 20
+  },
+  {
+   "path": "/edgytoast/avp-ports-index/blob/main/ports/vxpro.md",
+   "title": "/blob/main/ports/vxpro.md",
+   "count": 20,
+   "uniques": 11
+  },
+  {
+   "path": "/edgytoast/avp-ports-index/blob/main/ports/mario64mr-vision.md",
+   "title": "/blob/main/ports/mario64mr-vision.md",
+   "count": 18,
+   "uniques": 12
+  },
+  {
+   "path": "/edgytoast/avp-ports-index/blob/main/ports/retroarch-visionos.md",
+   "title": "/blob/main/ports/retroarch-visionos.md",
+   "count": 17,
+   "uniques": 15
+  },
+  {
+   "path": "/edgytoast/avp-ports-index/blob/main/ports/mario64mr-visionos.md",
+   "title": "/blob/main/ports/mario64mr-visionos.md",
+   "count": 14,
+   "uniques": 13
+  },
+  {
+   "path": "/edgytoast/avp-ports-index/blob/main/ports/slashplayed.md",
+   "title": "/blob/main/ports/slashplayed.md",
+   "count": 12,
+   "uniques": 12
+  },
+  {
+   "path": "/edgytoast/avp-ports-index/blob/main/ports/primedgun.md",
+   "title": "/blob/main/ports/primedgun.md",
+   "count": 9,
+   "uniques": 9
+  },
+  {
+   "path": "/edgytoast/avp-ports-index/blob/main/ports/sheikahvision.md",
+   "title": "/blob/main/ports/sheikahvision.md",
+   "count": 9,
+   "uniques": 8
+  }
+ ]
+}
