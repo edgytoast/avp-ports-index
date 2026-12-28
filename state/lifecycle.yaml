@@ -88,6 +88,16 @@ daytona-vision:
   status: listed
   submitted_by: edgytoast
   submitted_by_id: 146565462
+dusklight:
+  by: merge
+  changed_at: '2026-12-28T19:38:31Z'
+  listed_at: '2026-12-28T19:38:31Z'
+  owner_approved: false
+  repo: https://github.com/KateWilkins/dusklight
+  repo_id: 1510051047
+  status: listed
+  submitted_by: KateWilkins
+  submitted_by_id: 11190627
 embrace:
   by: merge
   changed_at: '2026-11-22T08:30:19Z'

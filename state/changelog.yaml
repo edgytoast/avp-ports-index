@@ -578,6 +578,14 @@ events:
   kind: port
   logged: '2026-12-28T16:24:09Z'
   name: GridLegendsVisionPro
+- at: '2026-12-28T19:38:31Z'
+  developer: Kate Wilkins
+  event: added
+  game: 'The Legend of Zelda: Twilight Princess'
+  id: dusklight
+  kind: port
+  logged: '2026-12-28T19:38:36Z'
+  name: Dusklight
 schema_version: 1
 seen:
   listed:
@@ -669,6 +677,16 @@ seen:
       prebuilt: false
       repo: https://github.com/edgytoast/daytona-vision
       status: working
+      testflight: false
+      verified: false
+    dusklight:
+      developer: Kate Wilkins
+      game: 'The Legend of Zelda: Twilight Princess'
+      kind: port
+      name: Dusklight
+      prebuilt: false
+      repo: https://github.com/KateWilkins/dusklight
+      status: developer-verified
       testflight: false
       verified: false
     embrace:

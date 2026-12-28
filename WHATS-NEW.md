@@ -9,6 +9,7 @@ Want a heads-up instead of checking? Each week with news also goes out as a [rel
 
 ## December 2026
 
+- **Dec 28.** *The Legend of Zelda: Twilight Princess* joined the index: [Dusklight](ports/dusklight.md) by Kate Wilkins.
 - **Dec 28.** *GRID Legends* joined the index: [GridLegendsVisionPro](ports/grid-legends-vision-pro.md) by @kristenadd.
 - **Dec 28.** *Star Trek: Voyager – The Arcade Game* joined the index: [Voyager Arcade](ports/voyager-arcade-decomp.md) by @kristenadd.
 - **Dec 24.** Euro Truck Simulator 2 VR on Apple Vision Pro (*Euro Truck Simulator 2*) is no longer available: the repo was deleted or made private. It's kept in the [Unavailable ports](README.md#unavailable-ports) record.

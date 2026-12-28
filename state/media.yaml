@@ -343,6 +343,44 @@ daytona-vision:
   screenshots: []
   skipped: []
   source: readme
+dusklight:
+  choice: null
+  collected_at: '2026-12-28T19:38:36Z'
+  commit: 88f803381bd272e5f40b82dd89c205c4a8cccfee
+  icon:
+    kind: layered
+    layers:
+    - bytes: 3129
+      format: png
+      height: 1024
+      layer: back
+      sha256: 79238174f0b3e2441720c46339b8cce2c8be2c19a1507831e726b51b8bbe3b82
+      url: https://raw.githubusercontent.com/KateWilkins/dusklight/88f803381bd272e5f40b82dd89c205c4a8cccfee/platforms/visionos/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png
+      width: 1024
+    - bytes: 1129674
+      format: png
+      height: 1024
+      layer: front
+      sha256: 9c4f8c6fc4e86a8be8d709ea6d6952239d925b33c7e8b229289507425a153f77
+      url: https://raw.githubusercontent.com/KateWilkins/dusklight/88f803381bd272e5f40b82dd89c205c4a8cccfee/platforms/visionos/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png
+      width: 1024
+  screenshots:
+  - alt: Logo
+    bytes: 657652
+    format: png
+    height: 495
+    sha256: 4f68a903ec8bd88c5582a42d099a68150c4d3ee31a7a1b7a339311bda5ab4b5f
+    url: https://raw.githubusercontent.com/KateWilkins/dusklight/88f803381bd272e5f40b82dd89c205c4a8cccfee/res/logo.png
+    width: 2310
+  - alt: Powered by Aurora
+    bytes: 27368
+    format: png
+    height: 290
+    sha256: 76a0020cc59eb54ec5bd8ac4a4387d4687c79e948ee653fde3b3ac9f9caa8b4f
+    url: https://raw.githubusercontent.com/KateWilkins/dusklight/88f803381bd272e5f40b82dd89c205c4a8cccfee/assets/aurora-powered.png
+    width: 1600
+  skipped: []
+  source: readme
 embrace:
   choice: da6757638878cd29
   collected_at: '2026-12-03T06:47:40Z'
