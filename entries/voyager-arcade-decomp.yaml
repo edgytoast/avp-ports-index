@@ -5,7 +5,7 @@ game:
   title: "Star Trek: Voyager – The Arcade Game"
   original_platform: other
   original_release_year: 2002
-repo: https://github.com/kristenadd/voyager-arcade-decomp
+repo: https://github.com/edgytoast/voyager-arcade-decomp
 developer:
   github: kristenadd
 status: working
@@ -23,5 +23,10 @@ credits:
   - name: kristenadd
     role: The native port, including the Apple Vision Pro build
     url: https://github.com/kristenadd/voyager-arcade-decomp
+  - name: Trevorbilt
+    role: Install guide and AVP Ports Index listing
+    url: https://trevorbilt.com
   - name: Team Play and Monaco Entertainment
     role: Original game
+upstream:
+  - https://github.com/kristenadd/voyager-arcade-decomp
