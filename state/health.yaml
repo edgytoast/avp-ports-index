@@ -833,8 +833,12 @@ nxnative:
   decay_reset_at: '2026-12-24T01:37:07Z'
   failing_since: null
   failures: []
-  flagged_commit: null
-  flagged_files: []
+  flagged_commit: 48d1aa6ae8373872197400ed91dc87ba71987bb9
+  flagged_files:
+  - dm/tools/nx_extract_bin/nx_extract
+  - dm/gfx/tools/dmsh_xlate_bin/dmsh_xlate
+  - dm/gfx/tools/spirv_cross_bin/spirv-cross
+  - dm/ios/Sources/PrewarmUpload.swift
   github_verified: true
   health: ok
   last_checked: '2026-12-29T06:29:45Z'
@@ -846,7 +850,7 @@ nxnative:
   outreach_opened_at: null
   relist_pending: false
   rescan_after: null
-  rescan_hold: false
+  rescan_hold: true
   routes:
   - S1-11c
   scan_confidence: null
@@ -855,6 +859,7 @@ nxnative:
   scan_kind: curator-reviewed
   scan_refused: false
   scan_state: behind
+  scan_unchanged_flags: 0
   scanned_at: '2026-12-24T01:37:04Z'
   scanned_commit: 859a51149b6baed0140a606d11ada39b439bfb38
   testflight: null
