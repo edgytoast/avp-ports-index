@@ -17,12 +17,12 @@ Then follow the [install guide](https://github.com/KateWilkins/dusklight/blob/88
 | Status | Developer-verified: Runs on Apple Vision Pro in 2D, in a per-eye 3D window, and in a head-tracked 3D Portal. Needs a game controller. |
 | Plays as | 2D, 3D shared space, 3D shared space (stereo) |
 | Health | OK |
-| Scan | Scanned 2026-12-28 · 0 commits since |
+| Scan | Scanned 2026-12-28 · 1 commit since |
 | Source (scanned) | [KateWilkins/dusklight at 88f803381bd2](https://github.com/KateWilkins/dusklight/tree/88f803381bd272e5f40b82dd89c205c4a8cccfee) |
 | Install guide | [AVP-INSTALL.md at 88f803381bd2](https://github.com/KateWilkins/dusklight/blob/88f803381bd272e5f40b82dd89c205c4a8cccfee/AVP-INSTALL.md) |
 | Repo | [KateWilkins/dusklight](https://github.com/KateWilkins/dusklight) |
 | License | CC0-1.0 |
-| Last commit | 2026-12-28 |
+| Last commit | 2026-12-29 |
 | visionOS | 26.0 or later |
 | Input | game controller |
 | Tags | zelda, twilight-princess, gamecube, wii, stereo-3d, portal, decompilation |

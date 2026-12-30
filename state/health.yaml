@@ -10,7 +10,7 @@
   flagged_files: []
   github_verified: true
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-12-20T18:48:17Z'
   license:
     kind: custom
@@ -44,7 +44,7 @@
   flagged_files: []
   github_verified: false
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-11-24T22:51:29Z'
   license:
     kind: open-source
@@ -77,7 +77,7 @@
   flagged_files: []
   github_verified: true
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-12-01T19:50:29Z'
   license:
     kind: open-source
@@ -110,7 +110,7 @@ animal-crossing-vr:
   flagged_files: []
   github_verified: true
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-12-07T18:50:36Z'
   license:
     kind: custom
@@ -143,7 +143,7 @@ apotris:
   flagged_files: []
   github_verified: false
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-11-24T22:51:33Z'
   license:
     kind: open-source
@@ -176,7 +176,7 @@ avp-craft:
   flagged_files: []
   github_verified: true
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-12-20T18:48:20Z'
   license:
     kind: custom
@@ -209,7 +209,7 @@ ctrpad:
   flagged_files: []
   github_verified: false
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-11-24T22:51:50Z'
   license:
     kind: custom
@@ -242,7 +242,7 @@ dark-eco:
   flagged_files: []
   github_verified: true
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-11-15T08:53:47Z'
   license:
     kind: none
@@ -274,7 +274,7 @@ daytona-vision:
   flagged_files: []
   github_verified: false
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-12-21T16:37:55Z'
   license:
     kind: open-source
@@ -297,7 +297,7 @@ daytona-vision:
   warnings: []
 dusklight:
   archived: false
-  commits_since_scan: 0
+  commits_since_scan: 1
   consecutive_failures: 0
   curator_own: false
   decay_reset_at: '2026-12-28T19:38:31Z'
@@ -307,8 +307,8 @@ dusklight:
   flagged_files: []
   github_verified: true
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
-  last_commit_date: '2026-12-28T19:20:48Z'
+  last_checked: '2026-12-30T06:29:15Z'
+  last_commit_date: '2026-12-29T11:23:53Z'
   license:
     kind: open-source
     spdx: CC0-1.0
@@ -323,7 +323,7 @@ dusklight:
   scan_errors: 0
   scan_kind: automated
   scan_refused: false
-  scan_state: current
+  scan_state: behind
   scanned_at: '2026-12-28T19:38:31Z'
   scanned_commit: 88f803381bd272e5f40b82dd89c205c4a8cccfee
   testflight: null
@@ -340,7 +340,7 @@ embrace:
   flagged_files: []
   github_verified: true
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-12-02T01:20:05Z'
   license:
     kind: open-source
@@ -375,7 +375,7 @@ ets2-vr:
   flagged_files: []
   github_verified: true
   health: issues
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-12-16T04:07:25Z'
   license:
     kind: open-source
@@ -408,7 +408,7 @@ galaxyvision:
   flagged_files: []
   github_verified: true
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-10-26T06:55:06Z'
   license:
     kind: open-source
@@ -439,7 +439,7 @@ goldeneye-xbla:
   flagged_files: []
   github_verified: false
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-11-24T22:51:59Z'
   license:
     kind: open-source
@@ -472,7 +472,7 @@ grid-legends-vision-pro:
   flagged_files: []
   github_verified: false
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-12-28T14:10:34Z'
   license:
     kind: open-source
@@ -505,7 +505,7 @@ half-life-alyx:
   flagged_files: []
   github_verified: false
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-11-24T22:51:54Z'
   license:
     kind: custom
@@ -538,7 +538,7 @@ half-life-vr:
   flagged_files: []
   github_verified: true
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-11-02T14:51:47Z'
   license:
     kind: open-source
@@ -570,7 +570,7 @@ holofold:
   flagged_files: []
   github_verified: true
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-11-25T00:19:33Z'
   license:
     kind: open-source
@@ -603,7 +603,7 @@ jkxr:
   flagged_files: []
   github_verified: true
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-11-16T01:55:32Z'
   license:
     kind: open-source
@@ -634,7 +634,7 @@ lighthouse:
   flagged_files: []
   github_verified: false
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-11-24T18:27:06Z'
   license:
     kind: open-source
@@ -667,7 +667,7 @@ luigis-mansion-vr:
   flagged_files: []
   github_verified: true
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-12-07T18:50:41Z'
   license:
     kind: none
@@ -691,7 +691,7 @@ luigis-mansion-vr:
   - S1-10
 macnativegames-totk:
   archived: false
-  commits_since_scan: 1188
+  commits_since_scan: 1291
   consecutive_failures: 0
   curator_own: false
   decay_reset_at: '2026-11-16T21:12:19Z'
@@ -701,8 +701,8 @@ macnativegames-totk:
   flagged_files: []
   github_verified: true
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
-  last_commit_date: '2026-12-29T00:49:12Z'
+  last_checked: '2026-12-30T06:29:15Z'
+  last_commit_date: '2026-12-29T13:16:00Z'
   license:
     kind: open-source
     spdx: MIT
@@ -734,7 +734,7 @@ mario64mr-vision:
   flagged_files: []
   github_verified: true
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-12-22T02:14:50Z'
   license:
     kind: custom
@@ -769,7 +769,7 @@ mario64mr-visionos:
   flagged_files: []
   github_verified: true
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-12-23T02:41:28Z'
   license:
     kind: custom
@@ -802,7 +802,7 @@ mountain-64:
   flagged_files: []
   github_verified: true
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-11-16T20:59:40Z'
   license:
     kind: custom
@@ -827,7 +827,7 @@ mountain-64:
   warnings: []
 nxnative:
   archived: false
-  commits_since_scan: 316
+  commits_since_scan: 374
   consecutive_failures: 0
   curator_own: false
   decay_reset_at: '2026-12-24T01:37:07Z'
@@ -841,8 +841,8 @@ nxnative:
   - dm/ios/Sources/PrewarmUpload.swift
   github_verified: true
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
-  last_commit_date: '2026-12-28T22:02:22Z'
+  last_checked: '2026-12-30T06:29:15Z'
+  last_commit_date: '2026-12-29T16:51:44Z'
   license:
     kind: open-source
     spdx: MIT
@@ -876,7 +876,7 @@ parasite-avp:
   flagged_files: []
   github_verified: true
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-12-02T06:52:04Z'
   license:
     kind: open-source
@@ -912,7 +912,7 @@ payday2-vr:
   flagged_files: []
   github_verified: true
   health: issues
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-12-16T03:52:11Z'
   license:
     kind: open-source
@@ -945,7 +945,7 @@ perfect-dark:
   flagged_files: []
   github_verified: false
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-12-25T06:35:54Z'
   license:
     kind: custom
@@ -981,7 +981,7 @@ phasmophobia-vr:
   flagged_files: []
   github_verified: true
   health: issues
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-12-16T04:07:39Z'
   license:
     kind: open-source
@@ -1014,7 +1014,7 @@ pokemon-gen1recomp:
   flagged_files: []
   github_verified: false
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-11-24T22:52:06Z'
   license:
     kind: open-source
@@ -1047,7 +1047,7 @@ portal-2-vr:
   flagged_files: []
   github_verified: false
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-11-24T22:52:49Z'
   license:
     kind: open-source
@@ -1080,7 +1080,7 @@ primedgun:
   flagged_files: []
   github_verified: true
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-12-26T15:37:55Z'
   license:
     kind: open-source
@@ -1116,7 +1116,7 @@ primedgun-echoes:
   flagged_files: []
   github_verified: true
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-12-26T15:38:00Z'
   license:
     kind: open-source
@@ -1151,7 +1151,7 @@ quakeavp:
   flagged_files: []
   github_verified: true
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-11-17T20:25:26Z'
   license:
     kind: open-source
@@ -1182,7 +1182,7 @@ retroarch-visionos:
   flagged_files: []
   github_verified: false
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-12-24T14:11:37Z'
   license:
     kind: open-source
@@ -1215,7 +1215,7 @@ revc-visionos:
   flagged_files: []
   github_verified: true
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-11-18T20:42:30Z'
   license:
     kind: custom
@@ -1247,7 +1247,7 @@ rtcw-avp:
   flagged_files: []
   github_verified: false
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-11-24T22:52:13Z'
   license:
     kind: open-source
@@ -1281,7 +1281,7 @@ santosvision:
   flagged_files: []
   github_verified: true
   health: issues
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-11-01T10:23:24Z'
   license:
     kind: open-source
@@ -1314,7 +1314,7 @@ shar-visionos:
   flagged_files: []
   github_verified: true
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-12-07T18:50:25Z'
   license:
     kind: open-source
@@ -1347,7 +1347,7 @@ sheikahvision:
   flagged_files: []
   github_verified: true
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-11-23T03:21:06Z'
   license:
     kind: custom
@@ -1380,7 +1380,7 @@ ship-of-harkinian:
   flagged_files: []
   github_verified: false
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-12-08T06:36:14Z'
   license:
     kind: open-source
@@ -1413,7 +1413,7 @@ skyrim-vr:
   flagged_files: []
   github_verified: true
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-11-15T16:59:25Z'
   license:
     kind: open-source
@@ -1445,7 +1445,7 @@ slashplayed:
   flagged_files: []
   github_verified: true
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-12-27T03:34:42Z'
   license:
     kind: open-source
@@ -1481,7 +1481,7 @@ sm64coopdx:
   flagged_files: []
   github_verified: false
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-11-24T22:52:19Z'
   license:
     kind: none
@@ -1514,7 +1514,7 @@ spaghettikart:
   flagged_files: []
   github_verified: false
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-11-24T22:52:23Z'
   license:
     kind: open-source
@@ -1547,7 +1547,7 @@ starship:
   flagged_files: []
   github_verified: false
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-11-24T18:27:02Z'
   license:
     kind: open-source
@@ -1580,7 +1580,7 @@ twilight-princess-vr:
   flagged_files: []
   github_verified: true
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-12-07T18:50:31Z'
   license:
     kind: open-source
@@ -1603,7 +1603,7 @@ twilight-princess-vr:
   warnings: []
 visr:
   archived: false
-  commits_since_scan: 1906
+  commits_since_scan: 2179
   consecutive_failures: 0
   curator_own: false
   decay_reset_at: '2026-11-13T19:53:01Z'
@@ -1613,8 +1613,8 @@ visr:
   flagged_files: []
   github_verified: false
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
-  last_commit_date: '2026-12-26T10:23:01Z'
+  last_checked: '2026-12-30T06:29:15Z'
+  last_commit_date: '2026-12-30T03:19:18Z'
   license:
     kind: open-source
     spdx: Apache-2.0
@@ -1647,7 +1647,7 @@ voxelnative:
   flagged_files: []
   github_verified: false
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-12-11T06:44:17Z'
   license:
     kind: custom
@@ -1684,7 +1684,7 @@ voyager-arcade-decomp:
   flagged_files: []
   github_verified: false
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-12-28T14:11:08Z'
   license:
     kind: open-source
@@ -1717,7 +1717,7 @@ vxpro:
   flagged_files: []
   github_verified: true
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-12-06T19:47:02Z'
   license:
     kind: open-source
@@ -1750,7 +1750,7 @@ wiicompiled-vr:
   flagged_files: []
   github_verified: true
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-12-27T22:04:40Z'
   license:
     kind: open-source
@@ -1785,7 +1785,7 @@ wind-waker-vr:
   flagged_files: []
   github_verified: true
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-12-07T18:50:47Z'
   license:
     kind: open-source
@@ -1818,7 +1818,7 @@ xbawks:
   flagged_files: []
   github_verified: true
   health: ok
-  last_checked: '2026-12-29T06:29:45Z'
+  last_checked: '2026-12-30T06:29:15Z'
   last_commit_date: '2026-12-13T05:21:43Z'
   license:
     kind: open-source
