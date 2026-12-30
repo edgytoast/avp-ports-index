@@ -315,12 +315,12 @@ dusklight:
   outreach_issue_url: null
   outreach_opened_at: null
   relist_pending: false
-  rescan_after: '2026-12-30T09:07:44Z'
+  rescan_after: '2026-12-30T11:39:10Z'
   rescan_hold: false
   routes: []
   scan_confidence: 88
   scan_declines: 0
-  scan_errors: 1
+  scan_errors: 2
   scan_kind: automated
   scan_refused: false
   scan_state: behind
