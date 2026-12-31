@@ -31,10 +31,10 @@ Twilight Princess on Apple Vision Pro as a native visionOS app built on TwilitRe
 
 ## Screenshots
 
-From the port's README at 88f803381bd2.
+From the port's README at a02357e0cc01.
 
-<img src="https://raw.githubusercontent.com/KateWilkins/dusklight/88f803381bd272e5f40b82dd89c205c4a8cccfee/res/logo.png" alt="Logo" width="400">
-<img src="https://raw.githubusercontent.com/KateWilkins/dusklight/88f803381bd272e5f40b82dd89c205c4a8cccfee/assets/aurora-powered.png" alt="Powered by Aurora" width="400">
+<img src="https://raw.githubusercontent.com/KateWilkins/dusklight/a02357e0cc01a3f242470743481d6547ac4c39f6/res/logo.png" alt="Logo" width="400">
+<img src="https://raw.githubusercontent.com/KateWilkins/dusklight/a02357e0cc01a3f242470743481d6547ac4c39f6/assets/aurora-powered.png" alt="Powered by Aurora" width="400">
 
 ## Credits
 
