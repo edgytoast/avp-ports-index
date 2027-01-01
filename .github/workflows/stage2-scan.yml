@@ -125,7 +125,7 @@ jobs:
         run: '"$RUNNER_TEMP/venv/bin/python" -m avpindex.cli report-plan --outcome "$RUNNER_TEMP/out/outcome.json"'
       - name: Mint the report token
         id: app
-        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
         with:
           client-id: ${{ vars.APP_CLIENT_ID }}
           private-key: ${{ secrets.APP_KEY }}
@@ -149,7 +149,7 @@ jobs:
       - name: Mint the merge token
         id: merge-token
         if: steps.report.outputs.merge_prs != ''
-        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
         with:
           client-id: ${{ vars.APP_CLIENT_ID }}
           private-key: ${{ secrets.APP_KEY }}
