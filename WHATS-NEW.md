@@ -7,6 +7,10 @@ Behind-the-scenes work (safety checks, tooling and the like) stays out of this l
 
 Want a heads-up instead of checking? Each week with news also goes out as a [release](https://github.com/edgytoast/avp-ports-index/releases). **Watch** this repo, pick **Custom**, then **Releases**, and GitHub will tell you.
 
+## January 2027
+
+- **Jan 1.** [nxnative](ports/nxnative.md) (*Nintendo Switch and Switch 2 games*): now marked Working.
+
 ## December 2026
 
 - **Dec 28.** *The Legend of Zelda: Twilight Princess* joined the index: [Dusklight](ports/dusklight.md) by Kate Wilkins.

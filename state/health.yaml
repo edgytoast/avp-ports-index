@@ -829,22 +829,18 @@ mountain-64:
   warnings: []
 nxnative:
   archived: false
-  commits_since_scan: 484
+  commits_since_scan: 161
   consecutive_failures: 0
   curator_own: false
   decay_reset_at: '2026-12-24T01:37:07Z'
   failing_since: null
   failures: []
-  flagged_commit: 48d1aa6ae8373872197400ed91dc87ba71987bb9
-  flagged_files:
-  - dm/tools/nx_extract_bin/nx_extract
-  - dm/gfx/tools/dmsh_xlate_bin/dmsh_xlate
-  - dm/gfx/tools/spirv_cross_bin/spirv-cross
-  - dm/ios/Sources/PrewarmUpload.swift
+  flagged_commit: null
+  flagged_files: []
   github_verified: true
   health: ok
   last_checked: '2027-01-01T06:30:49Z'
-  last_commit_date: '2026-12-31T14:20:00Z'
+  last_commit_date: '2027-01-01T17:44:06Z'
   license:
     kind: open-source
     spdx: MIT
@@ -852,7 +848,7 @@ nxnative:
   outreach_opened_at: null
   relist_pending: false
   rescan_after: null
-  rescan_hold: true
+  rescan_hold: false
   routes:
   - S1-11c
   scan_confidence: null
@@ -862,8 +858,8 @@ nxnative:
   scan_refused: false
   scan_state: behind
   scan_unchanged_flags: 0
-  scanned_at: '2026-12-24T01:37:04Z'
-  scanned_commit: 859a51149b6baed0140a606d11ada39b439bfb38
+  scanned_at: '2027-01-01T20:50:58Z'
+  scanned_commit: 48d1aa6ae8373872197400ed91dc87ba71987bb9
   testflight: null
   warnings: []
 parasite-avp:

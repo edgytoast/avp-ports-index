@@ -125,6 +125,11 @@ nxnative:
     commit: 859a51149b6baed0140a606d11ada39b439bfb38
     path: dm/ios/Sources/PrewarmUpload.swift
     sha256: 189fb3907a7165f4235f75b00aa6bf182dff8442bdb176c030fbd2820ae9201f
+  - approved_at: '2027-01-01T20:51:01Z'
+    bytes: 9683128
+    commit: 48d1aa6ae8373872197400ed91dc87ba71987bb9
+    path: dm/gfx/tools/dmsh_xlate_bin/dmsh_xlate
+    sha256: 559b119006ff2cf0ca0386fba38c205af0932790da20844f31c2c0015b13e07d
   repo_id: 1491273660
 phasmophobia-vr:
   files:

@@ -586,6 +586,17 @@ events:
   kind: port
   logged: '2026-12-28T19:38:36Z'
   name: Dusklight
+- at: '2027-01-01T20:51:03Z'
+  changes:
+  - field: status
+    from: partially-working
+    to: working
+  event: updated
+  game: Nintendo Switch and Switch 2 games
+  id: nxnative
+  kind: emulator
+  logged: '2027-01-01T20:51:03Z'
+  name: nxnative
 schema_version: 1
 seen:
   listed:
@@ -836,7 +847,7 @@ seen:
       name: nxnative
       prebuilt: false
       repo: https://github.com/KateWilkins/nxnative
-      status: partially-working
+      status: working
       testflight: false
       verified: false
     parasite-avp:
