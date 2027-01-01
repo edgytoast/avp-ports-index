@@ -6,7 +6,7 @@ game:
   title: "Wave Race: Blue Storm"
   original_platform: gamecube
   original_release_year: 2001
-repo: https://github.com/ethannicholas/bluestorm-recomp
+repo: https://github.com/edgytoast/bluestorm-recomp
 developer:
   github: ethannicholas
 status: working
@@ -19,11 +19,15 @@ description: >-
   Wave Race: Blue Storm as a static recompilation to native code, no emulator: the water all
   around you in stereo at 60 fps, with a first-person view a stick click away. Plays standalone in
   a full immersive space with a gamepad or PS VR2 Sense controllers. Bring your own disc image.
+  Listed from a copy with an install guide.
 tags: [wave-race, gamecube, recompilation, racing, jet-ski, vr]
 credits:
   - name: Ethan Nicholas
     role: bluestorm-recomp and gcn-recomp, including the Apple Vision Pro build
     url: https://github.com/ethannicholas/bluestorm-recomp
+  - name: Trevorbilt
+    role: Install guide and AVP Ports Index listing
+    url: https://trevorbilt.com
   - name: gcn-recomp
     role: The GameCube recompiler, runtime and visionOS frontend
     url: https://github.com/ethannicholas/gcn-recomp
@@ -36,4 +40,5 @@ credits:
   - name: Nintendo
     role: Original game
 upstream:
+  - https://github.com/ethannicholas/bluestorm-recomp
   - https://github.com/ethannicholas/gcn-recomp
