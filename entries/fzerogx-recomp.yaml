@@ -17,9 +17,8 @@ experiences: [6dof-immersive]
 install: [build]
 description: >-
   F-Zero GX as a static recompilation to native code, no emulator: races all around you in stereo
-  at full speed, a chase or cockpit view, menus on a screen in front of you. Plays standalone in a
-  full immersive space with a gamepad or PS VR2 Sense controllers. Bring your own disc image.
-  Listed from a copy with an install guide.
+  at full speed, in chase or cockpit view. Plays standalone with a gamepad or PS VR2 Sense
+  controllers. Bring your own disc image. Listed from a copy with an install guide.
 tags: [f-zero, f-zero-gx, gamecube, recompilation, racing, vr]
 credits:
   - name: Ethan Nicholas
