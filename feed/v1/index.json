@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/edgytoast/avp-ports-index/main/schema/feed-v1.schema.json",
   "schema_version": "1.8.0",
   "identifier": "com.trevorbilt.avp-ports-index",
-  "generated_at": "2027-01-01T07:40:21Z",
+  "generated_at": "2027-01-01T20:21:32Z",
   "publisher": {
     "name": "trevorbilt",
     "curator": "Trevor \"Toast\"",
@@ -107,7 +107,7 @@
       "description": "Twilight Princess on Apple Vision Pro as a native visionOS app built on TwilitRealm's Dusklight reimplementation. Play in a 2D window, in a per-eye stereo 3D window, or through a head-tracked 3D Portal in mixed immersion. Bring your own GameCube or Wii disc image.",
       "page_url": "https://github.com/edgytoast/avp-ports-index/blob/main/ports/dusklight.md",
       "media": {
-        "commit": "a02357e0cc01a3f242470743481d6547ac4c39f6",
+        "commit": "eb78256ad899bb64dd43fe010fdc25e6351e6a75",
         "source": "readme",
         "icon": {
           "kind": "layered",
@@ -118,7 +118,7 @@
               "height": 1024,
               "layer": "back",
               "sha256": "79238174f0b3e2441720c46339b8cce2c8be2c19a1507831e726b51b8bbe3b82",
-              "url": "https://raw.githubusercontent.com/KateWilkins/dusklight/a02357e0cc01a3f242470743481d6547ac4c39f6/platforms/visionos/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png",
+              "url": "https://raw.githubusercontent.com/KateWilkins/dusklight/eb78256ad899bb64dd43fe010fdc25e6351e6a75/platforms/visionos/Assets.xcassets/AppIcon.solidimagestack/Back.solidimagestacklayer/Content.imageset/Back.png",
               "width": 1024
             },
             {
@@ -127,7 +127,7 @@
               "height": 1024,
               "layer": "front",
               "sha256": "9c4f8c6fc4e86a8be8d709ea6d6952239d925b33c7e8b229289507425a153f77",
-              "url": "https://raw.githubusercontent.com/KateWilkins/dusklight/a02357e0cc01a3f242470743481d6547ac4c39f6/platforms/visionos/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png",
+              "url": "https://raw.githubusercontent.com/KateWilkins/dusklight/eb78256ad899bb64dd43fe010fdc25e6351e6a75/platforms/visionos/Assets.xcassets/AppIcon.solidimagestack/Front.solidimagestacklayer/Content.imageset/Front.png",
               "width": 1024
             }
           ]
@@ -139,7 +139,7 @@
             "format": "png",
             "height": 495,
             "sha256": "4f68a903ec8bd88c5582a42d099a68150c4d3ee31a7a1b7a339311bda5ab4b5f",
-            "url": "https://raw.githubusercontent.com/KateWilkins/dusklight/a02357e0cc01a3f242470743481d6547ac4c39f6/res/logo.png",
+            "url": "https://raw.githubusercontent.com/KateWilkins/dusklight/eb78256ad899bb64dd43fe010fdc25e6351e6a75/res/logo.png",
             "width": 2310
           },
           {
@@ -148,7 +148,7 @@
             "format": "png",
             "height": 290,
             "sha256": "76a0020cc59eb54ec5bd8ac4a4387d4687c79e948ee653fde3b3ac9f9caa8b4f",
-            "url": "https://raw.githubusercontent.com/KateWilkins/dusklight/a02357e0cc01a3f242470743481d6547ac4c39f6/assets/aurora-powered.png",
+            "url": "https://raw.githubusercontent.com/KateWilkins/dusklight/eb78256ad899bb64dd43fe010fdc25e6351e6a75/assets/aurora-powered.png",
             "width": 1600
           }
         ]
