@@ -6,7 +6,7 @@ game:
   title: "F-Zero GX"
   original_platform: gamecube
   original_release_year: 2003
-repo: https://github.com/ethannicholas/fzerogx-recomp
+repo: https://github.com/edgytoast/fzerogx-recomp
 developer:
   github: ethannicholas
 status: working
@@ -19,11 +19,15 @@ description: >-
   F-Zero GX as a static recompilation to native code, no emulator: races all around you in stereo
   at full speed, a chase or cockpit view, menus on a screen in front of you. Plays standalone in a
   full immersive space with a gamepad or PS VR2 Sense controllers. Bring your own disc image.
+  Listed from a copy with an install guide.
 tags: [f-zero, f-zero-gx, gamecube, recompilation, racing, vr]
 credits:
   - name: Ethan Nicholas
     role: fzerogx-recomp and gcn-recomp, including the Apple Vision Pro build
     url: https://github.com/ethannicholas/fzerogx-recomp
+  - name: Trevorbilt
+    role: Install guide and AVP Ports Index listing
+    url: https://trevorbilt.com
   - name: gcn-recomp
     role: The GameCube recompiler, runtime and visionOS frontend
     url: https://github.com/ethannicholas/gcn-recomp
@@ -36,4 +40,5 @@ credits:
   - name: Nintendo, Sega and Amusement Vision
     role: Original game
 upstream:
+  - https://github.com/ethannicholas/fzerogx-recomp
   - https://github.com/ethannicholas/gcn-recomp
