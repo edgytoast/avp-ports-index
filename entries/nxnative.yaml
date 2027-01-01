@@ -9,8 +9,8 @@ game:
 repo: https://github.com/KateWilkins/nxnative
 developer:
   github: KateWilkins
-status: partially-working
-status_notes: "Runs on the developer's headset, per their r/VisionPro post. How well it plays varies by game, and most listed games were tested on a Mac or iPhone. Each game is built as its own app and needs your own game files. Not tested by the curator."
+status: working
+status_notes: "Native visionOS Metal 4 build with stereo 3D and Flat HUD. Offline PSO prewarm works on M2 and M5 Vision Pro after fixing the visionOS Metal 4 archive admission check. Microphone capture ported to visionOS. Tested: OoT (2D/3D), Odyssey (2D/3D), BotW (2D/3D), BoxBoy (2D)."
 visionos_min: "27.0"
 input: [game-controller, hand-tracking]
 experiences: [2d, 3d-shared-space-stereo]
