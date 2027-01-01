@@ -16,10 +16,9 @@ input: [game-controller, hand-tracking]
 experiences: [6dof-immersive]
 install: [build, sideload]
 description: >-
-  P.T. in full immersive VR: a native build of the reconstructed P.T. engine through MoltenVK, with
-  a head-tracked flashlight, game-side foveation, native HDR, hand-pointer menus and presets for the
-  M2 and M5 headsets. Build it or sideload the prebuilt app. Bring your own US PS4 game files.
-  Listed from a copy with an install guide.
+  P.T. in full immersive VR: a native build of the reconstructed engine through MoltenVK, with a
+  head-tracked flashlight, HDR, hand-pointer menus and M2 and M5 presets. Build it or sideload the
+  prebuilt app. Bring your own US PS4 game files. Listed from a copy with an install guide.
 tags: [pt, silent-hills, horror, ps4, first-person, vr, reconstruction]
 credits:
   - name: escojoncio
