@@ -17,9 +17,8 @@ experiences: [6dof-immersive]
 install: [build]
 description: >-
   Wave Race: Blue Storm as a static recompilation to native code, no emulator: the water all
-  around you in stereo at 60 fps, with a first-person view a stick click away. Plays standalone in
-  a full immersive space with a gamepad or PS VR2 Sense controllers. Bring your own disc image.
-  Listed from a copy with an install guide.
+  around you in stereo at 60 fps, with a first-person view. Plays standalone with a gamepad or
+  PS VR2 Sense controllers. Bring your own disc image. Listed from a copy with an install guide.
 tags: [wave-race, gamecube, recompilation, racing, jet-ski, vr]
 credits:
   - name: Ethan Nicholas
