@@ -297,7 +297,7 @@ daytona-vision:
   warnings: []
 dusklight:
   archived: false
-  commits_since_scan: 6
+  commits_since_scan: 0
   consecutive_failures: 0
   curator_own: false
   decay_reset_at: '2026-12-28T19:38:31Z'
@@ -318,16 +318,16 @@ dusklight:
   rescan_after: null
   rescan_hold: false
   routes: []
-  scan_confidence: 95
+  scan_confidence: 92
   scan_declines: 0
   scan_errors: 0
   scan_kind: automated
   scan_provider_errors: 0
   scan_refused: false
-  scan_state: behind
+  scan_state: current
   scan_unchanged_flags: 0
-  scanned_at: '2026-12-30T11:54:14Z'
-  scanned_commit: a02357e0cc01a3f242470743481d6547ac4c39f6
+  scanned_at: '2027-01-01T07:40:19Z'
+  scanned_commit: eb78256ad899bb64dd43fe010fdc25e6351e6a75
   testflight: null
   warnings: []
 embrace:

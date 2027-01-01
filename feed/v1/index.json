@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/edgytoast/avp-ports-index/main/schema/feed-v1.schema.json",
   "schema_version": "1.8.0",
   "identifier": "com.trevorbilt.avp-ports-index",
-  "generated_at": "2027-01-01T06:35:52Z",
+  "generated_at": "2027-01-01T07:40:21Z",
   "publisher": {
     "name": "trevorbilt",
     "curator": "Trevor \"Toast\"",
@@ -23,8 +23,8 @@
       },
       "repo_url": "https://github.com/KateWilkins/dusklight",
       "source_ref": null,
-      "source_url": "https://github.com/KateWilkins/dusklight/tree/a02357e0cc01a3f242470743481d6547ac4c39f6",
-      "install_doc_url": "https://github.com/KateWilkins/dusklight/blob/a02357e0cc01a3f242470743481d6547ac4c39f6/AVP-INSTALL.md",
+      "source_url": "https://github.com/KateWilkins/dusklight/tree/eb78256ad899bb64dd43fe010fdc25e6351e6a75",
+      "install_doc_url": "https://github.com/KateWilkins/dusklight/blob/eb78256ad899bb64dd43fe010fdc25e6351e6a75/AVP-INSTALL.md",
       "install_guide": "AVP-INSTALL.md",
       "developer": {
         "name": "Kate Wilkins",
@@ -72,11 +72,11 @@
         "status": "ok",
         "failing_since": null
       },
-      "scanned_commit": "a02357e0cc01a3f242470743481d6547ac4c39f6",
-      "scanned_at": "2026-12-30T11:54:14Z",
+      "scanned_commit": "eb78256ad899bb64dd43fe010fdc25e6351e6a75",
+      "scanned_at": "2027-01-01T07:40:19Z",
       "scan_kind": "automated",
-      "commits_since_scan": 6,
-      "scan_state": "behind",
+      "commits_since_scan": 0,
+      "scan_state": "current",
       "archived": false,
       "last_commit_date": "2026-12-31T19:14:43Z",
       "license": {
