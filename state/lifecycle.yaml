@@ -58,6 +58,16 @@ avp-craft:
   status: listed
   submitted_by: zschwendi
   submitted_by_id: 139005358
+bluestorm-recomp:
+  by: merge
+  changed_at: '2027-01-02T16:16:11Z'
+  listed_at: '2027-01-02T16:16:11Z'
+  owner_approved: true
+  repo: https://github.com/edgytoast/bluestorm-recomp
+  repo_id: 1483935229
+  status: listed
+  submitted_by: edgytoast
+  submitted_by_id: 146565462
 ctrpad:
   by: merge
   changed_at: '2026-11-14T17:30:10Z'

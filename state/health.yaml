@@ -197,6 +197,38 @@ avp-craft:
   scanned_commit: 5614e170a575df330a3975a42b97417e918a4598
   testflight: null
   warnings: []
+bluestorm-recomp:
+  archived: false
+  commits_since_scan: 0
+  consecutive_failures: 0
+  curator_own: false
+  decay_reset_at: '2027-01-02T16:16:11Z'
+  failing_since: null
+  failures: []
+  flagged_commit: null
+  flagged_files: []
+  github_verified: false
+  health: ok
+  last_checked: null
+  last_commit_date: '2027-01-01T23:25:08Z'
+  license:
+    kind: open-source
+    spdx: MIT
+  outreach_issue_url: null
+  outreach_opened_at: null
+  relist_pending: false
+  rescan_after: null
+  rescan_hold: false
+  routes: []
+  scan_confidence: 95
+  scan_declines: 0
+  scan_errors: 0
+  scan_kind: automated
+  scan_refused: false
+  scan_state: current
+  scanned_at: '2027-01-02T16:16:11Z'
+  scanned_commit: 9f36688979556fa306c2c47751f75818dee5a3ee
+  warnings: []
 ctrpad:
   archived: false
   commits_since_scan: 0

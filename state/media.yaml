@@ -242,6 +242,14 @@ avp-craft:
   screenshots: []
   skipped: []
   source: readme
+bluestorm-recomp:
+  choice: null
+  collected_at: '2027-01-02T16:16:14Z'
+  commit: 9f36688979556fa306c2c47751f75818dee5a3ee
+  icon: null
+  screenshots: []
+  skipped: []
+  source: readme
 ctrpad:
   choice: null
   collected_at: '2026-11-25T20:20:31Z'

@@ -605,6 +605,14 @@ events:
   kind: port
   logged: '2027-01-02T16:12:12Z'
   name: F-Zero GX Recomp
+- at: '2027-01-02T16:16:11Z'
+  developer: '@ethannicholas'
+  event: added
+  game: 'Wave Race: Blue Storm'
+  id: bluestorm-recomp
+  kind: port
+  logged: '2027-01-02T16:16:15Z'
+  name: 'Wave Race: Blue Storm Recomp'
 schema_version: 1
 seen:
   listed:
@@ -666,6 +674,16 @@ seen:
       prebuilt: false
       repo: https://github.com/zschwendi/avp-craft
       status: partially-working
+      testflight: false
+      verified: false
+    bluestorm-recomp:
+      developer: '@ethannicholas'
+      game: 'Wave Race: Blue Storm'
+      kind: port
+      name: 'Wave Race: Blue Storm Recomp'
+      prebuilt: false
+      repo: https://github.com/edgytoast/bluestorm-recomp
+      status: working
       testflight: false
       verified: false
     ctrpad:
