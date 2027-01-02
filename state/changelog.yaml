@@ -597,6 +597,14 @@ events:
   kind: emulator
   logged: '2027-01-01T20:51:03Z'
   name: nxnative
+- at: '2027-01-02T16:12:07Z'
+  developer: '@ethannicholas'
+  event: added
+  game: F-Zero GX
+  id: fzerogx-recomp
+  kind: port
+  logged: '2027-01-02T16:12:12Z'
+  name: F-Zero GX Recomp
 schema_version: 1
 seen:
   listed:
@@ -708,6 +716,16 @@ seen:
       prebuilt: false
       repo: https://github.com/Ywach404/embrace
       status: developer-verified
+      testflight: false
+      verified: false
+    fzerogx-recomp:
+      developer: '@ethannicholas'
+      game: F-Zero GX
+      kind: port
+      name: F-Zero GX Recomp
+      prebuilt: false
+      repo: https://github.com/edgytoast/fzerogx-recomp
+      status: working
       testflight: false
       verified: false
     galaxyvision:

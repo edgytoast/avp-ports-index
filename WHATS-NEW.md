@@ -9,6 +9,7 @@ Want a heads-up instead of checking? Each week with news also goes out as a [rel
 
 ## January 2027
 
+- **Jan 2.** *F-Zero GX* joined the index: [F-Zero GX Recomp](ports/fzerogx-recomp.md) by @ethannicholas.
 - **Jan 1.** [nxnative](ports/nxnative.md) (*Nintendo Switch and Switch 2 games*): now marked Working.
 
 ## December 2026

@@ -398,6 +398,38 @@ ets2-vr:
   scanned_commit: 16538843c1ab4cd32fc02659f5067fa9a3ddf7cf
   testflight: null
   warnings: []
+fzerogx-recomp:
+  archived: false
+  commits_since_scan: 0
+  consecutive_failures: 0
+  curator_own: false
+  decay_reset_at: '2027-01-02T16:12:07Z'
+  failing_since: null
+  failures: []
+  flagged_commit: null
+  flagged_files: []
+  github_verified: false
+  health: ok
+  last_checked: null
+  last_commit_date: '2027-01-01T23:25:06Z'
+  license:
+    kind: open-source
+    spdx: MIT
+  outreach_issue_url: null
+  outreach_opened_at: null
+  relist_pending: false
+  rescan_after: null
+  rescan_hold: false
+  routes: []
+  scan_confidence: 96
+  scan_declines: 0
+  scan_errors: 0
+  scan_kind: automated
+  scan_refused: false
+  scan_state: current
+  scanned_at: '2027-01-02T16:12:07Z'
+  scanned_commit: dd82df3ce9b5be39484d7cd96c892a76158ccb2c
+  warnings: []
 galaxyvision:
   archived: false
   commits_since_scan: 0

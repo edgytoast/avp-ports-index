@@ -119,6 +119,16 @@ ets2-vr:
   status: delisted-decay
   submitted_by: edgytoast
   submitted_by_id: 146565462
+fzerogx-recomp:
+  by: merge
+  changed_at: '2027-01-02T16:12:07Z'
+  listed_at: '2027-01-02T16:12:07Z'
+  owner_approved: true
+  repo: https://github.com/edgytoast/fzerogx-recomp
+  repo_id: 1483935202
+  status: listed
+  submitted_by: edgytoast
+  submitted_by_id: 146565462
 galaxyvision:
   by: merge
   changed_at: '2026-10-30T16:05:41Z'
