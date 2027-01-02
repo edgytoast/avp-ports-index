@@ -1,0 +1,40 @@
+schema_version: 1
+id: hl2vision
+name: Half-Life 2 Vision
+game:
+  title: "Half-Life 2, Episode One and Episode Two"
+  original_platform: pc
+  original_release_year: 2004
+repo: https://github.com/beeven/HL2Vision
+developer:
+  github: beeven
+  name: Beeven Yip
+status: partially-working
+status_notes: "Early preview, first released in December 2026. A Mac installer builds the headset app using prebuilt game libraries that aren't in the repo. It isn't notarized by Apple, so macOS may block its first launch. Not tested by the curator."
+visionos_min: "26.0"
+input: [game-controller]
+experiences: [6dof-immersive]
+install: [build]
+description: >-
+  Half-Life 2 and both episodes in VR on Apple Vision Pro, running on the headset without a
+  streaming PC. It builds on the HL2Quest mod and the Klepton runtime, and a Mac installer builds
+  and signs the app for you. Bring your own copy from Steam.
+tags: [half-life, half-life-2, fps, vr, 6dof, source-engine]
+credits:
+  - name: Beeven Yip
+    role: The Apple Vision Pro app and Mac installer
+    url: https://github.com/beeven/HL2Vision
+  - name: HL2Quest
+    role: The standalone VR version it runs
+    url: https://github.com/alferiko/half-life-2-stanalone-quest-releases
+  - name: Klepton
+    role: Runtime that runs Quest apps on visionOS
+    url: https://github.com/shinyquagsire23/Klepton
+  - name: Glovebox
+    role: Steam download work
+    url: https://github.com/glovebox-vr/glovebox
+  - name: Valve
+    role: Original games
+upstream:
+  - https://github.com/shinyquagsire23/Klepton
+  - https://github.com/alferiko/half-life-2-stanalone-quest-releases
